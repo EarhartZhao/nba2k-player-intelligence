@@ -28,3 +28,7 @@ raw/sitemaps/
 # Temporary files
 *.tmp
 *.temp
+
+# Screenshots and production build artifacts stay local only
+web/dist/
+web/docs/screenshots/

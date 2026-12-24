@@ -150,6 +150,6 @@ python3 crawl/validate.py
 
 ## 8. GitHub 仓库说明
 
-本仓库包含完整抓取/解析脚本（`crawl/`）、结构化数据集（`data/`，含 SQLite、JSONL、CSV 与中文名映射）、前端源码与文档（`web/`）、以及可直接部署的生产构建（`web/dist/`，当前版本 **v1.0.1**）。
+本仓库包含完整抓取/解析脚本（`crawl/`）、结构化数据集（`data/`，含 SQLite、JSONL、CSV 与中文名映射）、前端源码与文档（`web/`）、当前版本 **v1.0.1**。
 
-以下内容不纳入 Git，保留在本地或可通过抓取脚本重新生成：`web/node_modules/`、`.state/` 抓取内部进度与日志、`raw/html/`、`raw/discovery_html/`、`raw/discovery/`、`raw/sitemaps/` 等大型原始抓取归档；轻量参考词典 `raw/reference/` 已保留。
+以下内容不纳入 Git，保留在本地或可通过构建/抓取脚本重新生成：`web/node_modules/`、`web/dist/` 生产构建、`web/docs/screenshots/` 截图、`.state/` 抓取内部进度与日志、`raw/html/`、`raw/discovery_html/`、`raw/discovery/`、`raw/sitemaps/` 等大型原始抓取归档；轻量参考词典 `raw/reference/` 已保留。部署前在 `web/` 运行 `pnpm install && pnpm run build` 生成 `dist/`；截图可通过 `pnpm run test:e2e:all` 重新生成。
