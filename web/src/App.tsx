@@ -22,11 +22,14 @@ import { CreateLineupModal, ExportCodeModal, ImportModal, PlayerPickerModal } fr
 const LS = {
   favorites: 'scout27.favorites.v1',
   compare: 'scout27.compare.v1',
-  cols: 'scout27.columns.v1',
+  cols: 'scout27.columns.v2',
   lineups: 'scout27.lineups.v1',
   theme: 'scout27.theme.v1',
 };
-const DEFAULT_COLS = ['three_point_shot', 'mid_range_shot', 'driving_dunk', 'speed', 'ball_handle', 'perimeter_defense', 'badges'];
+const LEGACY_COLS_KEY = 'scout27.columns.v1';
+const BASE_DATA_COLS = ['team', 'pos', 'ovr'];
+// Default desktop order: 球队 → 位置 → OVR → 三分 → 中距离 → 突破扣篮 → 速度 → 控球 → 外线防守 → 徽章
+const DEFAULT_COLS = ['team', 'pos', 'ovr', 'three_point_shot', 'mid_range_shot', 'driving_dunk', 'speed', 'ball_handle', 'perimeter_defense', 'badges'];
 type AppView = 'players' | 'lineups' | 'favorites';
 type Theme = 'light' | 'dark';
 
@@ -89,9 +92,21 @@ function ScoutApp({ data }: { data: Dataset }) {
   });
   const [compareKeys, setCompareKeys] = useState<string[]>(() => readLS<string[]>(LS.compare, []).filter((k) => players.some((p) => p.key === k)).slice(0, 4));
   const [visibleCols, setVisibleCols] = useState<string[]>(() => {
+    const allowed = (k: unknown): k is string => typeof k === 'string' && (BASE_DATA_COLS.includes(k) || k === 'badges' || meta.attrOrder.includes(k));
+    const sanitize = (raw: unknown[]): string[] => {
+      const seen = new Set<string>();
+      const out: string[] = [];
+      for (const k of raw) {
+        if (allowed(k) && !seen.has(k)) { seen.add(k); out.push(k); }
+      }
+      return out;
+    };
     const stored = readLS<string[] | null>(LS.cols, null);
-    if (!stored) return [...DEFAULT_COLS];
-    return stored.filter((k) => k === 'badges' || meta.attrOrder.includes(k));
+    if (Array.isArray(stored)) return sanitize(stored);
+    // Migrate the v1 list (attributes + badges only): team/pos/OVR were always visible before, so prepend them.
+    const legacy = readLS<string[] | null>(LEGACY_COLS_KEY, null);
+    if (Array.isArray(legacy)) return sanitize([...BASE_DATA_COLS, ...legacy]);
+    return [...DEFAULT_COLS];
   });
   const [createCtx, setCreateCtx] = useState<CreateCtx | null>(null);
   const [exportCtx, setExportCtx] = useState<ExportCtx | null>(null);

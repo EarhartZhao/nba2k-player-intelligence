@@ -30,7 +30,7 @@
 - **身体与资历**：身高、臂展、体重、球龄双滑块。
 - 任意组合（例如：现役 + 控卫 + 三分≥85 + 金+ Deadeye），全部即时计算。
 - 排序：OVR、姓名、球队、位置、徽章总数、任一属性列；重复点击切换升降序，缺失值永远排最后。
-- 列设置与列顺序：可选任意 35 项属性列与徽章列；**支持自定义表格列顺序**——设置面板上半部分为「已显示列 · 表格顺序」有序列表，可拖动左侧手柄排序，或使用每行的 ↑ / ↓ 按钮上移/下移，也可随时隐藏；隐藏列在下方「添加更多列」按分组勾选后追加到末尾。顺序实时反映到表格，并以有序数组写入 `localStorage` 的 `scout27.columns.v1`，刷新后保持；「恢复默认」同时恢复默认顺序。激活未显示的属性筛选时该属性会自动追加到列顺序末尾。固定列（收藏、对比、序号、球员、球队、位置、OVR）保持固定。桌面端为锚定弹层，**移动端为全宽底部抽屉**（带遮罩层、顶部手柄、44px 排序项、34px 上下移动/隐藏按钮、底部「已显示 N 个属性列 · 顺序已保存」与「完成」按钮，打开时锁定背景滚动）。
+- 列设置与列顺序：**可设置的数据列包括「球队」「位置」「综合评分 OVR」、全部 35 项属性列与徽章总数**；固定列仅保留收藏、对比、序号、球员。设置面板上半部分为「已显示列 · 表格顺序」有序列表，可拖动左侧手柄排序，或使用每行的 ↑ / ↓ 按钮上移/下移，也可随时隐藏；隐藏列在下方「添加更多列」按分组勾选后追加到末尾（球队/位置/OVR 归入「基础列」分组，属性按类别分组，徽章单独显示）。顺序实时反映到表头与数据单元格，并以有序数组写入 `localStorage` 的 `scout27.columns.v2`，刷新后保持；「恢复默认」恢复默认顺序：`球员 → 球队 → 位置 → OVR → 三分投篮 → 中距离投篮 → 突破扣篮 → 速度 → 控球 → 外线防守 → 徽章`。旧版 `scout27.columns.v1`（仅属性/徽章）首次加载自动迁移到 v2，并把此前始终可见的球队/位置/OVR 补到顺序最前。激活未显示的属性筛选时该属性会自动追加到列顺序末尾。移动端也在列设置中显示/隐藏及排序球队、位置、OVR 与属性列，不再用 CSS 强制隐藏球队/位置。桌面端为锚定弹层，**移动端为全宽底部抽屉**（带遮罩层、顶部手柄、44px 排序项、34px 上下移动/隐藏按钮、底部「已显示 N 个数据列 · 顺序已保存」与「完成」按钮，打开时锁定背景滚动）。
 - 列顺序截图：[桌面列设置](docs/screenshots/25-column-ordering-desktop.png) · [移动端列设置](docs/screenshots/26-column-ordering-mobile.png)
 
 ### 结果表格
@@ -130,6 +130,16 @@ SCOUT27-FAV|1|<id1>,<id2>,...
 - 同时更新 `<meta name="theme-color">`、`color-scheme` 与 `data-theme` 属性；CSS 变量 + `html[data-theme="light"]` 完整覆盖，无第三方主题库。
 - 截图：[白天首页](docs/screenshots/01-home.png) · [夜间首页](docs/screenshots/22-dark-home.png) · [白天球员详情](docs/screenshots/02-player-overview.png) · [白天阵容详情](docs/screenshots/11-lineup-detail-warnings.png)
 
+### 列表悬浮信息（姓名体测 / 徽章分布）
+- **鼠标经过球员姓名**：弹出体测悬浮卡（显示中文名 + 英文名），并列出：
+  - 身高：`cm` 数值 + 英尺英寸（如 `224 cm / 7'4"`）
+  - 臂展：`cm` 数值 + 英尺英寸（如 `244 cm / 8'0"`）
+  - 体重：`kg` 数值 + 磅（如 `106 kg / 235lbs`）
+  - 数据缺失时对应项显示 `—` / `暂无数据`；鼠标离开、点击姓名打开详情、页面/表格滚动或窗口尺寸变化时悬浮卡自动关闭。
+- **鼠标经过徽章列**：弹出「徽章分布」悬浮卡，显示该球员**各等级具体徽章个数**：传奇 Legendary、名人堂 Hall of Fame、金 Gold、银 Silver、铜 Bronze 以及总计 Total Badges（示例文班亚马：0 / 6 / 9 / 9 / 9 / 33），徽章等级颜色取自数据 `meta.tiers`，计数对应 `player.bc` 与 `meta.badgeCountOrder`。
+- 悬浮卡通过 React Portal 挂载到 `body`，`position: fixed` 自动避开视口边缘并优先显示在目标上方，z-index 135 不会被表格滚动容器裁剪；浅色/夜间主题分别适配。
+- 截图：[姓名体测悬浮卡](docs/screenshots/29-hover-player.png) · [徽章分布悬浮卡](docs/screenshots/30-hover-badges.png)
+
 ### 初始加载与本地缓存
 - **独立内联加载界面**：`index.html` 内置 `#boot-splash`（关键 CSS 内联，JS/CSS 包到达前即可显示），包含品牌 Logo、当前阶段、百分比、进度条、数据量说明与「首次加载后自动缓存到本地 · 再次访问离线可用」提示；夜间模式也有对应配色。
 - **真实加载进度**：启动 → 检查 IndexedDB 本地缓存 → 下载球员数据（按已接收字节显示 MB）→ 解析校验 → 写入本地缓存 → 加载字体/界面资源 → 整理球探数据 → 全部就绪 100% → 才挂载 React 首页。至少展示约 0.9 秒，避免闪屏；失败时显示错误原因与「重新加载」按钮。
@@ -138,17 +148,17 @@ SCOUT27-FAV|1|<id1>,<id2>,...
 - 页头标识更新为「纯前端 · 本地缓存」。主题、收藏、阵容、对比、列设置仍在各自的 localStorage 键中持久化。
 - 截图：[加载界面](docs/screenshots/23-boot-loading.png) · [缓存后首页](docs/screenshots/01-home.png)
 
-### 版本与在线更新（当前版本 v1.0.1）
-- **版本号**：应用版本来源为 [`app-version.json`](app-version.json)（当前 `version: "1.0.1"`、`frontendVersion: "1.0.1"`、`dataVersion: "1.0.1"`）；页头右侧始终显示当前前端版本 `v1.0.1`（移动端也可见）。
+### 版本与在线更新（当前版本 v1.0.2）
+- **版本号**：应用版本来源为 [`app-version.json`](app-version.json)（当前 `version: "1.0.2"`、`frontendVersion: "1.0.2"`、`dataVersion: "1.0.1"`；v1.0.2 为前端功能更新，数据版本保持 1.0.1）；页头右侧始终显示当前前端版本 `v1.0.2`（移动端也可见）。
 - **构建元数据**：`pnpm run build` 在 Vite 构建后由 [`scripts/write-build-meta.mjs`](scripts/write-build-meta.mjs) 生成 `dist/version.json`，包含 `version / frontendVersion / frontendHash / dataVersion / dataHash / buildId / builtAt / notes`。`frontendHash` 由 `index.html + src/** + app-version.json` 内容计算，`dataHash` 由 `public/data/nba2k27.json` 计算；运行时通过 Vite `define` 注入相同的版本与哈希常量（[`scripts/version-utils.mjs`](scripts/version-utils.mjs)）。
 - **更新检测**：首页稳定后首次检查（约 1.1s），之后每 60 秒检查一次，并在窗口重新聚焦、页面回到前台、网络恢复在线时立即检查。请求 `version.json?_t=...`（`cache: no-store`），与当前 `__APP_VERSION__ / __APP_FRONTEND_HASH__ / __APP_DATA_VERSION__ / __APP_DATA_HASH__ / __APP_BUILD_ID__` 比较：
   - 前端变化：`version` 或 `frontendVersion` / `frontendHash` 不同 → 原因「前端更新」
   - 数据变化：`dataVersion` 或 `dataHash` 不同 → 原因「数据更新」
-- **更新按钮**：检测到任一更新时，右下角显示悬浮按钮「发现新版本 vX.Y.Z」+「当前 v1.0.1 · 前端更新 + 数据更新」+「立即更新」；移动端悬浮在底部导航上方。
+- **更新按钮**：检测到任一更新时，右下角显示悬浮按钮「发现新版本 vX.Y.Z」+「当前 v1.0.2 · 更新原因」+「立即更新」；移动端悬浮在底部导航上方。
 - **点击更新流程**：重新获取最新 `version.json` → 绕过缓存下载最新 `data/nba2k27.json`（显示进度）→ 写入 IndexedDB 最新缓存 → 获取新版 `index.html` 并预取其中引用的新哈希 JS/CSS 资源 → 100% 后以新 `buildId` 作为 `__update` 查询参数刷新页面 → 加载新版前端并读取最新数据缓存，页头显示新版本号。更新过程中按钮显示目标版本与百分比；失败显示原因并可点击重试；原有收藏/阵容/主题等 localStorage 数据保留。
 - **发布新版本**：修改 `app-version.json` 的 `version`（及需要时 `frontendVersion` / `dataVersion` / `updatedAt` / `notes`）→ `pnpm run build` 生成新的前端哈希与 `dist/version.json` → 部署新的 `dist` 目录。已打开的页面会自动检测到并出现更新按钮。
 - **离线/容错**：`version.json` 请求失败（如离线）静默忽略，不影响当前使用；更新下载失败时保留当前版本与旧缓存；数据接口更新后仍会写入 IndexedDB。
-- 截图：[发现新版本按钮](docs/screenshots/27-update-available.png) · [更新完成 v1.0.2](docs/screenshots/28-update-complete-v102.png)
+- 截图：[发现新版本按钮](docs/screenshots/27-update-available.png) · [更新完成下一版本](docs/screenshots/28-update-complete-next.png)
 
 ## 运行
 
@@ -182,11 +192,11 @@ pnpm run test:e2e
 
 `pnpm run test:e2e:all` 会依次运行两套 Playwright + 本机 Chrome 测试（需先启动 `pnpm run preview`）：
 
-- [`scripts/e2e.mjs`](scripts/e2e.mjs)：**85 个断言** — 首屏 528 人、列表显示中文名（维克托·文班亚马 + Victor Wembanyama）、直接中文名搜索「文班亚马」、属性中英文搜索、双滑块筛选结果、中文别名/英文模糊搜索、URL 刷新复现、范围/位置/OVR/徽章/身高筛选、列设置、**列顺序自定义（默认顺序、7 项有序列表、↑ 上移实时重排、拖拽徽章到第一列、刷新后保持、localStorage 有序数组、恢复默认、移动端 44px 排序项）**、详情中文/英文名与四个标签、收藏、4 人对比上限与高亮、**导出 CSV 入口已彻底移除**、无评分历史页；**主题默认 light、浅色背景/白色页头、点击切 dark、color-scheme、localStorage 持久化、刷新恢复、切回 light、移动端主题按钮可见**；移动端验证 viewport 禁止缩放、touch-action、输入框 16px、页面无横向撑大、**表格内部滚动 + 表头 sticky + 不透明排序表头 + 滚动 420px 后全部可见表头仍固定在顶部**、列设置底部抽屉（全宽贴底/遮罩/手柄/22px 复选框/44px 行高/完成关闭）、筛选抽屉、详情全屏；结果见 [`docs/e2e-result.json`](docs/e2e-result.json)。
+- [`scripts/e2e.mjs`](scripts/e2e.mjs)：**104 个断言** — 首屏 528 人、列表显示中文名（维克托·文班亚马 + Victor Wembanyama）、直接中文名搜索「文班亚马」、属性中英文搜索、双滑块筛选结果、中文别名/英文模糊搜索、URL 刷新复现、范围/位置/OVR/徽章/身高筛选、列设置、**列顺序与基础列设置（默认：球员 → 球队 → 位置 → OVR → 属性/徽章；10 项有序列表；隐藏/重新添加球队与位置；上下移动位置到球队之前；上移速度；拖拽徽章到第一列；刷新保持；scout27.columns.v2 有序数组；恢复默认；v1→v2 自动迁移；移动端 44px 10 项排序列表）**、**悬浮信息（姓名悬浮卡显示身高 224cm/7'4"、臂展 244cm/8'0"、体重 106kg/235lbs；离开消失；徽章悬浮卡显示传奇0/名人堂6/金9/银9/铜9/总计33；离开消失）**、详情中文/英文名与四个标签、收藏、4 人对比上限与高亮、**导出 CSV 入口已彻底移除**、无评分历史页；**主题默认 light、浅色背景/白色页头、点击切 dark、color-scheme、localStorage 持久化、刷新恢复、切回 light、移动端主题按钮可见**；移动端验证 viewport 禁止缩放、touch-action、输入框 16px、页面无横向撑大、**表格内部滚动 + 表头 sticky + 不透明排序表头 + 滚动 420px 后全部可见表头仍固定在顶部**、列设置底部抽屉（全宽贴底/遮罩/手柄/22px 复选框/44px 行高/完成关闭）、筛选抽屉、详情全屏；结果见 [`docs/e2e-result.json`](docs/e2e-result.json)。
 - [`scripts/e2e-features.mjs`](scripts/e2e-features.mjs)：**76 个断言** — 导航与空阵容、新建阵容（默认 10 人 / 目标 95·85·75）、人数上限满员禁用、90/80/70 三档实际平均与超分提示（+1.5 / +0.5 / +3 / +4）、自定义目标随时消除/触发提示、70 分以下未计档、低人数超限提示、球员详情快速收藏、多阵容所在显示（同一球员同时在 2 个阵容）、从详情新建阵容并加入、快速加入已有阵容、阵容导出格式 8 段/固定 ID、刷新持久化、导入预览（未知 ID / 重复 ID 处理）、导入恢复目标、导出全部多行、收藏夹导出/合并导入/替换/持久化/移除。结果见 [`docs/features-e2e-result.json`](docs/features-e2e-result.json)。
 - [`scripts/e2e-cache.mjs`](scripts/e2e-cache.mjs)：**20 个断言** — 独立加载界面可见、加载中显示阶段/百分比/详情/进度条、未完成时不显示首页、首次加载缓存写入 IndexedDB 完整 2,294 个版本 + 元数据 + 快照 + 时间戳、页头显示本地缓存；**关闭浏览器后重新打开并阻断数据接口**时，加载界面走本地缓存阶段、离线仍渲染 528 位现役球员、复用同一份缓存无需重新下载、缓存路径快于首次下载、无脚本错误。结果见 [`docs/cache-e2e-result.json`](docs/cache-e2e-result.json)。
-- [`scripts/e2e-update.mjs`](scripts/e2e-update.mjs)：**21 个断言** — 真实构建 v1.0.1 与 v1.0.2 两个 dist；当前页头显示 v1.0.1 且无更新时不显示按钮；部署 v1.0.2 后显示「发现新版本 v1.0.2」及「当前 v1.0.1 · 前端更新 + 数据更新」；点击后进入进度状态并显示目标版本；验证重新请求 `version.json`、绕过缓存下载数据、获取新版 `index.html` 并预取新 JS/CSS；重载后 URL 含新 buildId、页头显示 **v1.0.2**、528 位现役球员正常渲染、IndexedDB 缓存 `savedAt` 更新且 2,294 个版本完整、收藏保留、不再显示更新按钮、无控制台错误；测试结束后最终 `dist` 自动恢复为 v1.0.1。结果见 [`docs/update-e2e-result.json`](docs/update-e2e-result.json)。
-- 四套测试同时监听 console error / pageerror / 请求失败 / HTTP≥400（离线缓存测试仅允许被阻断的数据请求失败）：**202 项断言全部通过，0 脚本错误**。
+- [`scripts/e2e-update.mjs`](scripts/e2e-update.mjs)：**21 个断言** — 动态读取当前 `app-version.json` 版本并真实构建两个 dist（当前 **v1.0.2** 与下一版本 **v1.0.3**）；当前页头显示 v1.0.2 且无更新时不显示按钮；部署下一版本后显示「发现新版本 v1.0.3」及「当前 v1.0.2 · 前端更新 + 数据更新」；点击后进入进度状态并显示目标版本；验证重新请求 `version.json`、绕过缓存下载数据、获取新版 `index.html` 并预取新 JS/CSS；重载后 URL 含新 buildId、页头显示 **v1.0.3**、528 位现役球员正常渲染、IndexedDB 缓存 `savedAt` 更新且 2,294 个版本完整、收藏保留、不再显示更新按钮、无控制台错误；测试结束后最终 `dist` 自动恢复为当前 v1.0.2。结果见 [`docs/update-e2e-result.json`](docs/update-e2e-result.json)。
+- 四套测试同时监听 console error / pageerror / 请求失败 / HTTP≥400（离线缓存测试仅允许被阻断的数据请求失败）：**221 项断言全部通过，0 脚本错误**。
 
 ## 目录
 
@@ -217,10 +227,10 @@ web/
 │       ├── RangeSlider.tsx     # 双滑块
 │       └── Bits.tsx            # 头像/OVR/等级/空状态等
 ├── scripts/
-│   ├── e2e.mjs                 # 原有功能 + 移动端优化 + 主题 + 固定表头 + 列排序 85 项端到端测试
+│   ├── e2e.mjs                 # 原有功能 + 移动端优化 + 主题 + 固定表头 + 列设置 + 悬浮信息 104 项端到端测试
 │   ├── e2e-features.mjs        # 阵容/收藏夹/导入导出 76 项端到端测试
 │   ├── e2e-cache.mjs           # 启动加载界面与 IndexedDB 跨浏览器会话缓存 20 项测试
-│   ├── e2e-update.mjs          # v1.0.1 → v1.0.2 双构建在线更新 21 项测试
+│   ├── e2e-update.mjs          # 当前版本 → 下一版本 双构建在线更新 21 项测试
 │   └── smoke.mjs               # 首屏冒烟测试
 ├── docs/                       # 截图与 e2e 结果
 └── dist/                       # 最新构建产物（可直接静态托管）
@@ -230,5 +240,5 @@ web/
 
 - **白天（默认）/ 夜间双主题「球探工作台」**：白天为浅灰蓝背景 + 白色卡片 + 深色文字，夜间为深海军蓝；暖橙主色 + 冰蓝数据色，OVR、徽章等级、涨跌箭头均有语义颜色；纯 CSS/SVG 实现，无图片 Logo 依赖。
 - 数据全部来自本地 `public/data/nba2k27.json`，不请求 2kratings.com 或任何第三方服务；静态 `dist/` 可部署到任意静态托管。
-- 本地持久化键：`scout27.theme.v1`（`light` 默认 / `dark`）、`scout27.favorites.v1`（收藏）、`scout27.lineups.v1`（阵容）、`scout27.compare.v1`、`scout27.columns.v1`；完整球员数据集缓存在 IndexedDB `scout27-local-cache` / `datasets` / `nba2k27`（禁用 IndexedDB 时回退 `localStorage` 的 `scout27.dataset.fallback.v1`）；可清除浏览器站点数据重置。
+- 本地持久化键：`scout27.theme.v1`（`light` 默认 / `dark`）、`scout27.favorites.v1`（收藏）、`scout27.lineups.v1`（阵容）、`scout27.compare.v1`、`scout27.columns.v2`（旧 `scout27.columns.v1` 自动迁移）；完整球员数据集缓存在 IndexedDB `scout27-local-cache` / `datasets` / `nba2k27`（禁用 IndexedDB 时回退 `localStorage` 的 `scout27.dataset.fallback.v1`）；可清除浏览器站点数据重置。
 - 解析与导出严格遵守数据范围：不包含历史评分、其它版本关系、队友关系；前端也不展示这些模块（仅当前版本的范围标签与可得字段）。

@@ -154,33 +154,130 @@ await page.locator('.col-picker .editor-reset').click();
 await page.keyboard.press('Escape');
 ok(!(await page.locator('.col-picker').isVisible()), '列设置面板可关闭');
 
-console.log('5.1 列顺序自定义（上移 / 拖拽 / 持久化 / 恢复默认）');
+console.log('5.1 列顺序与基础列设置（球队 / 位置 / OVR）');
 const headerOrder = () => page.locator('.players-table thead th.col-attr').evaluateAll((els) => els.map((e) => e.textContent.replace(/\s+/g, ' ').trim()));
+const headerClassOrder = () => page.locator('.players-table thead th').evaluateAll((els) => els.filter((e) => getComputedStyle(e).display !== 'none').map((e) => {
+  if (e.classList.contains('col-player')) return 'player';
+  if (e.classList.contains('col-team')) return 'team';
+  if (e.classList.contains('col-pos')) return 'pos';
+  if (e.classList.contains('col-ovr')) return 'ovr';
+  if (e.classList.contains('col-badges')) return 'badges';
+  if (e.classList.contains('col-attr')) return 'attr';
+  return 'fixed';
+}));
 await page.locator('.toolbar-actions .btn', { hasText: '列设置' }).click();
 await page.waitForSelector('.col-picker');
+let fullOrder = await headerClassOrder();
+ok(fullOrder.indexOf('player') < fullOrder.indexOf('team') && fullOrder.indexOf('team') < fullOrder.indexOf('pos') && fullOrder.indexOf('pos') < fullOrder.indexOf('ovr') && fullOrder.indexOf('ovr') < fullOrder.indexOf('attr'), '默认列顺序：球员 → 球队 → 位置 → OVR → 属性/徽章');
+ok((await page.locator('.col-picker .col-order-item').count()) === 10, '列设置有序列表包含 10 个数据列（球队/位置/OVR + 默认 7 列）');
+ok((await page.locator('.col-picker .col-order-item').evaluateAll((els) => els.slice(0, 3).map((e) => e.getAttribute('data-col')))).join(',') === 'team,pos,ovr', '有序列表前 3 项为球队 / 位置 / OVR');
+
+// 球队 / 位置：隐藏
+await page.locator('.col-order-item[data-col="team"] button[aria-label^="隐藏"]').click();
+await page.waitForTimeout(140);
+fullOrder = await headerClassOrder();
+ok(!fullOrder.includes('team') && (await page.locator('.players-table tbody td.col-team').count()) === 0, '隐藏「球队」后表头与数据单元格同时移除');
+await page.locator('.col-order-item[data-col="pos"] button[aria-label^="隐藏"]').click();
+await page.waitForTimeout(140);
+fullOrder = await headerClassOrder();
+ok(!fullOrder.includes('pos') && (await page.locator('.players-table tbody td.col-pos').count()) === 0, '隐藏「位置」后表头与数据单元格同时移除');
+
+// 球队 / 位置：从「添加更多列」重新勾选，追加到末尾
+await page.locator('.col-picker input[aria-label="搜索列"]').fill('位置');
+await page.waitForTimeout(140);
+ok((await page.locator('.col-add-section .col-group-title', { hasText: '基础列' }).count()) === 1 && (await page.locator('.col-add-section .col-check', { hasText: '位置' }).count()) === 1, '隐藏的「位置」出现在添加更多列 · 基础列中');
+await page.locator('.col-add-section .col-check', { hasText: '位置' }).click();
+await page.locator('.col-picker input[aria-label="搜索列"]').fill('球队');
+await page.waitForTimeout(140);
+await page.locator('.col-add-section .col-check', { hasText: '球队' }).click();
+await page.locator('.col-picker input[aria-label="搜索列"]').fill('');
+await page.waitForTimeout(140);
+fullOrder = await headerClassOrder();
+ok(fullOrder.includes('team') && fullOrder.includes('pos') && (await page.locator('.players-table tbody td.col-team').count()) === 528 && (await page.locator('.players-table tbody td.col-pos').count()) === 528, '重新勾选后球队/位置列恢复并显示 528 行数据');
+ok(fullOrder.lastIndexOf('team') === fullOrder.length - 1 && fullOrder.lastIndexOf('pos') === fullOrder.length - 2, '重新添加的球队/位置列追加到顺序末尾');
+await page.locator('.col-picker .editor-reset').click();
+await page.waitForTimeout(150);
+fullOrder = await headerClassOrder();
+ok(fullOrder.indexOf('team') < fullOrder.indexOf('pos') && fullOrder.indexOf('pos') < fullOrder.indexOf('ovr'), '「恢复默认」恢复球队 → 位置 → OVR 默认顺序');
+
+// 队伍/位置也可以像属性列一样上下移动（位置移到球队之前）
+await page.locator('.col-order-item[data-col="pos"] button[aria-label="上移 位置"]').click();
+await page.waitForTimeout(150);
+fullOrder = await headerClassOrder();
+ok(fullOrder.indexOf('pos') < fullOrder.indexOf('team') && fullOrder.indexOf('team') < fullOrder.indexOf('ovr'), '「上移」把位置移到球队之前，表格实时重排');
+await page.locator('.col-picker .editor-reset').click();
+await page.waitForTimeout(150);
+
+// 属性列上下移动 / 拖拽徽章到第一列 / 持久化
 const defaultOrder = await headerOrder();
-ok(defaultOrder[0].includes('三分投篮') && defaultOrder[defaultOrder.length - 1].includes('徽章'), '默认列顺序：三分投篮 … 徽章总数');
-ok((await page.locator('.col-picker .col-order-item').count()) === 7, '列设置显示 7 个已显示列的有序列表');
-await page.locator('.col-picker .col-order-item', { hasText: '速度' }).locator('button[aria-label^="上移"]').click();
+ok(defaultOrder[0].includes('三分投篮') && defaultOrder[defaultOrder.length - 1].includes('徽章'), '默认属性列顺序：三分投篮 … 徽章总数');
+await page.locator('.col-order-item[data-col="speed"] button[aria-label^="上移"]').click();
 let reordered = await headerOrder();
 ok(reordered.findIndex((x) => x.includes('速度')) < reordered.findIndex((x) => x.includes('突破扣篮')), '「上移」按钮把速度移到突破扣篮之前，表格实时重排');
-await page.locator('.col-picker .col-order-item', { hasText: '徽章总数' }).dragTo(page.locator('.col-picker .col-order-item', { hasText: '三分投篮' }));
+await page.locator('.col-order-item[data-col="badges"]').dragTo(page.locator('.col-order-item[data-col="team"]'));
 await page.waitForTimeout(220);
 reordered = await headerOrder();
-ok(reordered[0].includes('徽章'), '拖拽「徽章总数」到第一列后，表格徽章列排在首位');
+fullOrder = await headerClassOrder();
+ok(reordered[0].includes('徽章') && fullOrder.indexOf('badges') < fullOrder.indexOf('team'), '拖拽「徽章总数」到第一列后，表格徽章列排在首位');
 await page.keyboard.press('Escape');
 await page.reload({ waitUntil: 'networkidle' });
 await waitRows(page, 528);
 reordered = await headerOrder();
-ok(reordered[0].includes('徽章') && reordered.findIndex((x) => x.includes('速度')) < reordered.findIndex((x) => x.includes('突破扣篮')), '刷新页面后自定义列顺序保持');
-const storedCols = await page.evaluate(() => JSON.parse(localStorage.getItem('scout27.columns.v1') || '[]'));
-ok(storedCols[0] === 'badges' && storedCols.indexOf('speed') < storedCols.indexOf('driving_dunk'), 'localStorage scout27.columns.v1 以有序数组保存列顺序');
+fullOrder = await headerClassOrder();
+ok(reordered[0].includes('徽章') && reordered.findIndex((x) => x.includes('速度')) < reordered.findIndex((x) => x.includes('突破扣篮')) && fullOrder.indexOf('badges') < fullOrder.indexOf('team'), '刷新页面后自定义列顺序（含球队/位置）保持');
+const storedCols = await page.evaluate(() => JSON.parse(localStorage.getItem('scout27.columns.v2') || '[]'));
+ok(storedCols[0] === 'badges' && storedCols.includes('team') && storedCols.indexOf('speed') < storedCols.indexOf('driving_dunk'), 'localStorage scout27.columns.v2 以有序数组保存列顺序');
 await page.locator('.toolbar-actions .btn', { hasText: '列设置' }).click();
 await page.waitForSelector('.col-picker');
 await page.locator('.col-picker .editor-reset').click();
 await page.keyboard.press('Escape');
 const resetOrder = await headerOrder();
-ok(resetOrder[0].includes('三分投篮') && resetOrder[resetOrder.length - 1].includes('徽章'), '「恢复默认」同时恢复默认列顺序');
+const resetFull = await headerClassOrder();
+ok(resetOrder[0].includes('三分投篮') && resetOrder[resetOrder.length - 1].includes('徽章') && resetFull.indexOf('team') < resetFull.indexOf('pos') && resetFull.indexOf('pos') < resetFull.indexOf('ovr'), '「恢复默认」同时恢复球队/位置/OVR 与属性列默认顺序');
+
+// v1 旧列配置自动迁移：旧版本只有属性/徽章，球队/位置/OVR 从未隐藏，迁移时自动补到最前
+await page.evaluate(() => {
+  localStorage.removeItem('scout27.columns.v2');
+  localStorage.setItem('scout27.columns.v1', JSON.stringify(['three_point_shot', 'badges']));
+});
+await page.reload({ waitUntil: 'networkidle' });
+await waitRows(page, 528);
+await page.waitForFunction(() => !!localStorage.getItem('scout27.columns.v2'));
+const migrated = await page.evaluate(() => JSON.parse(localStorage.getItem('scout27.columns.v2') || '[]'));
+ok(migrated.join(',') === 'team,pos,ovr,three_point_shot,badges', '旧版 scout27.columns.v1 自动迁移为 v2：球队/位置/OVR 保留并排在旧列之前');
+const migratedHeader = await headerClassOrder();
+ok(migratedHeader.indexOf('team') < migratedHeader.indexOf('pos') && migratedHeader.indexOf('pos') < migratedHeader.indexOf('ovr') && migratedHeader.includes('attr') && migratedHeader.includes('badges'), '迁移后表格正确显示球队/位置/OVR 与旧属性/徽章列');
+// 恢复默认，供后续测试使用
+await page.locator('.toolbar-actions .btn', { hasText: '列设置' }).click();
+await page.waitForSelector('.col-picker');
+await page.locator('.col-picker .editor-reset').click();
+await page.keyboard.press('Escape');
+await page.waitForTimeout(120);
+
+console.log('5.2 悬浮信息：姓名体测数据 & 徽章分档计数');
+const hoverRow = page.locator('.players-table tbody tr').first();
+await hoverRow.locator('.player-link').hover();
+await page.waitForSelector('.player-hover-card');
+const playerTip = await page.locator('.player-hover-card').innerText();
+ok(playerTip.includes('维克托·文班亚马') && playerTip.includes('Victor Wembanyama'), '鼠标经过姓名显示球员中文名 + 英文名悬浮卡');
+const vitals = await page.locator('.player-hover-card .player-hover-stat').evaluateAll((els) => Object.fromEntries(els.map((e) => [e.getAttribute('data-stat'), e.innerText.replace(/\s+/g, ' ').trim()])));
+ok(vitals.height.includes('身高') && vitals.height.includes('224 cm') && vitals.height.includes(`7'4"`), '姓名悬浮卡显示身高：224 cm / 7\'4"');
+ok(vitals.wingspan.includes('臂展') && vitals.wingspan.includes('244 cm') && vitals.wingspan.includes(`8'0"`), '姓名悬浮卡显示臂展：244 cm / 8\'0"');
+ok(vitals.weight.includes('体重') && vitals.weight.includes('106 kg') && vitals.weight.includes('235lbs'), '姓名悬浮卡显示体重：106 kg / 235lbs');
+await page.screenshot({ path: '/tmp/scout-hover-player.png' });
+await page.mouse.move(500, 400);
+await page.waitForTimeout(120);
+ok((await page.locator('.player-hover-card').count()) === 0, '鼠标离开姓名后体测悬浮卡消失');
+await hoverRow.locator('td.col-badges').hover();
+await page.waitForSelector('.badge-hover-card');
+const badgeTip = await page.locator('.badge-hover-card').innerText();
+ok(badgeTip.includes('徽章分布') && badgeTip.includes('共 33 枚'), '鼠标经过徽章显示徽章分布悬浮卡与总数 33 枚');
+const tierCounts = await page.locator('.badge-hover-card .badge-hover-row').evaluateAll((els) => Object.fromEntries(els.map((e) => [e.getAttribute('data-tier'), Number(e.querySelector('b')?.textContent || 0)])));
+ok(tierCounts.legendary === 0 && tierCounts.hall_of_fame === 6 && tierCounts.gold === 9 && tierCounts.silver === 9 && tierCounts.bronze === 9 && tierCounts.total === 33, '徽章悬浮卡显示各等级具体个数：传奇 0 / 名人堂 6 / 金 9 / 银 9 / 铜 9 / 总计 33');
+await page.screenshot({ path: '/tmp/scout-hover-badges.png' });
+await page.mouse.move(500, 400);
+await page.waitForTimeout(120);
+ok((await page.locator('.badge-hover-card').count()) === 0, '鼠标离开徽章区域后分布悬浮卡消失');
 
 console.log('6. 球员详情：概览 / 属性 / 徽章 / 热区');
 const ps = page.getByPlaceholder('搜索球员：中文名 / English / 别名');
@@ -318,7 +415,7 @@ ok(!!cpBox && Math.abs(cpBox.width - 390) < 1 && Math.abs(cpBox.x) < 1 && Math.a
 ok(await page.locator('.col-picker-backdrop').isVisible(), '移动端列设置带遮罩层');
 ok(await page.locator('.col-picker-grabber').isVisible(), '移动端列设置显示顶部拖动手柄');
 ok(await page.locator('.col-picker-foot').isVisible(), '移动端列设置显示底部已选数量与完成按钮');
-ok((await page.locator('.col-order-item').count()) === 7 && (await page.locator('.col-order-item').first().boundingBox())?.height >= 44, '移动端列设置显示可触控排序列表（每项 ≥44px，7 个已显示列）');
+ok((await page.locator('.col-order-item').count()) === 10 && (await page.locator('.col-order-item').first().boundingBox())?.height >= 44, '移动端列设置显示可触控排序列表（每项 ≥44px，10 个已显示列含球队/位置）');
 const cbSize = await page.locator('.col-picker-list .checkbox-ui').first().evaluate((el) => el.getBoundingClientRect().width);
 const rowHeight = await page.locator('.col-picker-list .col-check').first().evaluate((el) => el.getBoundingClientRect().height);
 ok(cbSize >= 21 && rowHeight >= 44, '移动端列设置复选框 22px、选项触控高度 ≥44px');

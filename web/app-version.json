@@ -1,7 +1,7 @@
 {
-  "version": "1.0.1",
-  "frontendVersion": "1.0.1",
+  "version": "1.0.2",
+  "frontendVersion": "1.0.2",
   "dataVersion": "1.0.1",
   "updatedAt": "2026-12-24",
-  "notes": "球员库、阵容、收藏夹、白天/夜间主题、移动端优化、本地缓存与列排序"
+  "notes": "列设置支持球队/位置/OVR 与自定义列顺序、姓名与徽章悬浮信息、移动端固定表头、加载动画与 IndexedDB 本地缓存、在线版本更新"
 }

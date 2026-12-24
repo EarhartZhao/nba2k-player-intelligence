@@ -1,4 +1,5 @@
 import { useEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { Dispatch, SetStateAction } from 'react';
 import type { FiltersState, Meta, Player, Range, SortState } from '../types';
 import {
@@ -29,7 +30,8 @@ interface Props {
   setVisibleCols: (cols: string[]) => void;
 }
 
-const DEFAULT_COLS = ['three_point_shot', 'mid_range_shot', 'driving_dunk', 'speed', 'ball_handle', 'perimeter_defense', 'badges'];
+const BASE_COLS = ['team', 'pos', 'ovr'] as const;
+const DEFAULT_COLS = ['team', 'pos', 'ovr', 'three_point_shot', 'mid_range_shot', 'driving_dunk', 'speed', 'ball_handle', 'perimeter_defense', 'badges'];
 
 export default function ResultsTable({
   meta, filters, setFilters, filtered, sort, setSort, selectedKey, onSelect, favorites, onToggleFavorite,
@@ -40,6 +42,12 @@ export default function ResultsTable({
   const [dragCol, setDragCol] = useState<string | null>(null);
   const [dragOverCol, setDragOverCol] = useState<string | null>(null);
   const pickerRef = useRef<HTMLDivElement>(null);
+  type HoverInfo = { kind: 'player' | 'badges'; player: Player; rect: DOMRect };
+  const [hoverInfo, setHoverInfo] = useState<HoverInfo | null>(null);
+  const showHover = (kind: HoverInfo['kind'], player: Player, target: HTMLElement) => {
+    setHoverInfo({ kind, player, rect: target.getBoundingClientRect() });
+  };
+  const hideHover = () => setHoverInfo(null);
 
   useEffect(() => {
     if (!pickerOpen) return;
@@ -63,10 +71,23 @@ export default function ResultsTable({
     return () => { document.body.style.overflow = prev; };
   }, [pickerOpen]);
 
+  // Rich hover cards are anchored to a viewport rect; close them when the page/table scrolls or resizes.
+  useEffect(() => {
+    if (!hoverInfo) return;
+    const clear = () => setHoverInfo(null);
+    window.addEventListener('scroll', clear, true);
+    window.addEventListener('resize', clear);
+    return () => {
+      window.removeEventListener('scroll', clear, true);
+      window.removeEventListener('resize', clear);
+    };
+  }, [hoverInfo]);
+
   const activeCount = countActiveFilters(filters, meta);
   const activeAttrKeys = Object.keys(filters.attrs).filter((k) => meta.bounds.attrs[k] && isRangeActive(filters.attrs[k], meta.bounds.attrs[k]));
-  // `visibleCols` is the persisted ordered list of attribute/badge columns; render it in exactly that order.
-  const orderedCols = Array.from(new Set(visibleCols.filter((c) => c === 'badges' || !!meta.attrDefs[c])));
+  const isDataCol = (c: string) => c === 'team' || c === 'pos' || c === 'ovr' || c === 'badges' || !!meta.attrDefs[c];
+  // `visibleCols` is the persisted ordered list of data columns (team/pos/OVR/attributes/badges); render it in exactly that order.
+  const orderedCols = Array.from(new Set(visibleCols.filter(isDataCol)));
 
   // Applying an attribute filter reveals that attribute as a column; append it so the user's custom order is preserved.
   useEffect(() => {
@@ -162,6 +183,9 @@ export default function ResultsTable({
   };
 
   const colLabel = (key: string) => {
+    if (key === 'team') return { zh: '球队', en: 'Team' };
+    if (key === 'pos') return { zh: '位置', en: 'Position' };
+    if (key === 'ovr') return { zh: '综合评分', en: 'OVR' };
     if (key === 'badges') return { zh: '徽章总数', en: 'Total Badges' };
     const d = meta.attrDefs[key];
     return { zh: d?.zh ?? key, en: d?.en ?? '' };
@@ -204,6 +228,82 @@ export default function ResultsTable({
     [searchColGroups, visibleCols],
   );
   const badgesHidden = !visibleCols.includes('badges') && (!colSearch.trim() || textMatchesAny(['徽章 总数 Badges'], colSearch));
+  const baseHiddenCols = BASE_COLS.filter((c) => !visibleCols.includes(c) && (!colSearch.trim() || textMatchesAny([colLabel(c).zh, colLabel(c).en], colSearch)));
+
+  let hoverCard = null;
+  if (hoverInfo) {
+    const hp = hoverInfo.player;
+    const isPlayerCard = hoverInfo.kind === 'player';
+    const cardW = isPlayerCard ? 326 : 236;
+    const estH = isPlayerCard ? 138 : 236;
+    const margin = 12, gap = 10;
+    let left = hoverInfo.rect.left + hoverInfo.rect.width / 2 - cardW / 2;
+    left = Math.max(margin, Math.min(left, window.innerWidth - cardW - margin));
+    let top = hoverInfo.rect.top - estH - gap;
+    if (top < margin) top = hoverInfo.rect.bottom + gap;
+    top = Math.max(margin, Math.min(top, window.innerHeight - estH - margin));
+    if (isPlayerCard) {
+      hoverCard = createPortal(
+        <div className="hover-card player-hover-card" role="tooltip" style={{ left, top, width: cardW }}>
+          <div className="hover-card-head">
+            <b>{hp.nameZh}</b>
+            <small>{hp.name}</small>
+          </div>
+          <div className="player-hover-stats">
+            <div className="player-hover-stat" data-stat="height">
+              <span>身高 <small>Height</small></span>
+              <b>{hp.htCm != null ? `${hp.htCm} cm` : '—'}</b>
+              <em>{hp.htDisp || '暂无数据'}</em>
+            </div>
+            <div className="player-hover-stat" data-stat="wingspan">
+              <span>臂展 <small>Wingspan</small></span>
+              <b>{hp.wsCm != null ? `${hp.wsCm} cm` : '—'}</b>
+              <em>{hp.wsDisp || '暂无数据'}</em>
+            </div>
+            <div className="player-hover-stat" data-stat="weight">
+              <span>体重 <small>Weight</small></span>
+              <b>{hp.wtKg != null ? `${hp.wtKg} kg` : (hp.wtLbs != null ? `${hp.wtLbs} lbs` : '—')}</b>
+              <em>{hp.wtDisp || (hp.wtLbs != null ? `${hp.wtLbs} lbs` : '暂无数据')}</em>
+            </div>
+          </div>
+        </div>,
+        document.body,
+      );
+    } else {
+      const badgeRows = [...meta.tiers].sort((a, b) => b.rank - a.rank).map((tier) => {
+        const idx = meta.badgeCountOrder.indexOf(tier.key);
+        const count = idx >= 0 ? hp.bc[idx] ?? 0 : 0;
+        return { tier, count };
+      });
+      const totalIdx = meta.badgeCountOrder.indexOf('total');
+      const badgeTotal = totalIdx >= 0 && hp.bc[totalIdx] != null ? hp.bc[totalIdx] as number : badgeRows.reduce((sum, r) => sum + r.count, 0);
+      hoverCard = createPortal(
+        <div className="hover-card badge-hover-card" role="tooltip" style={{ left, top, width: cardW }}>
+          <div className="hover-card-head badge-hover-head">
+            <b>徽章分布</b>
+            <span>共 {badgeTotal} 枚</span>
+          </div>
+          <div className="badge-hover-list">
+            {badgeRows.map(({ tier, count }) => (
+              <div className="badge-hover-row" data-tier={tier.key} key={tier.key}>
+                <span className="badge-hover-label">
+                  <i className="badge-hover-dot" style={{ background: tier.color }} />
+                  {tier.zh}<small>{tier.en}</small>
+                </span>
+                <b>{count}</b>
+              </div>
+            ))}
+            <div className="badge-hover-row total" data-tier="total">
+              <span className="badge-hover-label">总计<small>Total Badges</small></span>
+              <b>{badgeTotal}</b>
+            </div>
+          </div>
+          <div className="badge-hover-note">按徽章等级统计 · {hp.nameZh}</div>
+        </div>,
+        document.body,
+      );
+    }
+  }
 
   return (
     <main className="main-panel">
@@ -262,7 +362,7 @@ export default function ResultsTable({
                   </div>
                   <div className="col-order-list" role="list" aria-label="已显示列排序列表">
                     {visibleCols.length === 0 && (
-                      <div className="col-order-empty">还没有显示任何属性列，从下方勾选添加。</div>
+                      <div className="col-order-empty">还没有显示任何数据列，从下方勾选添加。</div>
                     )}
                     {visibleCols.map((col, idx) => {
                       const label = colLabel(col);
@@ -310,6 +410,21 @@ export default function ResultsTable({
                       <b>添加更多列</b>
                       <small>勾选后追加到顺序末尾</small>
                     </div>
+                    {baseHiddenCols.length > 0 && (
+                      <div className="col-group">
+                        <div className="col-group-title">基础列 <small>Basic Columns</small></div>
+                        {baseHiddenCols.map((ck) => {
+                          const label = colLabel(ck);
+                          return (
+                            <label key={ck} className="col-check">
+                              <input type="checkbox" checked={false} onChange={() => toggleCol(ck)} />
+                              <span className="checkbox-ui"><IconCheck size={12} /></span>
+                              <span>{label.zh} <small>{label.en}</small></span>
+                            </label>
+                          );
+                        })}
+                      </div>
+                    )}
                     {badgesHidden && (
                       <label className="col-check">
                         <input type="checkbox" checked={false} onChange={() => toggleCol('badges')} />
@@ -332,7 +447,7 @@ export default function ResultsTable({
                         })}
                       </div>
                     ))}
-                    {!badgesHidden && addColGroups.length === 0 && (
+                    {baseHiddenCols.length === 0 && !badgesHidden && addColGroups.length === 0 && (
                       <div className="col-add-empty">
                         {colSearch.trim() ? '没有匹配的未显示列。' : '全部属性列均已显示。'}
                       </div>
@@ -340,7 +455,7 @@ export default function ResultsTable({
                   </div>
                 </div>
                 <div className="col-picker-foot">
-                  <span>已显示 {visibleCols.length} 个属性列 · 顺序已保存</span>
+                  <span>已显示 {visibleCols.length} 个数据列 · 顺序已保存</span>
                   <button type="button" className="btn btn-primary small" onClick={() => setPickerOpen(false)}>完成</button>
                 </div>
               </div>
@@ -381,16 +496,28 @@ export default function ResultsTable({
                 <th className={`sortable col-player ${sort.key === 'name' ? 'sorted' : ''}`}>
                   <button type="button" onClick={() => toggleSort('name')}>球员 <span>{sortIcon('name')}</span></button>
                 </th>
-                <th className={`sortable col-team ${sort.key === 'team' ? 'sorted' : ''}`}>
-                  <button type="button" onClick={() => toggleSort('team')}>球队 <span>{sortIcon('team')}</span></button>
-                </th>
-                <th className={`sortable col-pos ${sort.key === 'pos' ? 'sorted' : ''}`}>
-                  <button type="button" onClick={() => toggleSort('pos')}>位置 <span>{sortIcon('pos')}</span></button>
-                </th>
-                <th className={`sortable col-ovr ${sort.key === 'overall' ? 'sorted' : ''}`}>
-                  <button type="button" onClick={() => toggleSort('overall')}>OVR <span>{sortIcon('overall')}</span></button>
-                </th>
                 {orderedCols.map((col) => {
+                  if (col === 'team') {
+                    return (
+                      <th key="team" className={`sortable col-team ${sort.key === 'team' ? 'sorted' : ''}`}>
+                        <button type="button" onClick={() => toggleSort('team')}>球队 <span>{sortIcon('team')}</span></button>
+                      </th>
+                    );
+                  }
+                  if (col === 'pos') {
+                    return (
+                      <th key="pos" className={`sortable col-pos ${sort.key === 'pos' ? 'sorted' : ''}`}>
+                        <button type="button" onClick={() => toggleSort('pos')}>位置 <span>{sortIcon('pos')}</span></button>
+                      </th>
+                    );
+                  }
+                  if (col === 'ovr') {
+                    return (
+                      <th key="ovr" className={`sortable col-ovr ${sort.key === 'overall' ? 'sorted' : ''}`}>
+                        <button type="button" onClick={() => toggleSort('overall')}>OVR <span>{sortIcon('overall')}</span></button>
+                      </th>
+                    );
+                  }
                   if (col === 'badges') {
                     return (
                       <th key="badges" className={`sortable col-attr col-badges ${sort.key === 'badges' ? 'sorted' : ''}`}>
@@ -453,28 +580,55 @@ export default function ResultsTable({
                       <div className="player-cell">
                         <Monogram name={p.name} size={32} />
                         <div className="player-cell-text">
-                          <button type="button" className="player-link" onClick={(e) => { e.stopPropagation(); onSelect(p.key); }} title={`${p.nameZh} / ${p.name}`}>
+                          <button
+                            type="button"
+                            className="player-link"
+                            onClick={(e) => { e.stopPropagation(); setHoverInfo(null); onSelect(p.key); }}
+                            onMouseEnter={(e) => showHover('player', p, e.currentTarget)}
+                            onMouseLeave={hideHover}
+                            onFocus={(e) => showHover('player', p, e.currentTarget)}
+                            onBlur={hideHover}
+                            aria-label={`${p.nameZh}（${p.name}）— 查看身高、臂展、体重`}
+                          >
                             {p.nameZh}
                           </button>
                           <div className="player-cell-sub" title={p.name}>{p.name}</div>
                         </div>
                       </div>
                     </td>
-                    <td className="col-team" title={`${p.teamZh} / ${p.teamEn}`}>
-                      <span className="team-cell">{p.teamZh}</span>
-                    </td>
-                    <td className="col-pos">
-                      <span className="pos-text">{p.pos.join(' / ')}</span>
-                    </td>
-                    <td className="col-ovr">
-                      {p.avail ? <OvrChip value={p.ovr} delta={p.delta} size="sm" /> : <span className="na-badge" title="站点此版本未提供评分">无评分</span>}
-                    </td>
                     {orderedCols.map((col) => {
+                      if (col === 'team') {
+                        return (
+                          <td key="team" className="col-team" title={`${p.teamZh} / ${p.teamEn}`}>
+                            <span className="team-cell">{p.teamZh}</span>
+                          </td>
+                        );
+                      }
+                      if (col === 'pos') {
+                        return (
+                          <td key="pos" className="col-pos">
+                            <span className="pos-text">{p.pos.join(' / ')}</span>
+                          </td>
+                        );
+                      }
+                      if (col === 'ovr') {
+                        return (
+                          <td key="ovr" className="col-ovr">
+                            {p.avail ? <OvrChip value={p.ovr} delta={p.delta} size="sm" /> : <span className="na-badge" title="站点此版本未提供评分">无评分</span>}
+                          </td>
+                        );
+                      }
                       if (col === 'badges') {
                         const total = totalBadges(p);
                         const goldPlus = p.badges.filter(([, r]) => r >= 3).length;
                         return (
-                          <td key="badges" className="col-attr col-badges">
+                          <td
+                            key="badges"
+                            className="col-attr col-badges badge-hover-target"
+                            onMouseEnter={(e) => showHover('badges', p, e.currentTarget)}
+                            onMouseLeave={hideHover}
+                            aria-label={`${p.nameZh} 徽章总数 ${total}，悬停查看各等级徽章个数`}
+                          >
                             <div className="badge-count-cell">
                               <span className={total > 0 ? 'badge-total' : 'badge-total zero'}>{total}</span>
                               {goldPlus > 0 && <small>金+ {goldPlus}</small>}
@@ -501,6 +655,7 @@ export default function ResultsTable({
         <span>显示 <b>{filtered.length.toLocaleString()}</b> 个球员版本 · 点击任意一行打开球探报告</span>
         <span className="foot-legend"><i className="dot dot-elite" />90+ <i className="dot dot-great" />85+ <i className="dot dot-good" />75+ <i className="dot dot-low" />75 以下</span>
       </div>
+      {hoverCard}
     </main>
   );
 }

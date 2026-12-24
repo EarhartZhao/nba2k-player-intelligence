@@ -1,8 +1,8 @@
 {
   "assertions": 20,
   "passed": 20,
-  "firstLoadMs": 1575,
-  "secondLoadMs": 1356,
+  "firstLoadMs": 1645,
+  "secondLoadMs": 1360,
   "checks": [
     {
       "label": "首屏出现独立加载界面 #boot-splash",
@@ -25,7 +25,7 @@
       "pass": true
     },
     {
-      "label": "加载界面有实际展示时间（首次 1575ms）",
+      "label": "加载界面有实际展示时间（首次 1645ms）",
       "pass": true
     },
     {
@@ -69,7 +69,7 @@
       "pass": true
     },
     {
-      "label": "本地缓存路径比首次下载更快（1356ms < 1575ms）",
+      "label": "本地缓存路径比首次下载更快（1360ms < 1645ms）",
       "pass": true
     },
     {
