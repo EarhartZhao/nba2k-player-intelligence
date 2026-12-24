@@ -1,0 +1,90 @@
+{
+  "assertions": 21,
+  "passed": 21,
+  "checks": [
+    {
+      "label": "当前构建版本为 1.0.1",
+      "pass": true
+    },
+    {
+      "label": "v1.0.2 构建生成新的版本、前端哈希与 buildId",
+      "pass": true
+    },
+    {
+      "label": "测试结束后最终 dist 已恢复为 1.0.1 当前版本",
+      "pass": true
+    },
+    {
+      "label": "页头显示当前版本 v1.0.1",
+      "pass": true
+    },
+    {
+      "label": "版本一致时不显示更新按钮",
+      "pass": true
+    },
+    {
+      "label": "更新前收藏已写入 localStorage",
+      "pass": true
+    },
+    {
+      "label": "检测到新版本并显示「发现新版本 v1.0.2」按钮",
+      "pass": true
+    },
+    {
+      "label": "更新按钮同时显示当前版本、目标版本与更新原因（前端 + 数据）",
+      "pass": true
+    },
+    {
+      "label": "点击更新前仍显示当前版本 v1.0.1",
+      "pass": true
+    },
+    {
+      "label": "点击更新后按钮进入进度状态并显示目标版本 v1.0.2",
+      "pass": true
+    },
+    {
+      "label": "更新后以新 buildId 重新加载页面",
+      "pass": true
+    },
+    {
+      "label": "更新完成后页头显示更新后的版本 v1.0.2",
+      "pass": true
+    },
+    {
+      "label": "更新后最新数据正常渲染（528 位现役球员）",
+      "pass": true
+    },
+    {
+      "label": "更新过程重新请求版本清单 version.json",
+      "pass": true
+    },
+    {
+      "label": "更新过程绕过缓存下载最新球员数据",
+      "pass": true
+    },
+    {
+      "label": "更新过程获取最新前端入口页面 index.html",
+      "pass": true
+    },
+    {
+      "label": "更新过程预取最新前端 JS 与 CSS 资源",
+      "pass": true
+    },
+    {
+      "label": "最新球员数组已重新写入 IndexedDB（savedAt 更新、2,294 个版本完整）",
+      "pass": true
+    },
+    {
+      "label": "更新后原有收藏数据保持不变",
+      "pass": true
+    },
+    {
+      "label": "更新到 v1.0.2 后不再显示旧版本更新按钮",
+      "pass": true
+    },
+    {
+      "label": "更新过程无控制台/脚本错误：[]",
+      "pass": true
+    }
+  ]
+}

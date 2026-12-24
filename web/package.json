@@ -1,0 +1,29 @@
+{
+  "name": "nba2k27-scout",
+  "private": true,
+  "version": "1.0.1",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1 --port 5173",
+    "build": "tsc --noEmit && vite build && node scripts/write-build-meta.mjs",
+    "preview": "vite preview --host 127.0.0.1 --port 4173",
+    "typecheck": "tsc --noEmit",
+    "test:e2e": "node scripts/e2e.mjs",
+    "test:features": "node scripts/e2e-features.mjs",
+    "test:e2e:all": "node scripts/e2e.mjs && node scripts/e2e-features.mjs && node scripts/e2e-cache.mjs && node scripts/e2e-update.mjs",
+    "test:cache": "node scripts/e2e-cache.mjs",
+    "test:update": "node scripts/e2e-update.mjs"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.0.0",
+    "@types/react-dom": "^19.0.0",
+    "@vitejs/plugin-react": "^6.0.0",
+    "playwright-core": "^1.66.1",
+    "typescript": "^5.9.0",
+    "vite": "^8.4.6"
+  }
+}

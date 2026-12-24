@@ -1,0 +1,16 @@
+import { chromium } from 'playwright-core';
+const browser = await chromium.launch({ executablePath: '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', headless: true, args: ['--disable-gpu'] });
+const page = await browser.newPage({ viewport: { width: 1440, height: 950 }, deviceScaleFactor: 1 });
+const errors = [];
+page.on('pageerror', (e) => errors.push('PAGEERROR ' + e.message));
+page.on('console', (m) => { if (m.type() === 'error') errors.push('CONSOLE ' + m.text()); });
+await page.goto('http://127.0.0.1:4173/', { waitUntil: 'networkidle' });
+await page.waitForSelector('.players-table tbody tr', { timeout: 10000 });
+console.log('title:', await page.title());
+console.log('rows:', await page.locator('.players-table tbody tr').count());
+console.log('heading:', await page.locator('.results-title').innerText());
+console.log('meta:', await page.locator('.results-meta').innerText());
+console.log('first row:', (await page.locator('.players-table tbody tr').first().innerText()).replace(/\n+/g, ' | '));
+console.log('errors:', errors);
+await page.screenshot({ path: '/tmp/scout-initial.png', fullPage: false });
+await browser.close();

@@ -1,0 +1,6410 @@
+{
+ "updated": "2026-12-24",
+ "count": 1601,
+ "names": {
+  "A.J. Green": {
+   "zh": "AJ·格林",
+   "source": "hupu"
+  },
+  "A.J. Johnson": {
+   "zh": "AJ·约翰逊",
+   "source": "hupu"
+  },
+  "AJ Dybantsa": {
+   "zh": "AJ·迪班萨",
+   "source": "hupu"
+  },
+  "Aaron Gordon": {
+   "zh": "阿龙·戈登",
+   "source": "hupu"
+  },
+  "Aaron Nesmith": {
+   "zh": "阿龙·内史密斯",
+   "source": "hupu"
+  },
+  "Aaron Wiggins": {
+   "zh": "阿龙·威金斯",
+   "source": "hupu"
+  },
+  "Ace Bailey": {
+   "zh": "埃斯·贝利",
+   "source": "hupu"
+  },
+  "Aday Mara": {
+   "zh": "阿代·马拉",
+   "source": "hupu"
+  },
+  "Adem Bona": {
+   "zh": "阿德姆·博纳",
+   "source": "hupu"
+  },
+  "Adou Thiero": {
+   "zh": "阿杜·蒂耶罗",
+   "source": "hupu"
+  },
+  "Ajay Mitchell": {
+   "zh": "阿杰·米切尔",
+   "source": "hupu"
+  },
+  "Al Horford": {
+   "zh": "艾尔·霍福德",
+   "source": "hupu"
+  },
+  "Alex Caruso": {
+   "zh": "亚历克斯·卡鲁索",
+   "source": "hupu"
+  },
+  "Alex Karaban": {
+   "zh": "亚历克斯·卡拉班",
+   "source": "hupu"
+  },
+  "Alex Morales": {
+   "zh": "亚历克斯·莫拉莱斯",
+   "source": "hupu"
+  },
+  "Alexandre Sarr": {
+   "zh": "亚历山大·萨尔",
+   "source": "manual"
+  },
+  "Alijah Martin": {
+   "zh": "阿利贾·马丁",
+   "source": "hupu"
+  },
+  "Allen Graves": {
+   "zh": "艾伦·格雷夫斯",
+   "source": "hupu"
+  },
+  "Allen Iverson": {
+   "zh": "阿伦·艾弗森",
+   "source": "studio"
+  },
+  "Alonzo Mourning": {
+   "zh": "阿隆佐·莫宁",
+   "source": "studio"
+  },
+  "Alperen Sengun": {
+   "zh": "阿尔佩伦·申京",
+   "source": "studio"
+  },
+  "Alpha Diallo": {
+   "zh": "阿尔法·迪亚洛",
+   "source": "hupu"
+  },
+  "Amari Williams": {
+   "zh": "阿马里·威廉姆斯",
+   "source": "hupu"
+  },
+  "Amen Thompson": {
+   "zh": "阿门·汤普森",
+   "source": "studio"
+  },
+  "Andre Drummond": {
+   "zh": "安德烈·德拉蒙德",
+   "source": "hupu"
+  },
+  "Andrew Nembhard": {
+   "zh": "安德鲁·内姆布哈德",
+   "source": "hupu"
+  },
+  "Andrew Wiggins": {
+   "zh": "安德鲁·威金斯",
+   "source": "hupu"
+  },
+  "Anfernee Simons": {
+   "zh": "安芬尼·西蒙斯",
+   "source": "hupu"
+  },
+  "Anthony Black": {
+   "zh": "安东尼·布莱克",
+   "source": "hupu"
+  },
+  "Anthony Davis": {
+   "zh": "安东尼·戴维斯",
+   "source": "hupu"
+  },
+  "Anthony Edwards": {
+   "zh": "安东尼·爱德华兹",
+   "source": "studio"
+  },
+  "Anthony Gill": {
+   "zh": "安东尼·吉尔",
+   "source": "hupu"
+  },
+  "Ariel Hukporti": {
+   "zh": "阿里尔·胡克波尔蒂",
+   "source": "hupu"
+  },
+  "Arthur Kaluma": {
+   "zh": "亚瑟·卡鲁玛",
+   "source": "hupu"
+  },
+  "Asa Newell": {
+   "zh": "阿萨·纽厄尔",
+   "source": "hupu"
+  },
+  "Ausar Thompson": {
+   "zh": "奥萨尔·汤普森",
+   "source": "studio"
+  },
+  "Austin Reaves": {
+   "zh": "奥斯汀·里夫斯",
+   "source": "studio"
+  },
+  "Ayo Dosunmu": {
+   "zh": "阿约·多森姆",
+   "source": "hupu"
+  },
+  "Baba Miller": {
+   "zh": "巴巴·米勒",
+   "source": "hupu"
+  },
+  "Bam Adebayo": {
+   "zh": "巴姆·阿德巴约",
+   "source": "studio"
+  },
+  "Baron Davis": {
+   "zh": "拜伦·戴维斯",
+   "source": "studio"
+  },
+  "Baylor Scheierman": {
+   "zh": "贝勒·沙伊尔曼",
+   "source": "hupu"
+  },
+  "Ben Saraf": {
+   "zh": "本·萨拉夫",
+   "source": "hupu"
+  },
+  "Ben Sheppard": {
+   "zh": "本·谢泼德",
+   "source": "hupu"
+  },
+  "Ben Simmons": {
+   "zh": "本·西蒙斯",
+   "source": "hupu"
+  },
+  "Ben Wallace": {
+   "zh": "本·华莱士",
+   "source": "studio"
+  },
+  "Bennedict Mathurin": {
+   "zh": "本尼迪克特·马瑟林",
+   "source": "hupu"
+  },
+  "Bennett Stirtz": {
+   "zh": "本内特·斯特茨",
+   "source": "hupu"
+  },
+  "Bilal Coulibaly": {
+   "zh": "比拉尔·库利巴利",
+   "source": "hupu"
+  },
+  "Bill Russell": {
+   "zh": "比尔·拉塞尔",
+   "source": "studio"
+  },
+  "Blake Griffin": {
+   "zh": "布雷克·格里芬",
+   "source": "studio"
+  },
+  "Blake Wesley": {
+   "zh": "布雷克·韦斯利",
+   "source": "hupu"
+  },
+  "Bob Cousy": {
+   "zh": "鲍勃·库西",
+   "source": "studio"
+  },
+  "Bobby Portis Jr.": {
+   "zh": "博比·波蒂斯",
+   "source": "hupu"
+  },
+  "Bogdan Bogdanovic": {
+   "zh": "波格丹·波格丹诺维奇",
+   "source": "hupu"
+  },
+  "Bogoljub Markovic": {
+   "zh": "博戈柳布·马尔科维奇",
+   "source": "hupu"
+  },
+  "Bones Hyland": {
+   "zh": "纳肖恩·海兰德",
+   "source": "hupu"
+  },
+  "Braden Smith": {
+   "zh": "布雷登·史密斯",
+   "source": "hupu"
+  },
+  "Bradley Beal": {
+   "zh": "布拉德利·比尔",
+   "source": "hupu"
+  },
+  "Branden Carlson": {
+   "zh": "布兰登·卡尔森",
+   "source": "hupu"
+  },
+  "Brandin Podziemski": {
+   "zh": "布兰丁·波杰姆斯基",
+   "source": "hupu"
+  },
+  "Brandon Ingram": {
+   "zh": "布兰登·英格拉姆",
+   "source": "hupu"
+  },
+  "Brandon Miller": {
+   "zh": "布兰登·米勒",
+   "source": "hupu"
+  },
+  "Brandon Williams": {
+   "zh": "布兰登·威廉姆斯",
+   "source": "hupu"
+  },
+  "Brayden Burries": {
+   "zh": "布雷登·伯里斯",
+   "source": "hupu"
+  },
+  "Brice Sensabaugh": {
+   "zh": "布赖斯·森萨博",
+   "source": "hupu"
+  },
+  "Bronny James Jr.": {
+   "zh": "布朗尼·詹姆斯",
+   "source": "hupu"
+  },
+  "Brook Lopez": {
+   "zh": "布鲁克·洛佩斯",
+   "source": "hupu"
+  },
+  "Brooks Barnhizer": {
+   "zh": "布鲁克斯·巴恩海泽",
+   "source": "hupu"
+  },
+  "Bruce Thornton": {
+   "zh": "布鲁斯·桑顿",
+   "source": "hupu"
+  },
+  "Bryce Hopkins": {
+   "zh": "布莱斯·霍普金斯",
+   "source": "hupu"
+  },
+  "Bryce McGowens": {
+   "zh": "布赖斯·麦高文斯",
+   "source": "hupu"
+  },
+  "Buddy Hield": {
+   "zh": "巴迪·希尔德",
+   "source": "hupu"
+  },
+  "C.J. McCollum": {
+   "zh": "CJ·麦科勒姆",
+   "source": "hupu"
+  },
+  "Cade Cunningham": {
+   "zh": "凯德·坎宁安",
+   "source": "studio"
+  },
+  "Caleb Love": {
+   "zh": "凯莱布·乐福",
+   "source": "hupu"
+  },
+  "Caleb Martin": {
+   "zh": "凯莱布·马丁",
+   "source": "hupu"
+  },
+  "Caleb Wilson": {
+   "zh": "凯勒布·威尔逊",
+   "source": "hupu"
+  },
+  "Cam Christie": {
+   "zh": "卡姆·克里斯蒂",
+   "source": "hupu"
+  },
+  "Cam Spencer": {
+   "zh": "卡梅隆·斯宾塞",
+   "source": "hupu"
+  },
+  "Cam Thomas": {
+   "zh": "卡梅伦·托马斯",
+   "source": "hupu"
+  },
+  "Cam Whitmore": {
+   "zh": "卡姆·惠特莫尔",
+   "source": "hupu"
+  },
+  "Cameron Boozer": {
+   "zh": "卡梅隆·布泽尔",
+   "source": "hupu"
+  },
+  "Cameron Carr": {
+   "zh": "卡梅隆·卡尔",
+   "source": "hupu"
+  },
+  "Cameron Johnson": {
+   "zh": "卡梅伦·约翰逊",
+   "source": "hupu"
+  },
+  "Caris LeVert": {
+   "zh": "卡里斯·勒韦尔",
+   "source": "hupu"
+  },
+  "Carlton Carrington": {
+   "zh": "卡尔顿·卡林顿",
+   "source": "manual"
+  },
+  "Carmelo Anthony": {
+   "zh": "卡梅隆·安东尼",
+   "source": "studio"
+  },
+  "Carson Cooper": {
+   "zh": "卡森·库珀",
+   "source": "hupu"
+  },
+  "Carter Bryant": {
+   "zh": "卡特·布莱恩特",
+   "source": "hupu"
+  },
+  "Cason Wallace": {
+   "zh": "卡森·华莱士",
+   "source": "hupu"
+  },
+  "Cedric Coward": {
+   "zh": "塞德里克·考沃德",
+   "source": "hupu"
+  },
+  "Chaney Johnson": {
+   "zh": "钱尼·约翰逊",
+   "source": "hupu"
+  },
+  "Charles Barkley": {
+   "zh": "查尔斯·巴克利",
+   "source": "studio"
+  },
+  "Charles Bassey": {
+   "zh": "查尔斯·巴锡",
+   "source": "hupu"
+  },
+  "Chauncey Billups": {
+   "zh": "昌西·比卢普斯",
+   "source": "studio"
+  },
+  "Chaz Lanier": {
+   "zh": "查兹·兰尼尔",
+   "source": "hupu"
+  },
+  "Chet Holmgren": {
+   "zh": "切特·霍姆格伦",
+   "source": "studio"
+  },
+  "Chris Bosh": {
+   "zh": "克里斯·波什",
+   "source": "studio"
+  },
+  "Chris Cenac Jr.": {
+   "zh": "克里斯·瑟纳克二世",
+   "source": "hupu"
+  },
+  "Chris Manon": {
+   "zh": "克里斯·马尼翁",
+   "source": "hupu"
+  },
+  "Chris Paul": {
+   "zh": "克里斯·保罗",
+   "source": "studio"
+  },
+  "Chris Webber": {
+   "zh": "克里斯·韦伯",
+   "source": "studio"
+  },
+  "Chris Youngblood": {
+   "zh": "克里斯·扬布拉德",
+   "source": "hupu"
+  },
+  "Christian Anderson": {
+   "zh": "克里斯蒂安·安德森二世",
+   "source": "hupu"
+  },
+  "Christian Braun": {
+   "zh": "克里斯琴·布朗",
+   "source": "hupu"
+  },
+  "Clint Capela": {
+   "zh": "克林特·卡佩拉",
+   "source": "hupu"
+  },
+  "Clyde Drexler": {
+   "zh": "克莱德·德雷克斯勒",
+   "source": "studio"
+  },
+  "Coby White": {
+   "zh": "科比·怀特",
+   "source": "hupu"
+  },
+  "Cody Williams": {
+   "zh": "科迪·威廉姆斯",
+   "source": "hupu"
+  },
+  "Colin Castleton": {
+   "zh": "科林·卡斯尔顿",
+   "source": "hupu"
+  },
+  "Collin Gillespie": {
+   "zh": "科林·吉莱斯皮",
+   "source": "hupu"
+  },
+  "Collin Murray-Boyles": {
+   "zh": "科林·默里·博伊尔斯",
+   "source": "nbawatch_seed"
+  },
+  "Collin Sexton": {
+   "zh": "科林·塞克斯顿",
+   "source": "hupu"
+  },
+  "Cooper Flagg": {
+   "zh": "库珀·弗拉格",
+   "source": "studio"
+  },
+  "Corey Kispert": {
+   "zh": "科里·基斯珀特",
+   "source": "hupu"
+  },
+  "Cormac Ryan": {
+   "zh": "科马克·瑞安",
+   "source": "hupu"
+  },
+  "Craig Porter Jr.": {
+   "zh": "小克雷格·波特",
+   "source": "hupu"
+  },
+  "DaRon Holmes II": {
+   "zh": "达隆·霍姆斯二世",
+   "source": "hupu"
+  },
+  "Daeqwon Plowden": {
+   "zh": "戴奎翁·普劳登",
+   "source": "hupu"
+  },
+  "Dailyn Swain": {
+   "zh": "戴林·斯温",
+   "source": "hupu"
+  },
+  "Dalton Knecht": {
+   "zh": "道尔顿·克内克特",
+   "source": "hupu"
+  },
+  "Damian Lillard": {
+   "zh": "达米安·利拉德",
+   "source": "studio"
+  },
+  "Daniel Gafford": {
+   "zh": "丹尼尔·加福德",
+   "source": "hupu"
+  },
+  "Daniss Jenkins": {
+   "zh": "丹尼斯·詹金斯",
+   "source": "hupu"
+  },
+  "Danny Wolf": {
+   "zh": "丹尼·沃尔夫",
+   "source": "hupu"
+  },
+  "Darius Acuff Jr.": {
+   "zh": "小达里厄斯·阿卡夫",
+   "source": "hupu"
+  },
+  "Darius Garland": {
+   "zh": "达里厄斯·加兰",
+   "source": "studio"
+  },
+  "Darryn Peterson": {
+   "zh": "达林·彼得森",
+   "source": "hupu"
+  },
+  "David Jones-Garcia": {
+   "zh": "大卫·琼斯",
+   "source": "hupu"
+  },
+  "David Robinson": {
+   "zh": "大卫·罗宾逊",
+   "source": "studio"
+  },
+  "Davion Mitchell": {
+   "zh": "戴维恩·米切尔",
+   "source": "hupu"
+  },
+  "Day’Ron Sharpe": {
+   "zh": "戴罗恩·夏普",
+   "source": "hupu"
+  },
+  "DeAndre Jordan": {
+   "zh": "德安德烈·乔丹",
+   "source": "hupu"
+  },
+  "DeMar DeRozan": {
+   "zh": "德马尔·德罗赞",
+   "source": "hupu"
+  },
+  "Dean Wade": {
+   "zh": "迪恩·韦德",
+   "source": "hupu"
+  },
+  "Deandre Ayton": {
+   "zh": "德安德烈·艾顿",
+   "source": "hupu"
+  },
+  "Dejounte Murray": {
+   "zh": "德章泰·默里",
+   "source": "hupu"
+  },
+  "Deni Avdija": {
+   "zh": "德尼·阿夫迪亚",
+   "source": "hupu"
+  },
+  "Dennis Rodman": {
+   "zh": "丹尼斯·罗德曼",
+   "source": "studio"
+  },
+  "Dennis Schroder": {
+   "zh": "丹尼斯·施罗德",
+   "source": "hupu"
+  },
+  "Dereck Lively II": {
+   "zh": "德雷克·莱夫利二世",
+   "source": "hupu"
+  },
+  "Derik Queen": {
+   "zh": "德里克·奎因",
+   "source": "hupu"
+  },
+  "Derrick Jones Jr.": {
+   "zh": "小德里克·琼斯",
+   "source": "hupu"
+  },
+  "Derrick Rose": {
+   "zh": "德里克·罗斯",
+   "source": "studio"
+  },
+  "Derrick White": {
+   "zh": "德里克·怀特",
+   "source": "hupu"
+  },
+  "Desmond Bane": {
+   "zh": "德斯蒙德·贝恩",
+   "source": "hupu"
+  },
+  "Devin Booker": {
+   "zh": "德文·布克",
+   "source": "studio"
+  },
+  "Devin Carter": {
+   "zh": "德文·卡特",
+   "source": "hupu"
+  },
+  "Devin Vassell": {
+   "zh": "德文·瓦塞尔",
+   "source": "hupu"
+  },
+  "De’Aaron Fox": {
+   "zh": "达龙·福克斯",
+   "source": "studio"
+  },
+  "De’Andre Hunter": {
+   "zh": "德安德烈·亨特",
+   "source": "hupu"
+  },
+  "De’Anthony Melton": {
+   "zh": "丹东尼·梅尔顿",
+   "source": "hupu"
+  },
+  "Dikembe Mutombo": {
+   "zh": "迪肯贝·穆托姆博",
+   "source": "studio"
+  },
+  "Dillon Brooks": {
+   "zh": "狄龙·布鲁克斯",
+   "source": "hupu"
+  },
+  "Dillon Mitchell": {
+   "zh": "狄龙·米切尔",
+   "source": "hupu"
+  },
+  "Dirk Nowitzki": {
+   "zh": "德克·诺维茨基",
+   "source": "studio"
+  },
+  "Domantas Sabonis": {
+   "zh": "多曼塔斯·萨博尼斯",
+   "source": "studio"
+  },
+  "Dominick Barlow": {
+   "zh": "多米尼克·巴洛",
+   "source": "hupu"
+  },
+  "Dominique Wilkins": {
+   "zh": "多米尼克·威尔金斯",
+   "source": "studio"
+  },
+  "Donovan Clingan": {
+   "zh": "多诺万·克林根",
+   "source": "hupu"
+  },
+  "Donovan Mitchell": {
+   "zh": "多诺万·米切尔",
+   "source": "studio"
+  },
+  "Donte DiVincenzo": {
+   "zh": "唐特·迪温琴佐",
+   "source": "hupu"
+  },
+  "Dorian Finney-Smith": {
+   "zh": "多里安·芬尼·史密斯",
+   "source": "nbawatch_seed"
+  },
+  "Drake Powell": {
+   "zh": "德雷克·鲍威尔",
+   "source": "hupu"
+  },
+  "Draymond Green": {
+   "zh": "德雷蒙德·格林",
+   "source": "studio"
+  },
+  "Drew Peterson": {
+   "zh": "德鲁·彼得森",
+   "source": "hupu"
+  },
+  "Drew Timme": {
+   "zh": "德鲁·蒂米",
+   "source": "hupu"
+  },
+  "Dru Smith": {
+   "zh": "德鲁·史密斯",
+   "source": "hupu"
+  },
+  "Duncan Robinson": {
+   "zh": "邓肯·罗宾逊",
+   "source": "hupu"
+  },
+  "Duop Reath": {
+   "zh": "杜普·里斯",
+   "source": "hupu"
+  },
+  "Dwight Howard": {
+   "zh": "德怀特·霍华德",
+   "source": "studio"
+  },
+  "Dwyane Wade": {
+   "zh": "德维恩·韦德",
+   "source": "studio"
+  },
+  "Dylan Cardwell": {
+   "zh": "迪伦·卡德韦尔",
+   "source": "hupu"
+  },
+  "Dylan Harper": {
+   "zh": "迪伦·哈珀",
+   "source": "studio"
+  },
+  "Dyson Daniels": {
+   "zh": "戴森·丹尼尔斯",
+   "source": "studio"
+  },
+  "Ebuka Okorie": {
+   "zh": "埃布卡·奥科里",
+   "source": "hupu"
+  },
+  "Egor Demin": {
+   "zh": "叶戈尔·杰明",
+   "source": "hupu"
+  },
+  "Elgin Baylor": {
+   "zh": "埃尔金·贝勒",
+   "source": "studio"
+  },
+  "Elijah Harkless": {
+   "zh": "伊莱贾·哈克利斯",
+   "source": "hupu"
+  },
+  "Emanuel Sharp": {
+   "zh": "伊曼纽尔·夏普",
+   "source": "hupu"
+  },
+  "Ernest Udeh Jr.": {
+   "zh": "小厄内斯特·乌德",
+   "source": "hupu"
+  },
+  "Evan Mobley": {
+   "zh": "埃文·莫布利",
+   "source": "studio"
+  },
+  "Fat Lever": {
+   "zh": "法特·利弗",
+   "source": "manual"
+  },
+  "Felix Okpara": {
+   "zh": "费利克斯·奥克帕拉",
+   "source": "hupu"
+  },
+  "Franz Wagner": {
+   "zh": "弗朗茨·瓦格纳",
+   "source": "hupu"
+  },
+  "Fred VanVleet": {
+   "zh": "弗雷德·范弗利特",
+   "source": "hupu"
+  },
+  "G.G. Jackson": {
+   "zh": "格雷格·杰克逊二世",
+   "source": "hupu"
+  },
+  "Gabe Vincent": {
+   "zh": "盖布·文森特",
+   "source": "hupu"
+  },
+  "Gary Payton": {
+   "zh": "加里·佩顿",
+   "source": "studio"
+  },
+  "Gary Payton II": {
+   "zh": "加里·佩顿二世",
+   "source": "manual"
+  },
+  "Gary Trent": {
+   "zh": "加里·特伦特",
+   "source": "manual"
+  },
+  "Gary Trent Jr.": {
+   "zh": "小加里·特伦特",
+   "source": "hupu"
+  },
+  "Georges Niang": {
+   "zh": "乔治·尼昂",
+   "source": "hupu"
+  },
+  "Giannis Antetokounmpo": {
+   "zh": "扬尼斯·阿德托昆博",
+   "source": "studio"
+  },
+  "Goga Bitadze": {
+   "zh": "戈加·比塔泽",
+   "source": "hupu"
+  },
+  "Gradey Dick": {
+   "zh": "格雷迪·迪克",
+   "source": "hupu"
+  },
+  "Graham Ike": {
+   "zh": "格雷厄姆·艾克",
+   "source": "hupu"
+  },
+  "Grant Hill": {
+   "zh": "格兰特·希尔",
+   "source": "studio"
+  },
+  "Grant Nelson": {
+   "zh": "格兰特·尼尔森",
+   "source": "hupu"
+  },
+  "Grant Williams": {
+   "zh": "格兰特·威廉姆斯",
+   "source": "hupu"
+  },
+  "Grayson Allen": {
+   "zh": "格雷森·阿伦",
+   "source": "hupu"
+  },
+  "Gui Santos": {
+   "zh": "桂·桑托斯",
+   "source": "hupu"
+  },
+  "Hakeem Olajuwon": {
+   "zh": "哈基姆·奥拉朱旺",
+   "source": "studio"
+  },
+  "Hannes Steinbach": {
+   "zh": "汉内斯·施泰因巴赫",
+   "source": "hupu"
+  },
+  "Harrison Barnes": {
+   "zh": "哈里森·巴恩斯",
+   "source": "hupu"
+  },
+  "Harrison Ingram": {
+   "zh": "哈里森·英格拉姆",
+   "source": "hupu"
+  },
+  "Henri Veesaar": {
+   "zh": "亨利·维萨尔",
+   "source": "hupu"
+  },
+  "Herbert Jones": {
+   "zh": "赫伯特·琼斯",
+   "source": "hupu"
+  },
+  "Hot Rod Williams": {
+   "zh": "热棒·威廉姆斯",
+   "source": "manual"
+  },
+  "Hugo Gonzalez": {
+   "zh": "雨果·冈萨雷斯",
+   "source": "hupu"
+  },
+  "Immanuel Quickley": {
+   "zh": "伊曼纽尔·奎克利",
+   "source": "hupu"
+  },
+  "Isaac Jones": {
+   "zh": "艾萨克·琼斯",
+   "source": "hupu"
+  },
+  "Isaac Okoro": {
+   "zh": "艾萨克·奥科罗",
+   "source": "hupu"
+  },
+  "Isaiah Collier": {
+   "zh": "以赛亚·科利尔",
+   "source": "hupu"
+  },
+  "Isaiah Crawford": {
+   "zh": "以赛亚·克劳福德",
+   "source": "hupu"
+  },
+  "Isaiah Evans": {
+   "zh": "以赛亚·埃文斯",
+   "source": "hupu"
+  },
+  "Isaiah Hartenstein": {
+   "zh": "以赛亚·哈尔滕施泰因",
+   "source": "hupu"
+  },
+  "Isaiah Jackson": {
+   "zh": "以赛亚·杰克逊",
+   "source": "hupu"
+  },
+  "Isaiah Joe": {
+   "zh": "以赛亚·乔",
+   "source": "hupu"
+  },
+  "Isaiah Stewart": {
+   "zh": "以赛亚·斯图尔特",
+   "source": "hupu"
+  },
+  "Isiah Thomas": {
+   "zh": "伊塞亚·托马斯",
+   "source": "studio"
+  },
+  "Ivica Zubac": {
+   "zh": "伊维察·祖巴茨",
+   "source": "hupu"
+  },
+  "Izaiyah Nelson": {
+   "zh": "伊扎亚·尼尔森",
+   "source": "hupu"
+  },
+  "Ja Morant": {
+   "zh": "贾·莫兰特",
+   "source": "studio"
+  },
+  "Jabari Smith": {
+   "zh": "贾巴里·史密斯",
+   "source": "manual"
+  },
+  "Jabari Smith Jr.": {
+   "zh": "小贾巴里·史密斯",
+   "source": "studio"
+  },
+  "Jabari Walker": {
+   "zh": "贾巴里·沃克",
+   "source": "hupu"
+  },
+  "Jaden Akins": {
+   "zh": "杰登·埃金斯",
+   "source": "hupu"
+  },
+  "Jaden Bradley": {
+   "zh": "杰登·布拉德利",
+   "source": "hupu"
+  },
+  "Jaden Hardy": {
+   "zh": "杰登·哈迪",
+   "source": "hupu"
+  },
+  "Jaden McDaniels": {
+   "zh": "杰登·麦克丹尼尔斯",
+   "source": "hupu"
+  },
+  "Jae’Sean Tate": {
+   "zh": "杰肖恩·泰特",
+   "source": "hupu"
+  },
+  "Jahmai Mashack": {
+   "zh": "贾迈·马沙克",
+   "source": "hupu"
+  },
+  "Jaime Jaquez Jr.": {
+   "zh": "小海梅·哈克斯",
+   "source": "hupu"
+  },
+  "Jake LaRavia": {
+   "zh": "杰克·拉拉维亚",
+   "source": "hupu"
+  },
+  "Jakob Poeltl": {
+   "zh": "雅各布·珀尔特尔",
+   "source": "hupu"
+  },
+  "Jalen Brunson": {
+   "zh": "杰伦·布伦森",
+   "source": "studio"
+  },
+  "Jalen Duren": {
+   "zh": "杰伦·杜伦",
+   "source": "hupu"
+  },
+  "Jalen Green": {
+   "zh": "杰伦·格林",
+   "source": "studio"
+  },
+  "Jalen Johnson": {
+   "zh": "杰伦·约翰逊",
+   "source": "studio"
+  },
+  "Jalen Pickett": {
+   "zh": "杰伦·皮克特",
+   "source": "hupu"
+  },
+  "Jalen Slawson": {
+   "zh": "杰伦·斯劳森",
+   "source": "hupu"
+  },
+  "Jalen Smith": {
+   "zh": "杰伦·史密斯",
+   "source": "hupu"
+  },
+  "Jalen Suggs": {
+   "zh": "杰伦·萨格斯",
+   "source": "hupu"
+  },
+  "Jalen Williams": {
+   "zh": "杰伦·威廉姆斯",
+   "source": "studio"
+  },
+  "Jalen Wilson": {
+   "zh": "杰伦·威尔逊",
+   "source": "hupu"
+  },
+  "Jamal Cain": {
+   "zh": "贾马尔·凯恩",
+   "source": "hupu"
+  },
+  "Jamal Murray": {
+   "zh": "贾马尔·默里",
+   "source": "hupu"
+  },
+  "Jamal Shead": {
+   "zh": "贾马尔·谢德",
+   "source": "hupu"
+  },
+  "Jamaree Bouyea": {
+   "zh": "贾马雷·布耶",
+   "source": "hupu"
+  },
+  "James Harden": {
+   "zh": "詹姆斯·哈登",
+   "source": "studio"
+  },
+  "James Wiseman": {
+   "zh": "詹姆斯·怀斯曼",
+   "source": "hupu"
+  },
+  "Jamir Watkins": {
+   "zh": "贾米尔·沃特金斯",
+   "source": "hupu"
+  },
+  "Jamison Battle": {
+   "zh": "杰米森·巴特尔",
+   "source": "hupu"
+  },
+  "Jarace Walker": {
+   "zh": "贾雷斯·沃克",
+   "source": "hupu"
+  },
+  "Jared McCain": {
+   "zh": "贾里德·麦凯恩",
+   "source": "hupu"
+  },
+  "Jaren Jackson": {
+   "zh": "贾伦·杰克逊",
+   "source": "manual"
+  },
+  "Jaren Jackson Jr.": {
+   "zh": "小贾伦·杰克逊",
+   "source": "studio"
+  },
+  "Jaron Pierre Jr.": {
+   "zh": "贾伦·皮埃尔",
+   "source": "hupu"
+  },
+  "Jarred Vanderbilt": {
+   "zh": "贾里德·范德比尔特",
+   "source": "hupu"
+  },
+  "Jarrett Allen": {
+   "zh": "贾勒特·阿伦",
+   "source": "studio"
+  },
+  "Jase Richardson": {
+   "zh": "杰斯·理查德森",
+   "source": "hupu"
+  },
+  "Jason Kidd": {
+   "zh": "贾森·基德",
+   "source": "studio"
+  },
+  "Javon Small": {
+   "zh": "贾文·斯莫尔",
+   "source": "hupu"
+  },
+  "Javonte Green": {
+   "zh": "贾文特·格林",
+   "source": "hupu"
+  },
+  "Jaxson Hayes": {
+   "zh": "贾克森·海斯",
+   "source": "hupu"
+  },
+  "Jay Huff": {
+   "zh": "杰·胡夫",
+   "source": "hupu"
+  },
+  "Jayden Quaintance": {
+   "zh": "杰登·奎因坦斯",
+   "source": "hupu"
+  },
+  "Jaylen Brown": {
+   "zh": "杰伦·布朗",
+   "source": "studio"
+  },
+  "Jaylen Clark": {
+   "zh": "杰伦·克拉克",
+   "source": "hupu"
+  },
+  "Jaylen Wells": {
+   "zh": "杰伦·威尔斯",
+   "source": "hupu"
+  },
+  "Jaylin Sellers": {
+   "zh": "杰林·塞勒斯",
+   "source": "hupu"
+  },
+  "Jaylin Williams": {
+   "zh": "杰林·威廉姆斯",
+   "source": "hupu"
+  },
+  "Jaylon Tyson": {
+   "zh": "杰隆·泰森",
+   "source": "hupu"
+  },
+  "Jayson Kent": {
+   "zh": "杰森·肯特",
+   "source": "hupu"
+  },
+  "Jayson Tatum": {
+   "zh": "杰森·塔图姆",
+   "source": "studio"
+  },
+  "Ja’Kobe Walter": {
+   "zh": "贾科比·沃尔特",
+   "source": "hupu"
+  },
+  "Ja’Kobi Gillespie": {
+   "zh": "雅科比·吉莱斯皮",
+   "source": "hupu"
+  },
+  "Jerami Grant": {
+   "zh": "杰拉米·格兰特",
+   "source": "hupu"
+  },
+  "Jeremiah Fears": {
+   "zh": "杰里迈亚·费尔斯",
+   "source": "hupu"
+  },
+  "Jericho Sims": {
+   "zh": "杰里科·西姆斯",
+   "source": "hupu"
+  },
+  "Jerry West": {
+   "zh": "杰里·韦斯特",
+   "source": "studio"
+  },
+  "Jett Howard": {
+   "zh": "杰特·霍华德",
+   "source": "hupu"
+  },
+  "Jevon Carter": {
+   "zh": "杰文·卡特",
+   "source": "hupu"
+  },
+  "Jimmy Butler": {
+   "zh": "吉米·巴特勒",
+   "source": "studio"
+  },
+  "Joan Beringer": {
+   "zh": "若昂·贝兰热",
+   "source": "hupu"
+  },
+  "Jock Landale": {
+   "zh": "乔克·兰代尔",
+   "source": "hupu"
+  },
+  "Joel Embiid": {
+   "zh": "乔尔·恩比德",
+   "source": "studio"
+  },
+  "John Collins": {
+   "zh": "约翰·科林斯",
+   "source": "hupu"
+  },
+  "John Havlicek": {
+   "zh": "约翰·哈夫利切克",
+   "source": "studio"
+  },
+  "John Stockton": {
+   "zh": "约翰·斯托克顿",
+   "source": "studio"
+  },
+  "John Tonje": {
+   "zh": "约翰·汤杰",
+   "source": "hupu"
+  },
+  "John Ukomadu": {
+   "zh": "约翰·乌科马杜",
+   "source": "hupu"
+  },
+  "Johni Broome": {
+   "zh": "约翰尼·布鲁姆",
+   "source": "hupu"
+  },
+  "Johnny Furphy": {
+   "zh": "约翰尼·弗菲",
+   "source": "hupu"
+  },
+  "Jonas Aidoo": {
+   "zh": "乔纳斯·艾杜",
+   "source": "hupu"
+  },
+  "Jonathan Isaac": {
+   "zh": "乔纳森·艾萨克",
+   "source": "hupu"
+  },
+  "Jonathan Kuminga": {
+   "zh": "乔纳森·库明加",
+   "source": "hupu"
+  },
+  "Jonathan Mogbo": {
+   "zh": "乔纳森·莫格博",
+   "source": "hupu"
+  },
+  "Jordan Clarkson": {
+   "zh": "乔丹·克拉克森",
+   "source": "hupu"
+  },
+  "Jordan Goodwin": {
+   "zh": "乔丹·古德温",
+   "source": "hupu"
+  },
+  "Jordan Hawkins": {
+   "zh": "乔丹·霍金斯",
+   "source": "hupu"
+  },
+  "Jordan McLaughlin": {
+   "zh": "乔丹·麦克劳克林",
+   "source": "hupu"
+  },
+  "Jordan Miller": {
+   "zh": "乔丹·米勒",
+   "source": "hupu"
+  },
+  "Jordan Poole": {
+   "zh": "乔丹·普尔",
+   "source": "hupu"
+  },
+  "Jordan Walsh": {
+   "zh": "乔丹·沃尔什",
+   "source": "hupu"
+  },
+  "Jose Alvarado": {
+   "zh": "约瑟·阿尔瓦拉多",
+   "source": "hupu"
+  },
+  "Josh Dix": {
+   "zh": "约什·迪克斯",
+   "source": "hupu"
+  },
+  "Josh Giddey": {
+   "zh": "约什·吉迪",
+   "source": "hupu"
+  },
+  "Josh Green": {
+   "zh": "约什·格林",
+   "source": "hupu"
+  },
+  "Josh Hart": {
+   "zh": "约什·哈特",
+   "source": "hupu"
+  },
+  "Josh Minott": {
+   "zh": "约什·米诺特",
+   "source": "hupu"
+  },
+  "Josh Okogie": {
+   "zh": "约什·奥科吉",
+   "source": "hupu"
+  },
+  "Joshua Jefferson": {
+   "zh": "约书亚·杰斐逊",
+   "source": "hupu"
+  },
+  "Jrue Holiday": {
+   "zh": "朱·霍勒迪",
+   "source": "hupu"
+  },
+  "Julian Champagnie": {
+   "zh": "朱利安·尚彭尼",
+   "source": "hupu"
+  },
+  "Julian Phillips": {
+   "zh": "朱利安·菲利普斯",
+   "source": "hupu"
+  },
+  "Julian Reese": {
+   "zh": "朱利安·里斯",
+   "source": "hupu"
+  },
+  "Julian Strawther": {
+   "zh": "朱利安·斯特劳瑟",
+   "source": "hupu"
+  },
+  "Julius Randle": {
+   "zh": "朱利叶斯·兰德尔",
+   "source": "hupu"
+  },
+  "Justin Champagnie": {
+   "zh": "贾斯汀·尚帕尼",
+   "source": "hupu"
+  },
+  "Justin Edwards": {
+   "zh": "贾斯汀·爱德华兹",
+   "source": "hupu"
+  },
+  "Jusuf Nurkic": {
+   "zh": "优素福·努尔基奇",
+   "source": "hupu"
+  },
+  "Kam Jones": {
+   "zh": "卡姆·琼斯",
+   "source": "hupu"
+  },
+  "Kareem Abdul-Jabbar": {
+   "zh": "卡里姆·阿卜杜尔-贾巴尔",
+   "source": "studio"
+  },
+  "Karim Lopez": {
+   "zh": "卡里姆·洛佩兹",
+   "source": "hupu"
+  },
+  "Karl Malone": {
+   "zh": "卡尔·马龙",
+   "source": "studio"
+  },
+  "Karl-Anthony Towns": {
+   "zh": "卡尔-安东尼·唐斯",
+   "source": "studio"
+  },
+  "Karlo Matkovic": {
+   "zh": "马尔科·托多洛维奇",
+   "source": "hupu"
+  },
+  "Kasparas Jakucionis": {
+   "zh": "卡斯帕拉斯·亚库契奥尼斯",
+   "source": "hupu"
+  },
+  "Kawhi Leonard": {
+   "zh": "科怀·伦纳德",
+   "source": "studio"
+  },
+  "Keaton Wagler": {
+   "zh": "基顿·瓦格勒",
+   "source": "hupu"
+  },
+  "Keegan Murray": {
+   "zh": "基根·穆雷",
+   "source": "hupu"
+  },
+  "Keldon Johnson": {
+   "zh": "凯尔登·约翰逊",
+   "source": "hupu"
+  },
+  "Kelly Oubre Jr.": {
+   "zh": "小凯利·乌布雷",
+   "source": "manual"
+  },
+  "Kel’el Ware": {
+   "zh": "凯莱尔·韦尔",
+   "source": "hupu"
+  },
+  "Kemba Walker": {
+   "zh": "肯巴·沃克",
+   "source": "studio"
+  },
+  "Kenrich Williams": {
+   "zh": "肯里奇·威廉姆斯",
+   "source": "hupu"
+  },
+  "Kentavious Caldwell-Pope": {
+   "zh": "肯塔维厄斯·考德威尔·波普",
+   "source": "nbawatch_seed"
+  },
+  "Keon Ellis": {
+   "zh": "基恩·埃利斯",
+   "source": "hupu"
+  },
+  "Keshad Johnson": {
+   "zh": "凯沙德·约翰逊",
+   "source": "hupu"
+  },
+  "Kevin Durant": {
+   "zh": "凯文·杜兰特",
+   "source": "studio"
+  },
+  "Kevin Garnett": {
+   "zh": "凯文·加内特",
+   "source": "studio"
+  },
+  "Kevin Huerter": {
+   "zh": "凯文·赫尔特",
+   "source": "hupu"
+  },
+  "Kevin McCullar Jr.": {
+   "zh": "凯文·麦卡勒",
+   "source": "hupu"
+  },
+  "Kevin Porter Jr.": {
+   "zh": "小凯文·波特",
+   "source": "hupu"
+  },
+  "Kevon Looney": {
+   "zh": "凯文·卢尼",
+   "source": "hupu"
+  },
+  "Keyonte George": {
+   "zh": "基扬特·乔治",
+   "source": "hupu"
+  },
+  "Khalifa Diop": {
+   "zh": "哈利法·迪奥普",
+   "source": "hupu"
+  },
+  "Khaman Maluach": {
+   "zh": "卡曼·马卢阿奇",
+   "source": "hupu"
+  },
+  "Khris Middleton": {
+   "zh": "克里斯·米德尔顿",
+   "source": "hupu"
+  },
+  "Kingston Flemings": {
+   "zh": "金斯顿·弗莱明斯",
+   "source": "hupu"
+  },
+  "Klay Thompson": {
+   "zh": "克莱·汤普森",
+   "source": "studio"
+  },
+  "Koa Peat": {
+   "zh": "科阿·皮特",
+   "source": "hupu"
+  },
+  "Kobe Brown": {
+   "zh": "科比·布朗",
+   "source": "hupu"
+  },
+  "Kobe Bryant": {
+   "zh": "科比·布莱恩特",
+   "source": "studio"
+  },
+  "Kobe Bufkin": {
+   "zh": "科比·巴夫金",
+   "source": "hupu"
+  },
+  "Kobe Sanders": {
+   "zh": "科比·桑德斯",
+   "source": "hupu"
+  },
+  "Kon Knueppel": {
+   "zh": "康·克尼普尔",
+   "source": "hupu"
+  },
+  "Kris Dunn": {
+   "zh": "克里斯·邓恩",
+   "source": "hupu"
+  },
+  "Kris Murray": {
+   "zh": "克里斯·默里",
+   "source": "hupu"
+  },
+  "Kristaps Porzingis": {
+   "zh": "克里斯塔普斯·波尔津吉斯",
+   "source": "hupu"
+  },
+  "Kylan Boswell": {
+   "zh": "凯兰·博斯韦尔",
+   "source": "hupu"
+  },
+  "Kyle Anderson": {
+   "zh": "凯尔·安德森",
+   "source": "hupu"
+  },
+  "Kyle Filipowski": {
+   "zh": "凯尔·菲利波夫斯基",
+   "source": "hupu"
+  },
+  "Kyle Kuzma": {
+   "zh": "凯尔·库兹马",
+   "source": "studio"
+  },
+  "Kyle Lowry": {
+   "zh": "凯尔·洛瑞",
+   "source": "studio"
+  },
+  "Kyrie Irving": {
+   "zh": "凯里·欧文",
+   "source": "studio"
+  },
+  "Kyshawn George": {
+   "zh": "凯肖恩·乔治",
+   "source": "hupu"
+  },
+  "L.J. Cryer": {
+   "zh": "LJ·克赖尔",
+   "source": "hupu"
+  },
+  "LaMelo Ball": {
+   "zh": "拉梅洛·鲍尔",
+   "source": "studio"
+  },
+  "Labaron Philon Jr.": {
+   "zh": "拉巴伦·菲隆二世",
+   "source": "hupu"
+  },
+  "Landry Shamet": {
+   "zh": "兰德里·沙梅特",
+   "source": "hupu"
+  },
+  "Larry Bird": {
+   "zh": "拉里·伯德",
+   "source": "studio"
+  },
+  "Larry Nance": {
+   "zh": "拉里·南斯",
+   "source": "manual"
+  },
+  "Larry Nance Jr.": {
+   "zh": "小拉里·南斯",
+   "source": "hupu"
+  },
+  "Lauri Markkanen": {
+   "zh": "劳里·马尔卡宁",
+   "source": "hupu"
+  },
+  "Lawson Lovering": {
+   "zh": "劳森·洛弗林",
+   "source": "hupu"
+  },
+  "LeBron James": {
+   "zh": "勒布朗·詹姆斯",
+   "source": "studio"
+  },
+  "Leaky Black": {
+   "zh": "里基·布莱克",
+   "source": "hupu"
+  },
+  "Leonard Miller": {
+   "zh": "伦纳德·米勒",
+   "source": "hupu"
+  },
+  "Liam McNeeley": {
+   "zh": "利亚姆·麦克尼利",
+   "source": "hupu"
+  },
+  "Luguentz Dort": {
+   "zh": "吕冈茨·多尔特",
+   "source": "hupu"
+  },
+  "Luka Doncic": {
+   "zh": "卢卡·东契奇",
+   "source": "studio"
+  },
+  "Luka Garza": {
+   "zh": "卢卡·加尔扎",
+   "source": "hupu"
+  },
+  "Luke Kennard": {
+   "zh": "卢克·肯纳德",
+   "source": "hupu"
+  },
+  "Luke Kornet": {
+   "zh": "卢克·科内特",
+   "source": "hupu"
+  },
+  "Magic Johnson": {
+   "zh": "魔术师约翰逊",
+   "source": "studio"
+  },
+  "Malachi Smith": {
+   "zh": "马拉奇·史密斯",
+   "source": "hupu"
+  },
+  "Malevy Leons": {
+   "zh": "马莱维·莱昂斯",
+   "source": "hupu"
+  },
+  "Malik Dia": {
+   "zh": "马利克·迪亚",
+   "source": "hupu"
+  },
+  "Malik Monk": {
+   "zh": "马利克·蒙克",
+   "source": "hupu"
+  },
+  "Maliq Brown": {
+   "zh": "马利克·布朗",
+   "source": "hupu"
+  },
+  "Manu Ginobili": {
+   "zh": "马努·吉诺比利",
+   "source": "studio"
+  },
+  "Marc Gasol": {
+   "zh": "马克·加索尔",
+   "source": "studio"
+  },
+  "Marcus Sasser": {
+   "zh": "马库斯·萨瑟",
+   "source": "hupu"
+  },
+  "Marcus Smart": {
+   "zh": "马库斯·斯马特",
+   "source": "hupu"
+  },
+  "Mario Hezonja": {
+   "zh": "马里奥·海佐尼亚",
+   "source": "hupu"
+  },
+  "Mark Williams": {
+   "zh": "马克·威廉姆斯",
+   "source": "hupu"
+  },
+  "Marvin Bagley III": {
+   "zh": "马文·巴格利三世",
+   "source": "manual"
+  },
+  "Matas Buzelis": {
+   "zh": "马塔斯·布泽利斯",
+   "source": "hupu"
+  },
+  "Matisse Thybulle": {
+   "zh": "马蒂斯·赛布尔",
+   "source": "hupu"
+  },
+  "Max Christie": {
+   "zh": "马克斯·克里斯蒂",
+   "source": "hupu"
+  },
+  "Max Strus": {
+   "zh": "马克斯·斯特鲁斯",
+   "source": "hupu"
+  },
+  "Maxime Raynaud": {
+   "zh": "马克西姆·雷诺",
+   "source": "hupu"
+  },
+  "Meleek Thomas": {
+   "zh": "米利克·托马斯",
+   "source": "hupu"
+  },
+  "Micah Peavy": {
+   "zh": "迈卡·皮维",
+   "source": "hupu"
+  },
+  "Micah Potter": {
+   "zh": "米卡·波特",
+   "source": "hupu"
+  },
+  "Michael Ajayi": {
+   "zh": "迈克尔·阿贾伊",
+   "source": "hupu"
+  },
+  "Michael Jordan": {
+   "zh": "迈克尔·乔丹",
+   "source": "studio"
+  },
+  "Michael Porter Jr.": {
+   "zh": "小迈克尔·波特",
+   "source": "hupu"
+  },
+  "Mikal Bridges": {
+   "zh": "米卡尔·布里奇斯",
+   "source": "studio"
+  },
+  "Mike Conley": {
+   "zh": "迈克·康利",
+   "source": "hupu"
+  },
+  "Mikel Brown Jr.": {
+   "zh": "米克尔·布朗二世",
+   "source": "hupu"
+  },
+  "Miles Bridges": {
+   "zh": "迈尔斯·布里奇斯",
+   "source": "hupu"
+  },
+  "Miles McBride": {
+   "zh": "迈尔斯·麦克布莱德",
+   "source": "hupu"
+  },
+  "Mitchell Robinson": {
+   "zh": "米切尔·罗宾逊",
+   "source": "hupu"
+  },
+  "Mohamed Bamba": {
+   "zh": "穆罕默德·班巴",
+   "source": "manual"
+  },
+  "Mohamed Diawara": {
+   "zh": "穆罕默德·迪亚瓦拉",
+   "source": "hupu"
+  },
+  "Morez Johnson Jr.": {
+   "zh": "小莫雷兹·约翰逊",
+   "source": "hupu"
+  },
+  "Moritz Wagner": {
+   "zh": "莫里茨·瓦格纳",
+   "source": "hupu"
+  },
+  "Moses Moody": {
+   "zh": "摩西·穆迪",
+   "source": "hupu"
+  },
+  "Mouhamed Gueye": {
+   "zh": "穆罕穆德·盖伊",
+   "source": "hupu"
+  },
+  "Moussa Cisse": {
+   "zh": "穆萨·西塞",
+   "source": "hupu"
+  },
+  "Moussa Diabate": {
+   "zh": "穆萨·迪亚巴特",
+   "source": "hupu"
+  },
+  "Myles Turner": {
+   "zh": "迈尔斯·特纳",
+   "source": "hupu"
+  },
+  "Myron Gardner": {
+   "zh": "迈伦·加德纳",
+   "source": "hupu"
+  },
+  "Nae’Qwan Tomlin": {
+   "zh": "内匡·汤姆林",
+   "source": "hupu"
+  },
+  "Naji Marshall": {
+   "zh": "纳吉·马绍尔",
+   "source": "hupu"
+  },
+  "Nate Ament": {
+   "zh": "内特·阿门特",
+   "source": "hupu"
+  },
+  "Nate Bittle": {
+   "zh": "内特·比特",
+   "source": "hupu"
+  },
+  "Naz Reid": {
+   "zh": "纳兹·里德",
+   "source": "hupu"
+  },
+  "Neemias Queta": {
+   "zh": "内米亚斯·克塔",
+   "source": "hupu"
+  },
+  "Nick Martinelli": {
+   "zh": "尼克·马丁内利",
+   "source": "hupu"
+  },
+  "Nick Richards": {
+   "zh": "尼克·理查兹",
+   "source": "hupu"
+  },
+  "Nickeil Alexander-Walker": {
+   "zh": "尼基尔·亚历山大·沃克",
+   "source": "nbawatch_seed"
+  },
+  "Nicolas Claxton": {
+   "zh": "尼古拉斯·克拉克斯顿",
+   "source": "manual"
+  },
+  "Nikola Jokic": {
+   "zh": "尼古拉·约基奇",
+   "source": "studio"
+  },
+  "Nikola Jovic": {
+   "zh": "尼科拉·约维奇",
+   "source": "hupu"
+  },
+  "Nikola Topic": {
+   "zh": "尼古拉·托皮奇",
+   "source": "hupu"
+  },
+  "Nikola Vucevic": {
+   "zh": "尼古拉·武切维奇",
+   "source": "hupu"
+  },
+  "Nique Clifford": {
+   "zh": "尼克·克利福德",
+   "source": "hupu"
+  },
+  "Noa Essengue": {
+   "zh": "诺阿·埃森格",
+   "source": "hupu"
+  },
+  "Noah Clowney": {
+   "zh": "诺厄·克洛尼",
+   "source": "hupu"
+  },
+  "Noah Penda": {
+   "zh": "诺阿·庞达",
+   "source": "hupu"
+  },
+  "Nolan Traore": {
+   "zh": "诺兰·特拉奥雷",
+   "source": "hupu"
+  },
+  "Norchad Omier": {
+   "zh": "诺恰德·奥米尔",
+   "source": "hupu"
+  },
+  "Norman Powell": {
+   "zh": "诺曼·鲍威尔",
+   "source": "hupu"
+  },
+  "OG Anunoby": {
+   "zh": "OG·阿努诺比",
+   "source": "studio"
+  },
+  "Obi Toppin": {
+   "zh": "奥比·托平",
+   "source": "hupu"
+  },
+  "Olivier-Maxence Prosper": {
+   "zh": "奥利维耶·马克桑斯·普罗斯珀",
+   "source": "nbawatch_seed"
+  },
+  "Onyeka Okongwu": {
+   "zh": "奥涅卡·奥孔古",
+   "source": "hupu"
+  },
+  "Orlando Robinson": {
+   "zh": "奥兰多·罗宾逊",
+   "source": "hupu"
+  },
+  "Oscar Robertson": {
+   "zh": "奥斯卡·罗伯特森",
+   "source": "studio"
+  },
+  "Oscar Tshiebwe": {
+   "zh": "奥斯卡·希布韦",
+   "source": "hupu"
+  },
+  "Oso Ighodaro": {
+   "zh": "奥索·伊戈达罗",
+   "source": "hupu"
+  },
+  "Ousmane Dieng": {
+   "zh": "乌斯曼·迪昂",
+   "source": "hupu"
+  },
+  "P.J. Hall": {
+   "zh": "PJ·霍尔",
+   "source": "hupu"
+  },
+  "P.J. Washington": {
+   "zh": "PJ·华盛顿",
+   "source": "hupu"
+  },
+  "Pacome Dadiet": {
+   "zh": "帕科姆·达迪耶",
+   "source": "hupu"
+  },
+  "Paolo Banchero": {
+   "zh": "保罗·班凯罗",
+   "source": "studio"
+  },
+  "Pascal Siakam": {
+   "zh": "帕斯卡尔·西亚卡姆",
+   "source": "studio"
+  },
+  "Pat Spencer": {
+   "zh": "帕特·斯潘塞",
+   "source": "hupu"
+  },
+  "Patrick Ewing": {
+   "zh": "帕特里克·尤因",
+   "source": "studio"
+  },
+  "Patrick Williams": {
+   "zh": "帕特里克·威廉姆斯",
+   "source": "hupu"
+  },
+  "Pau Gasol": {
+   "zh": "保罗·加索尔",
+   "source": "studio"
+  },
+  "Paul George": {
+   "zh": "保罗·乔治",
+   "source": "studio"
+  },
+  "Paul Pierce": {
+   "zh": "保罗·皮尔斯",
+   "source": "studio"
+  },
+  "Paul Reed": {
+   "zh": "保罗·里德",
+   "source": "hupu"
+  },
+  "Payton Pritchard": {
+   "zh": "佩顿·普里查德",
+   "source": "hupu"
+  },
+  "Pelle Larsson": {
+   "zh": "尼科拉·久里西奇",
+   "source": "hupu"
+  },
+  "Penny Hardaway": {
+   "zh": "安芬尼·哈达威",
+   "source": "studio"
+  },
+  "Pete Maravich": {
+   "zh": "皮特·马拉维奇",
+   "source": "studio"
+  },
+  "Pete Nance": {
+   "zh": "皮特·南斯",
+   "source": "hupu"
+  },
+  "Peyton Watson": {
+   "zh": "佩顿·沃特森",
+   "source": "hupu"
+  },
+  "Popeye Jones": {
+   "zh": "波派·琼斯",
+   "source": "manual"
+  },
+  "Precious Achiuwa": {
+   "zh": "普雷舍斯·阿丘瓦",
+   "source": "hupu"
+  },
+  "Quadir Copeland": {
+   "zh": "奎迪尔·科普兰",
+   "source": "hupu"
+  },
+  "Quentin Grimes": {
+   "zh": "昆廷·格兰姆斯",
+   "source": "hupu"
+  },
+  "Quenton Jackson": {
+   "zh": "昆顿·杰克逊",
+   "source": "hupu"
+  },
+  "Quinten Post": {
+   "zh": "昆腾·波斯特",
+   "source": "hupu"
+  },
+  "R.J. Barrett": {
+   "zh": "RJ·巴雷特",
+   "source": "hupu"
+  },
+  "Rafael Castro": {
+   "zh": "拉斐尔·卡斯特罗",
+   "source": "hupu"
+  },
+  "Rajon Rondo": {
+   "zh": "拉简·隆多",
+   "source": "studio"
+  },
+  "Rasheed Wallace": {
+   "zh": "拉希德·华莱士",
+   "source": "studio"
+  },
+  "Rasheer Fleming": {
+   "zh": "拉希尔·弗莱明",
+   "source": "hupu"
+  },
+  "Ray Allen": {
+   "zh": "雷·阿伦",
+   "source": "studio"
+  },
+  "RayJ Dennis": {
+   "zh": "雷伊·丹尼斯",
+   "source": "hupu"
+  },
+  "Rayan Rupert": {
+   "zh": "拉扬·吕佩尔",
+   "source": "hupu"
+  },
+  "Reed Sheppard": {
+   "zh": "里德·谢泼德",
+   "source": "studio"
+  },
+  "Reggie Miller": {
+   "zh": "雷吉·米勒",
+   "source": "studio"
+  },
+  "Richard Hamilton": {
+   "zh": "理查德·汉密尔顿",
+   "source": "studio"
+  },
+  "Richie Saunders": {
+   "zh": "里奇·桑德斯",
+   "source": "hupu"
+  },
+  "Robert Parish": {
+   "zh": "罗伯特·帕里什",
+   "source": "studio"
+  },
+  "Robert Williams III": {
+   "zh": "罗伯特·威廉姆斯三世",
+   "source": "manual"
+  },
+  "Rocco Zikarsky": {
+   "zh": "罗科·齐卡尔斯基",
+   "source": "hupu"
+  },
+  "Ron Harper": {
+   "zh": "罗恩·哈珀",
+   "source": "hupu"
+  },
+  "Ron Harper Jr.": {
+   "zh": "小罗恩·哈珀",
+   "source": "manual"
+  },
+  "Ron Holland": {
+   "zh": "罗恩·霍兰德",
+   "source": "manual"
+  },
+  "Royce O’Neale": {
+   "zh": "罗伊斯·奥尼尔",
+   "source": "hupu"
+  },
+  "Rudy Gobert": {
+   "zh": "鲁迪·戈贝尔",
+   "source": "hupu"
+  },
+  "Rui Hachimura": {
+   "zh": "八村垒",
+   "source": "hupu"
+  },
+  "Russell Westbrook": {
+   "zh": "拉塞尔·威斯布鲁克",
+   "source": "studio"
+  },
+  "Ryan Conwell": {
+   "zh": "瑞安·康威尔",
+   "source": "hupu"
+  },
+  "Ryan Dunn": {
+   "zh": "瑞安·邓恩",
+   "source": "hupu"
+  },
+  "Ryan Kalkbrenner": {
+   "zh": "瑞安·卡尔克布伦纳",
+   "source": "hupu"
+  },
+  "Ryan Nembhard": {
+   "zh": "瑞安·内姆布哈德",
+   "source": "hupu"
+  },
+  "Ryan Rollins": {
+   "zh": "莱恩·罗林斯",
+   "source": "hupu"
+  },
+  "Saddiq Bey": {
+   "zh": "萨迪克·贝",
+   "source": "hupu"
+  },
+  "Sam Hauser": {
+   "zh": "萨姆·豪瑟",
+   "source": "hupu"
+  },
+  "Sam Merrill": {
+   "zh": "萨姆·梅里尔",
+   "source": "hupu"
+  },
+  "Sandro Mamukelashvili": {
+   "zh": "桑德罗·马穆凯拉什维利",
+   "source": "hupu"
+  },
+  "Santi Aldama": {
+   "zh": "桑迪·阿尔达马",
+   "source": "hupu"
+  },
+  "Scoot Henderson": {
+   "zh": "斯库特·亨德森",
+   "source": "hupu"
+  },
+  "Scottie Barnes": {
+   "zh": "斯科蒂·巴恩斯",
+   "source": "studio"
+  },
+  "Scottie Pippen": {
+   "zh": "斯科蒂·皮蓬",
+   "source": "studio"
+  },
+  "Scotty Pippen Jr.": {
+   "zh": "小斯科蒂·皮彭",
+   "source": "hupu"
+  },
+  "Sean Pedulla": {
+   "zh": "肖恩·佩杜拉",
+   "source": "hupu"
+  },
+  "Sergio De Larrea": {
+   "zh": "塞尔吉奥·德·拉雷亚",
+   "source": "hupu"
+  },
+  "Shaedon Sharpe": {
+   "zh": "谢登·夏普",
+   "source": "hupu"
+  },
+  "Shai Gilgeous-Alexander": {
+   "zh": "谢伊·吉尔杰斯-亚历山大",
+   "source": "studio"
+  },
+  "Shaquille O’Neal": {
+   "zh": "沙奎尔·奥尼尔",
+   "source": "studio"
+  },
+  "Shawn Kemp": {
+   "zh": "肖恩·坎普",
+   "source": "studio"
+  },
+  "Sidy Cissoko": {
+   "zh": "西迪·西索科",
+   "source": "hupu"
+  },
+  "Simone Fontecchio": {
+   "zh": "西莫内·丰泰基奥",
+   "source": "hupu"
+  },
+  "Sion James": {
+   "zh": "西翁·詹姆斯",
+   "source": "hupu"
+  },
+  "Sleepy Floyd": {
+   "zh": "斯利皮·弗洛伊德",
+   "source": "manual"
+  },
+  "Spencer Jones": {
+   "zh": "斯宾塞·琼斯",
+   "source": "hupu"
+  },
+  "Stephen Curry": {
+   "zh": "斯蒂芬·库里",
+   "source": "studio"
+  },
+  "Stephon Castle": {
+   "zh": "斯蒂芬·卡斯尔",
+   "source": "hupu"
+  },
+  "Steve Nash": {
+   "zh": "史蒂夫·纳什",
+   "source": "studio"
+  },
+  "Steven Adams": {
+   "zh": "史蒂文·亚当斯",
+   "source": "hupu"
+  },
+  "Sviatoslav Mykhailiuk": {
+   "zh": "斯维亚托斯拉夫·米哈伊柳克",
+   "source": "manual"
+  },
+  "T.J. McConnell": {
+   "zh": "TJ·麦康奈尔",
+   "source": "hupu"
+  },
+  "Tacko Fall": {
+   "zh": "塔科·法尔",
+   "source": "hupu"
+  },
+  "Tari Eason": {
+   "zh": "塔里·伊森",
+   "source": "hupu"
+  },
+  "Tarik Biberovic": {
+   "zh": "塔里克·比贝罗维奇",
+   "source": "hupu"
+  },
+  "Tarris Reed Jr.": {
+   "zh": "小塔里斯·里德",
+   "source": "hupu"
+  },
+  "Taurean Prince": {
+   "zh": "托里恩·普林斯",
+   "source": "hupu"
+  },
+  "Taylor Hendricks": {
+   "zh": "泰勒·亨德里克斯",
+   "source": "hupu"
+  },
+  "Tayshaun Prince": {
+   "zh": "泰肖恩·普林斯",
+   "source": "studio"
+  },
+  "Terance Mann": {
+   "zh": "特伦斯·曼",
+   "source": "hupu"
+  },
+  "Terrence Shannon Jr.": {
+   "zh": "小特伦斯·香农",
+   "source": "hupu"
+  },
+  "Thomas Bryant": {
+   "zh": "托马斯·布莱恩特",
+   "source": "hupu"
+  },
+  "Thomas Sorber": {
+   "zh": "托马斯·索伯",
+   "source": "hupu"
+  },
+  "Tidjane Salaun": {
+   "zh": "提贾尼·萨隆",
+   "source": "hupu"
+  },
+  "Tim Duncan": {
+   "zh": "蒂姆·邓肯",
+   "source": "studio"
+  },
+  "Tim Hardaway": {
+   "zh": "蒂姆·哈达威",
+   "source": "studio"
+  },
+  "Tim Hardaway Jr.": {
+   "zh": "小蒂姆·哈达威",
+   "source": "manual"
+  },
+  "Tobe Awaka": {
+   "zh": "托比·阿瓦卡",
+   "source": "hupu"
+  },
+  "Tobi Lawal": {
+   "zh": "托比·拉瓦尔",
+   "source": "hupu"
+  },
+  "Tobias Harris": {
+   "zh": "托拜厄斯·哈里斯",
+   "source": "hupu"
+  },
+  "Tolu Smith": {
+   "zh": "托卢·史密斯三世",
+   "source": "hupu"
+  },
+  "Tony Parker": {
+   "zh": "托尼·帕克",
+   "source": "studio"
+  },
+  "Toumani Camara": {
+   "zh": "图马尼·卡马拉",
+   "source": "hupu"
+  },
+  "Tracy McGrady": {
+   "zh": "特雷西·麦克格雷迪",
+   "source": "studio"
+  },
+  "Trae Young": {
+   "zh": "特雷·杨",
+   "source": "studio"
+  },
+  "Trayce Jackson-Davis": {
+   "zh": "特雷斯·杰克逊·戴维斯",
+   "source": "nbawatch_seed"
+  },
+  "Tre Donaldson": {
+   "zh": "特雷·唐纳森",
+   "source": "hupu"
+  },
+  "Tre Johnson": {
+   "zh": "特雷·约翰逊",
+   "source": "hupu"
+  },
+  "Tre Jones": {
+   "zh": "特雷·琼斯",
+   "source": "hupu"
+  },
+  "Tre Mann": {
+   "zh": "特雷·曼",
+   "source": "hupu"
+  },
+  "Trendon Watford": {
+   "zh": "特伦登·沃特福特",
+   "source": "hupu"
+  },
+  "Trevon Brazile": {
+   "zh": "特雷冯·布拉齐尔",
+   "source": "hupu"
+  },
+  "Trey Lyles": {
+   "zh": "特雷·莱尔斯",
+   "source": "hupu"
+  },
+  "Trey Murphy III": {
+   "zh": "特雷·墨菲三世",
+   "source": "manual"
+  },
+  "Tristan Vukcevic": {
+   "zh": "特里斯坦·武克切维奇",
+   "source": "hupu"
+  },
+  "Tristan da Silva": {
+   "zh": "特里斯坦·达·席尔瓦",
+   "source": "hupu"
+  },
+  "Ty Jerome": {
+   "zh": "泰·杰罗姆",
+   "source": "hupu"
+  },
+  "Tyler Bilodeau": {
+   "zh": "泰勒·比洛多",
+   "source": "hupu"
+  },
+  "Tyler Herro": {
+   "zh": "泰勒·希罗",
+   "source": "hupu"
+  },
+  "Tyler Kolek": {
+   "zh": "泰勒·科勒克",
+   "source": "hupu"
+  },
+  "Tyler Nickel": {
+   "zh": "泰勒·尼克尔",
+   "source": "hupu"
+  },
+  "Tyreke Key": {
+   "zh": "泰瑞克·基",
+   "source": "manual"
+  },
+  "Tyrese Haliburton": {
+   "zh": "泰瑞斯·哈利伯顿",
+   "source": "studio"
+  },
+  "Tyrese Maxey": {
+   "zh": "泰瑞斯·马克西",
+   "source": "studio"
+  },
+  "Tyrese Proctor": {
+   "zh": "泰瑞斯·普洛克特",
+   "source": "hupu"
+  },
+  "Tyus Jones": {
+   "zh": "泰厄斯·琼斯",
+   "source": "hupu"
+  },
+  "Ugonna Onyenso": {
+   "zh": "乌戈纳·奥尼恩索",
+   "source": "hupu"
+  },
+  "V.J. Edgecombe": {
+   "zh": "VJ·埃奇库姆",
+   "source": "hupu"
+  },
+  "Victor Wembanyama": {
+   "zh": "维克托·文班亚马",
+   "source": "studio"
+  },
+  "Vince Carter": {
+   "zh": "文斯·卡特",
+   "source": "studio"
+  },
+  "Vit Krejci": {
+   "zh": "维特·克雷伊奇",
+   "source": "hupu"
+  },
+  "Vladislav Goldin": {
+   "zh": "弗拉季斯拉夫·戈尔金",
+   "source": "hupu"
+  },
+  "Walker Kessler": {
+   "zh": "沃克·凯斯勒",
+   "source": "hupu"
+  },
+  "Walter Clayton Jr.": {
+   "zh": "沃尔特·克莱顿",
+   "source": "hupu"
+  },
+  "Wendell Carter Jr.": {
+   "zh": "小温德尔·卡特",
+   "source": "manual"
+  },
+  "Will Richard": {
+   "zh": "威尔·理查德",
+   "source": "hupu"
+  },
+  "Will Riley": {
+   "zh": "威尔·莱利",
+   "source": "hupu"
+  },
+  "Wilt Chamberlain": {
+   "zh": "威尔特·张伯伦",
+   "source": "studio"
+  },
+  "World B. Free": {
+   "zh": "沃尔德·B·弗里",
+   "source": "manual"
+  },
+  "Yang Hansen": {
+   "zh": "杨瀚森",
+   "source": "hupu"
+  },
+  "Yanic Konan Niederhauser": {
+   "zh": "亚尼克·科南·尼德豪泽",
+   "source": "hupu"
+  },
+  "Yao Ming": {
+   "zh": "姚明",
+   "source": "studio"
+  },
+  "Yaxel Lendeborg": {
+   "zh": "亚克塞尔·伦德博格",
+   "source": "hupu"
+  },
+  "Yuki Kawamura": {
+   "zh": "河村勇辉",
+   "source": "manual"
+  },
+  "Yuta Tabuse": {
+   "zh": "田卧勇太",
+   "source": "manual"
+  },
+  "Yves Missi": {
+   "zh": "伊夫·蜜西",
+   "source": "hupu"
+  },
+  "Zaccharie Risacher": {
+   "zh": "扎卡里·里萨切尔",
+   "source": "hupu"
+  },
+  "Zach Collins": {
+   "zh": "扎克·科林斯",
+   "source": "hupu"
+  },
+  "Zach Edey": {
+   "zh": "扎克·埃迪",
+   "source": "hupu"
+  },
+  "Zach LaVine": {
+   "zh": "扎克·拉文",
+   "source": "hupu"
+  },
+  "Zack Austin": {
+   "zh": "扎克·奥斯汀",
+   "source": "hupu"
+  },
+  "Zeke Nnaji": {
+   "zh": "齐克·纳吉",
+   "source": "hupu"
+  },
+  "Ziaire Williams": {
+   "zh": "宰伊尔·威廉姆斯",
+   "source": "hupu"
+  },
+  "Zion Williamson": {
+   "zh": "蔡恩·威廉森",
+   "source": "studio"
+  },
+  "Zuby Ejiofor": {
+   "zh": "祖比·埃乔弗",
+   "source": "hupu"
+  },
+  "Zyon Pullin": {
+   "zh": "锡恩·普林",
+   "source": "hupu"
+  },
+  "A.C. Green": {
+   "zh": "A.C.格林",
+   "source": "machine_transliteration"
+  },
+  "A.J. Lawson": {
+   "zh": "A.J.劳森",
+   "source": "machine_transliteration"
+  },
+  "AK Okereke": {
+   "zh": "AK·奥克雷克",
+   "source": "machine_transliteration"
+  },
+  "Aaron Brooks": {
+   "zh": "亚伦·布鲁克斯",
+   "source": "machine_transliteration"
+  },
+  "Aaron Holiday": {
+   "zh": "亚伦·霍勒迪",
+   "source": "machine_transliteration"
+  },
+  "Aaron McKie": {
+   "zh": "亚伦·麦基",
+   "source": "machine_transliteration"
+  },
+  "Aaron Williams": {
+   "zh": "亚伦·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Adam Flagler": {
+   "zh": "亚当·弗拉格勒",
+   "source": "machine_transliteration"
+  },
+  "Adam Harrington": {
+   "zh": "亚当·哈灵顿",
+   "source": "machine_transliteration"
+  },
+  "Adam Keefe": {
+   "zh": "亚当·基夫",
+   "source": "machine_transliteration"
+  },
+  "Adama Bal": {
+   "zh": "阿达马·巴尔",
+   "source": "machine_transliteration"
+  },
+  "Adonal Foyle": {
+   "zh": "阿多纳尔·福伊尔",
+   "source": "machine_transliteration"
+  },
+  "Adonis Jordan": {
+   "zh": "阿多尼斯·乔丹",
+   "source": "machine_transliteration"
+  },
+  "Adrian Branch": {
+   "zh": "阿德里安·布兰奇",
+   "source": "machine_transliteration"
+  },
+  "Adrian Dantley": {
+   "zh": "阿德里安·丹特利",
+   "source": "machine_transliteration"
+  },
+  "Adrian Griffin": {
+   "zh": "阿德里安·格里芬",
+   "source": "machine_transliteration"
+  },
+  "Al Harrington": {
+   "zh": "艾尔·哈灵顿",
+   "source": "machine_transliteration"
+  },
+  "Al Jefferson": {
+   "zh": "艾尔·杰斐逊",
+   "source": "machine_transliteration"
+  },
+  "Alaa Abdelnaby": {
+   "zh": "阿拉·阿卜杜勒纳比",
+   "source": "machine_transliteration"
+  },
+  "Aleksandar Radojevic": {
+   "zh": "亚历山大·拉多耶维奇",
+   "source": "machine_transliteration"
+  },
+  "Alex Antetokounmpo": {
+   "zh": "亚历克斯·阿德托昆博",
+   "source": "machine_transliteration"
+  },
+  "Alex English": {
+   "zh": "亚历克斯·英格利希",
+   "source": "machine_transliteration"
+  },
+  "Alex Toohey": {
+   "zh": "亚历克斯·图希",
+   "source": "machine_transliteration"
+  },
+  "Alexis Ajinca": {
+   "zh": "亚历克西斯·阿金卡",
+   "source": "machine_transliteration"
+  },
+  "Allan Houston": {
+   "zh": "艾伦·休斯顿",
+   "source": "machine_transliteration"
+  },
+  "Alondes Williams": {
+   "zh": "阿隆德斯·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Alton Ford": {
+   "zh": "奥尔顿·福特",
+   "source": "machine_transliteration"
+  },
+  "Alton Lister": {
+   "zh": "奥尔顿·利斯特",
+   "source": "machine_transliteration"
+  },
+  "Alvan Adams": {
+   "zh": "阿尔万·亚当斯",
+   "source": "machine_transliteration"
+  },
+  "Alvin Robertson": {
+   "zh": "阿尔文·罗伯逊",
+   "source": "machine_transliteration"
+  },
+  "Alvin Williams": {
+   "zh": "阿尔文·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Amar’e Stoudemire": {
+   "zh": "阿玛雷·斯塔德迈尔",
+   "source": "machine_transliteration"
+  },
+  "Amir Coffey": {
+   "zh": "阿米尔·科菲",
+   "source": "machine_transliteration"
+  },
+  "Anderson Varejao": {
+   "zh": "安德森·瓦莱乔",
+   "source": "machine_transliteration"
+  },
+  "Andersson Garcia": {
+   "zh": "安德森·加西亚",
+   "source": "machine_transliteration"
+  },
+  "Andray Blatche": {
+   "zh": "安德雷·布拉奇",
+   "source": "machine_transliteration"
+  },
+  "Andre Iguodala": {
+   "zh": "安德烈·伊戈达拉",
+   "source": "machine_transliteration"
+  },
+  "Andre Jackson Jr.": {
+   "zh": "小安德烈·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Andre Miller": {
+   "zh": "安德烈·米勒",
+   "source": "machine_transliteration"
+  },
+  "Andrea Bargnani": {
+   "zh": "安德里亚·巴格纳尼",
+   "source": "machine_transliteration"
+  },
+  "Andrei Kirilenko": {
+   "zh": "安德烈·基里连科",
+   "source": "machine_transliteration"
+  },
+  "Andrew Bogut": {
+   "zh": "安德鲁·博古特",
+   "source": "machine_transliteration"
+  },
+  "Andrew Bynum": {
+   "zh": "安德鲁·拜纳姆",
+   "source": "machine_transliteration"
+  },
+  "Andris Biedrins": {
+   "zh": "安德里斯·比德林斯",
+   "source": "machine_transliteration"
+  },
+  "Antawn Jamison": {
+   "zh": "安托万·贾米森",
+   "source": "machine_transliteration"
+  },
+  "Anthony Avent": {
+   "zh": "安东尼·阿文特",
+   "source": "machine_transliteration"
+  },
+  "Anthony Bonner": {
+   "zh": "安东尼·邦纳",
+   "source": "machine_transliteration"
+  },
+  "Anthony Bowie": {
+   "zh": "安东尼·鲍伊",
+   "source": "machine_transliteration"
+  },
+  "Anthony Carter": {
+   "zh": "安东尼·卡特",
+   "source": "machine_transliteration"
+  },
+  "Anthony Goldwire": {
+   "zh": "安东尼·戈德维尔",
+   "source": "machine_transliteration"
+  },
+  "Anthony Johnson": {
+   "zh": "安东尼·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Anthony Jones": {
+   "zh": "安东尼·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Anthony Mason": {
+   "zh": "安东尼·梅森",
+   "source": "machine_transliteration"
+  },
+  "Anthony Miller": {
+   "zh": "安东尼·米勒",
+   "source": "machine_transliteration"
+  },
+  "Anthony Roberson": {
+   "zh": "安东尼·罗伯森",
+   "source": "machine_transliteration"
+  },
+  "Anthony Tolliver": {
+   "zh": "安东尼·托利弗",
+   "source": "machine_transliteration"
+  },
+  "Antoine Carr": {
+   "zh": "安托万·卡尔",
+   "source": "machine_transliteration"
+  },
+  "Antoine Rigaudeau": {
+   "zh": "安托万·里戈多",
+   "source": "machine_transliteration"
+  },
+  "Antoine Walker": {
+   "zh": "安托万·沃克",
+   "source": "machine_transliteration"
+  },
+  "Antonio Burks": {
+   "zh": "安东尼奥·伯克斯",
+   "source": "machine_transliteration"
+  },
+  "Antonio Daniels": {
+   "zh": "安东尼奥·丹尼尔斯",
+   "source": "machine_transliteration"
+  },
+  "Antonio Davis": {
+   "zh": "安东尼奥·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Antonio Harvey": {
+   "zh": "安东尼奥·哈维",
+   "source": "machine_transliteration"
+  },
+  "Antonio Lang": {
+   "zh": "安东尼奥·朗",
+   "source": "machine_transliteration"
+  },
+  "Antonio McDyess": {
+   "zh": "安东尼奥·麦克戴斯",
+   "source": "machine_transliteration"
+  },
+  "Antonio Reeves": {
+   "zh": "安东尼奥·里维斯",
+   "source": "machine_transliteration"
+  },
+  "Aron Baynes": {
+   "zh": "阿隆·贝恩斯",
+   "source": "machine_transliteration"
+  },
+  "Artis Gilmore": {
+   "zh": "阿蒂斯·吉尔摩",
+   "source": "machine_transliteration"
+  },
+  "Arvydas Sabonis": {
+   "zh": "阿维达斯·萨博尼斯",
+   "source": "machine_transliteration"
+  },
+  "Austin Carr": {
+   "zh": "奥斯汀·卡尔",
+   "source": "machine_transliteration"
+  },
+  "Austin Daye": {
+   "zh": "奥斯汀·达耶",
+   "source": "machine_transliteration"
+  },
+  "Avery Johnson": {
+   "zh": "艾弗里·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "B.J. Armstrong": {
+   "zh": "B·J·阿姆斯特朗",
+   "source": "machine_transliteration"
+  },
+  "Bailey Howell": {
+   "zh": "贝利·豪威尔",
+   "source": "machine_transliteration"
+  },
+  "Bart Kofoed": {
+   "zh": "巴特·科弗德",
+   "source": "machine_transliteration"
+  },
+  "Ben Davis": {
+   "zh": "本·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Beno Udrih": {
+   "zh": "贝诺·尤德里",
+   "source": "machine_transliteration"
+  },
+  "Bernard King": {
+   "zh": "伯纳德·金",
+   "source": "machine_transliteration"
+  },
+  "Bez Mbeng": {
+   "zh": "贝兹·姆本",
+   "source": "machine_transliteration"
+  },
+  "Bill Bradley": {
+   "zh": "比尔·布拉德利",
+   "source": "machine_transliteration"
+  },
+  "Bill Cartwright": {
+   "zh": "比尔·卡特赖特",
+   "source": "machine_transliteration"
+  },
+  "Bill Laimbeer": {
+   "zh": "比尔·兰比尔",
+   "source": "machine_transliteration"
+  },
+  "Bill McGill": {
+   "zh": "比尔·麦吉尔",
+   "source": "machine_transliteration"
+  },
+  "Bill Sharman": {
+   "zh": "比尔·沙曼",
+   "source": "machine_transliteration"
+  },
+  "Bill Walton": {
+   "zh": "比尔·沃顿",
+   "source": "machine_transliteration"
+  },
+  "Bill Wennington": {
+   "zh": "比尔·温宁顿",
+   "source": "machine_transliteration"
+  },
+  "Bill Zopf": {
+   "zh": "比尔·佐普夫",
+   "source": "machine_transliteration"
+  },
+  "Billy Cunningham": {
+   "zh": "比利·坎宁安",
+   "source": "machine_transliteration"
+  },
+  "Billy McKinney": {
+   "zh": "比利·麦金尼",
+   "source": "machine_transliteration"
+  },
+  "Billy Thompson": {
+   "zh": "比利·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Bingo Smith": {
+   "zh": "宾戈·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Bismack Biyombo": {
+   "zh": "俾斯麦·比永博",
+   "source": "machine_transliteration"
+  },
+  "Bison Dele": {
+   "zh": "比森·德勒",
+   "source": "machine_transliteration"
+  },
+  "Blake Hinson": {
+   "zh": "布莱克·辛森",
+   "source": "machine_transliteration"
+  },
+  "Bo Outlaw": {
+   "zh": "博·奥特洛",
+   "source": "machine_transliteration"
+  },
+  "Bob Boozer": {
+   "zh": "鲍勃·布泽尔",
+   "source": "machine_transliteration"
+  },
+  "Bob Dandridge": {
+   "zh": "鲍勃·丹德里奇",
+   "source": "machine_transliteration"
+  },
+  "Bob Greacen": {
+   "zh": "鲍勃·格里森",
+   "source": "machine_transliteration"
+  },
+  "Bob Lanier": {
+   "zh": "鲍勃·拉尼尔",
+   "source": "machine_transliteration"
+  },
+  "Bob Love": {
+   "zh": "鲍勃·乐福",
+   "source": "machine_transliteration"
+  },
+  "Bob McAdoo": {
+   "zh": "鲍勃·麦卡杜",
+   "source": "machine_transliteration"
+  },
+  "Bob Netolicky": {
+   "zh": "鲍勃·内托利基",
+   "source": "machine_transliteration"
+  },
+  "Bob Pettit": {
+   "zh": "鲍勃·佩蒂特",
+   "source": "machine_transliteration"
+  },
+  "Bob Sura": {
+   "zh": "鲍勃·苏拉",
+   "source": "machine_transliteration"
+  },
+  "Bobby Jackson": {
+   "zh": "鲍比·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Bobby Jones": {
+   "zh": "鲍比·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Bobi Klintman": {
+   "zh": "波比·克林特曼",
+   "source": "machine_transliteration"
+  },
+  "Bonzi Wells": {
+   "zh": "邦齐·威尔斯",
+   "source": "machine_transliteration"
+  },
+  "Boris Diaw": {
+   "zh": "鲍里斯·迪奥",
+   "source": "machine_transliteration"
+  },
+  "Brad Daugherty": {
+   "zh": "布拉德·多尔蒂",
+   "source": "machine_transliteration"
+  },
+  "Brad Davis": {
+   "zh": "布拉德·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Brad Lohaus": {
+   "zh": "布拉德·洛豪斯",
+   "source": "machine_transliteration"
+  },
+  "Brad Sellers": {
+   "zh": "布拉德·塞勒斯",
+   "source": "machine_transliteration"
+  },
+  "Brandon Armstrong": {
+   "zh": "布兰登·阿姆斯特朗",
+   "source": "machine_transliteration"
+  },
+  "Brandon Roy": {
+   "zh": "布兰登·罗伊",
+   "source": "machine_transliteration"
+  },
+  "Brandon Rush": {
+   "zh": "布兰登·拉什",
+   "source": "machine_transliteration"
+  },
+  "Brendan Haywood": {
+   "zh": "布伦丹·海伍德",
+   "source": "machine_transliteration"
+  },
+  "Brent Barry": {
+   "zh": "布伦特·巴里",
+   "source": "machine_transliteration"
+  },
+  "Brent Price": {
+   "zh": "布伦特·普莱斯",
+   "source": "machine_transliteration"
+  },
+  "Brian Cardinal": {
+   "zh": "布莱恩·卡迪纳尔",
+   "source": "machine_transliteration"
+  },
+  "Brian Cook": {
+   "zh": "布莱恩·库克",
+   "source": "machine_transliteration"
+  },
+  "Brian Grant": {
+   "zh": "布莱恩·格兰特",
+   "source": "machine_transliteration"
+  },
+  "Brian Scalabrine": {
+   "zh": "布莱恩·斯卡拉布莱恩",
+   "source": "machine_transliteration"
+  },
+  "Brian Shaw": {
+   "zh": "布莱恩·肖",
+   "source": "machine_transliteration"
+  },
+  "Brian Winters": {
+   "zh": "布莱恩·温特斯",
+   "source": "machine_transliteration"
+  },
+  "Brooks Thompson": {
+   "zh": "布鲁克斯·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Bruce Bowen": {
+   "zh": "布鲁斯·鲍文",
+   "source": "machine_transliteration"
+  },
+  "Bruce Brown": {
+   "zh": "布鲁斯·布朗",
+   "source": "machine_transliteration"
+  },
+  "Bryant Reeves": {
+   "zh": "布莱恩特·里维斯",
+   "source": "machine_transliteration"
+  },
+  "Bryant Stith": {
+   "zh": "布莱恩特·斯蒂斯",
+   "source": "machine_transliteration"
+  },
+  "Bryon Russell": {
+   "zh": "布莱恩·拉塞尔",
+   "source": "machine_transliteration"
+  },
+  "Buck Williams": {
+   "zh": "巴克·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Buddy Boeheim": {
+   "zh": "巴迪·博海姆",
+   "source": "machine_transliteration"
+  },
+  "Byron Beck": {
+   "zh": "拜伦·贝克",
+   "source": "machine_transliteration"
+  },
+  "Byron Mullens": {
+   "zh": "拜伦·马伦斯",
+   "source": "machine_transliteration"
+  },
+  "Byron Scott": {
+   "zh": "拜伦·斯科特",
+   "source": "machine_transliteration"
+  },
+  "C.J. Watson": {
+   "zh": "C.J.沃森",
+   "source": "machine_transliteration"
+  },
+  "CJ Huntley": {
+   "zh": "CJ 亨特利",
+   "source": "machine_transliteration"
+  },
+  "Caldwell Jones": {
+   "zh": "考德威尔·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Caleb Houstan": {
+   "zh": "凯莱布·休斯坦",
+   "source": "machine_transliteration"
+  },
+  "Calvin Booth": {
+   "zh": "卡尔文·布斯",
+   "source": "machine_transliteration"
+  },
+  "Calvin Murphy": {
+   "zh": "卡尔文·墨菲",
+   "source": "machine_transliteration"
+  },
+  "Cameron Payne": {
+   "zh": "卡梅伦·佩恩",
+   "source": "machine_transliteration"
+  },
+  "Campy Russell": {
+   "zh": "坎皮·拉塞尔",
+   "source": "machine_transliteration"
+  },
+  "Carl Herrera": {
+   "zh": "卡尔·埃雷拉",
+   "source": "machine_transliteration"
+  },
+  "Carl Landry": {
+   "zh": "卡尔·兰德里",
+   "source": "machine_transliteration"
+  },
+  "Carlos Boozer": {
+   "zh": "卡洛斯·布泽尔",
+   "source": "machine_transliteration"
+  },
+  "Caron Butler": {
+   "zh": "卡隆·巴特勒",
+   "source": "machine_transliteration"
+  },
+  "Casey Jacobsen": {
+   "zh": "凯西·雅各布森",
+   "source": "machine_transliteration"
+  },
+  "Channing Frye": {
+   "zh": "查宁·弗莱",
+   "source": "machine_transliteration"
+  },
+  "Charles Davis": {
+   "zh": "查尔斯·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Charles Oakley": {
+   "zh": "查尔斯·奥克利",
+   "source": "machine_transliteration"
+  },
+  "Charles Smith": {
+   "zh": "查尔斯·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Charlie Paulk": {
+   "zh": "查理·保尔克",
+   "source": "machine_transliteration"
+  },
+  "Charlie Scott": {
+   "zh": "查理·斯科特",
+   "source": "machine_transliteration"
+  },
+  "Charlie Ward": {
+   "zh": "查理·沃德",
+   "source": "machine_transliteration"
+  },
+  "Chet Walker": {
+   "zh": "切特·沃克",
+   "source": "machine_transliteration"
+  },
+  "Chris Andersen": {
+   "zh": "克里斯·安德森",
+   "source": "machine_transliteration"
+  },
+  "Chris Boucher": {
+   "zh": "克里斯·鲍彻",
+   "source": "machine_transliteration"
+  },
+  "Chris Childs": {
+   "zh": "克里斯·查尔兹",
+   "source": "machine_transliteration"
+  },
+  "Chris Copeland": {
+   "zh": "克里斯·科普兰",
+   "source": "machine_transliteration"
+  },
+  "Chris Dudley": {
+   "zh": "克里斯·达德利",
+   "source": "machine_transliteration"
+  },
+  "Chris Engler": {
+   "zh": "克里斯·恩格勒",
+   "source": "machine_transliteration"
+  },
+  "Chris Jent": {
+   "zh": "克里斯·詹特",
+   "source": "machine_transliteration"
+  },
+  "Chris Johnson": {
+   "zh": "克里斯·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Chris Kaman": {
+   "zh": "克里斯·卡曼",
+   "source": "machine_transliteration"
+  },
+  "Chris Livingston": {
+   "zh": "克里斯·利文斯顿",
+   "source": "machine_transliteration"
+  },
+  "Chris Morris": {
+   "zh": "克里斯·莫里斯",
+   "source": "machine_transliteration"
+  },
+  "Chris Mullin": {
+   "zh": "克里斯·穆林",
+   "source": "machine_transliteration"
+  },
+  "Christian Koloko": {
+   "zh": "克里斯蒂安·科洛科",
+   "source": "machine_transliteration"
+  },
+  "Christian Laettner": {
+   "zh": "克里斯蒂安·莱特纳",
+   "source": "machine_transliteration"
+  },
+  "Chuck Hayes": {
+   "zh": "查克·海耶斯",
+   "source": "machine_transliteration"
+  },
+  "Chuck Person": {
+   "zh": "查克·珀森",
+   "source": "machine_transliteration"
+  },
+  "Chucky Atkins": {
+   "zh": "查基·阿特金斯",
+   "source": "machine_transliteration"
+  },
+  "Chucky Brown": {
+   "zh": "查基·布朗",
+   "source": "machine_transliteration"
+  },
+  "Chucky Hepburn": {
+   "zh": "查基·赫本",
+   "source": "machine_transliteration"
+  },
+  "Cliff Hagan": {
+   "zh": "克里夫·哈根",
+   "source": "machine_transliteration"
+  },
+  "Cliff Levingston": {
+   "zh": "克利夫·莱文斯顿",
+   "source": "machine_transliteration"
+  },
+  "Clifford Robinson": {
+   "zh": "克利福德·罗宾逊",
+   "source": "machine_transliteration"
+  },
+  "Cody Martin": {
+   "zh": "科迪·马丁",
+   "source": "machine_transliteration"
+  },
+  "Colby Jones": {
+   "zh": "科尔比·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Cole Aldrich": {
+   "zh": "科尔·奥尔德里奇",
+   "source": "machine_transliteration"
+  },
+  "Cole Anthony": {
+   "zh": "科尔·安东尼",
+   "source": "machine_transliteration"
+  },
+  "Connie Hawkins": {
+   "zh": "康妮·霍金斯",
+   "source": "machine_transliteration"
+  },
+  "Corey Brewer": {
+   "zh": "科里·布鲁尔",
+   "source": "machine_transliteration"
+  },
+  "Corey Maggette": {
+   "zh": "科里·马盖蒂",
+   "source": "machine_transliteration"
+  },
+  "Corey Williams": {
+   "zh": "科里·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Corie Blount": {
+   "zh": "科里·布朗特",
+   "source": "machine_transliteration"
+  },
+  "Corliss Williamson": {
+   "zh": "科利斯·威廉姆森",
+   "source": "machine_transliteration"
+  },
+  "Cory Alexander": {
+   "zh": "科里·亚历山大",
+   "source": "machine_transliteration"
+  },
+  "Cory Joseph": {
+   "zh": "科里·约瑟夫",
+   "source": "machine_transliteration"
+  },
+  "Cotton Nash": {
+   "zh": "科顿·纳什",
+   "source": "machine_transliteration"
+  },
+  "Craig Ehlo": {
+   "zh": "克雷格·埃洛",
+   "source": "machine_transliteration"
+  },
+  "Craig Hodges": {
+   "zh": "克雷格·霍奇斯",
+   "source": "machine_transliteration"
+  },
+  "Curtis Jones": {
+   "zh": "柯蒂斯·琼斯",
+   "source": "machine_transliteration"
+  },
+  "DaQuan Jeffries": {
+   "zh": "大全·杰弗里斯",
+   "source": "machine_transliteration"
+  },
+  "Daequan Cook": {
+   "zh": "戴昆·库克",
+   "source": "machine_transliteration"
+  },
+  "Dahntay Jones": {
+   "zh": "丹泰·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Dajuan Wagner": {
+   "zh": "达胡安·瓦格纳",
+   "source": "machine_transliteration"
+  },
+  "Dalano Banton": {
+   "zh": "达拉诺·班顿",
+   "source": "machine_transliteration"
+  },
+  "Dalen Terry": {
+   "zh": "达伦·特里",
+   "source": "machine_transliteration"
+  },
+  "Damian Jones": {
+   "zh": "达米安·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Damion James": {
+   "zh": "达米恩·詹姆斯",
+   "source": "machine_transliteration"
+  },
+  "Damon Jones": {
+   "zh": "达蒙·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Damon Stoudamire": {
+   "zh": "达蒙·斯塔德迈尔",
+   "source": "machine_transliteration"
+  },
+  "Dan Gadzuric": {
+   "zh": "丹·加祖里克",
+   "source": "machine_transliteration"
+  },
+  "Dan Issel": {
+   "zh": "丹·伊塞尔",
+   "source": "machine_transliteration"
+  },
+  "Dan Langhi": {
+   "zh": "丹·朗吉",
+   "source": "machine_transliteration"
+  },
+  "Dan Majerle": {
+   "zh": "丹·马耶尔",
+   "source": "machine_transliteration"
+  },
+  "Dan Roundfield": {
+   "zh": "丹·朗菲尔德",
+   "source": "machine_transliteration"
+  },
+  "Daniel Gibson": {
+   "zh": "丹尼尔·吉布森",
+   "source": "machine_transliteration"
+  },
+  "Danny Ainge": {
+   "zh": "丹尼·安吉",
+   "source": "machine_transliteration"
+  },
+  "Danny Granger": {
+   "zh": "丹尼·格兰杰",
+   "source": "machine_transliteration"
+  },
+  "Danny Green": {
+   "zh": "丹尼·格林",
+   "source": "machine_transliteration"
+  },
+  "Danny Manning": {
+   "zh": "丹尼·曼宁",
+   "source": "machine_transliteration"
+  },
+  "Danny Young": {
+   "zh": "丹尼·杨",
+   "source": "machine_transliteration"
+  },
+  "Dante Cunningham": {
+   "zh": "丹特·坎宁安",
+   "source": "machine_transliteration"
+  },
+  "Dante Exum": {
+   "zh": "丹特·埃克萨姆",
+   "source": "machine_transliteration"
+  },
+  "Dario Saric": {
+   "zh": "达里奥·萨里奇",
+   "source": "machine_transliteration"
+  },
+  "Dariq Whitehead": {
+   "zh": "达里克·怀特海德",
+   "source": "machine_transliteration"
+  },
+  "Darius Brown II": {
+   "zh": "达柳斯·布朗二世",
+   "source": "machine_transliteration"
+  },
+  "Darius Morris": {
+   "zh": "达柳斯·莫里斯",
+   "source": "machine_transliteration"
+  },
+  "Darius Songaila": {
+   "zh": "达柳斯·桑盖拉",
+   "source": "machine_transliteration"
+  },
+  "Darko Milicic": {
+   "zh": "达科·米利西奇",
+   "source": "machine_transliteration"
+  },
+  "Darnell Mee": {
+   "zh": "达内尔·米",
+   "source": "machine_transliteration"
+  },
+  "Darrall Imhoff": {
+   "zh": "达拉尔·伊姆霍夫",
+   "source": "machine_transliteration"
+  },
+  "Darrel Griffith": {
+   "zh": "达雷尔·格里菲斯",
+   "source": "machine_transliteration"
+  },
+  "Darrell Armstrong": {
+   "zh": "达雷尔·阿姆斯特朗",
+   "source": "machine_transliteration"
+  },
+  "Darrell Arthur": {
+   "zh": "达雷尔·阿瑟",
+   "source": "machine_transliteration"
+  },
+  "Darrell Walker": {
+   "zh": "达雷尔·沃克",
+   "source": "machine_transliteration"
+  },
+  "Darren Collison": {
+   "zh": "达伦·科里森",
+   "source": "machine_transliteration"
+  },
+  "Darrick Martin": {
+   "zh": "达里克·马丁",
+   "source": "machine_transliteration"
+  },
+  "Darryl Dawkins": {
+   "zh": "达里尔·道金斯",
+   "source": "machine_transliteration"
+  },
+  "Darvin Ham": {
+   "zh": "达文·哈姆",
+   "source": "machine_transliteration"
+  },
+  "Dave Bing": {
+   "zh": "戴夫·宾",
+   "source": "machine_transliteration"
+  },
+  "Dave Corzine": {
+   "zh": "戴夫·科尔津",
+   "source": "machine_transliteration"
+  },
+  "Dave Cowens": {
+   "zh": "戴夫·考恩斯",
+   "source": "machine_transliteration"
+  },
+  "Dave DeBusschere": {
+   "zh": "戴夫·德布斯切尔",
+   "source": "machine_transliteration"
+  },
+  "Dave Debusschere": {
+   "zh": "戴夫·德布斯切尔",
+   "source": "machine_transliteration"
+  },
+  "Dave Stallworth": {
+   "zh": "戴夫·斯托尔沃斯",
+   "source": "machine_transliteration"
+  },
+  "David Roddy": {
+   "zh": "大卫·罗迪",
+   "source": "machine_transliteration"
+  },
+  "David Thirdkill": {
+   "zh": "大卫·瑟德基尔",
+   "source": "machine_transliteration"
+  },
+  "David Thompson": {
+   "zh": "大卫·汤普森",
+   "source": "machine_transliteration"
+  },
+  "David Vaughn": {
+   "zh": "大卫·沃恩",
+   "source": "machine_transliteration"
+  },
+  "David Wesley": {
+   "zh": "大卫·韦斯利",
+   "source": "machine_transliteration"
+  },
+  "David West": {
+   "zh": "大卫·韦斯特",
+   "source": "machine_transliteration"
+  },
+  "David Wingate": {
+   "zh": "大卫·温盖特",
+   "source": "machine_transliteration"
+  },
+  "David Wood": {
+   "zh": "大卫·伍德",
+   "source": "machine_transliteration"
+  },
+  "DeJon Jarreau": {
+   "zh": "德容·雅罗",
+   "source": "machine_transliteration"
+  },
+  "DeMarcus Cousins": {
+   "zh": "德马库斯·考辛斯",
+   "source": "machine_transliteration"
+  },
+  "DeShawn Stevenson": {
+   "zh": "德肖恩·史蒂文森",
+   "source": "machine_transliteration"
+  },
+  "Dean Meminger": {
+   "zh": "迪恩·梅明格",
+   "source": "machine_transliteration"
+  },
+  "Dee Brown": {
+   "zh": "迪·布朗",
+   "source": "machine_transliteration"
+  },
+  "Dell Curry": {
+   "zh": "戴尔·库里",
+   "source": "machine_transliteration"
+  },
+  "Dennis Hopson": {
+   "zh": "丹尼斯·霍普森",
+   "source": "machine_transliteration"
+  },
+  "Dennis Johnson": {
+   "zh": "丹尼斯·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Dennis Scott": {
+   "zh": "丹尼斯·斯科特",
+   "source": "machine_transliteration"
+  },
+  "Derek Anderson": {
+   "zh": "德里克·安德森",
+   "source": "machine_transliteration"
+  },
+  "Derek Fisher": {
+   "zh": "德里克·费舍尔",
+   "source": "machine_transliteration"
+  },
+  "Derek Harper": {
+   "zh": "德里克·哈珀",
+   "source": "machine_transliteration"
+  },
+  "Deron Williams": {
+   "zh": "德隆·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Derrick Chievous": {
+   "zh": "德里克·切沃斯",
+   "source": "machine_transliteration"
+  },
+  "Derrick Coleman": {
+   "zh": "德里克·科尔曼",
+   "source": "machine_transliteration"
+  },
+  "Derrick Dial": {
+   "zh": "德里克·戴尔",
+   "source": "machine_transliteration"
+  },
+  "Detlef Schrempf": {
+   "zh": "德特勒夫·施伦普夫",
+   "source": "machine_transliteration"
+  },
+  "Devean George": {
+   "zh": "德维恩·乔治",
+   "source": "machine_transliteration"
+  },
+  "Devin Brown": {
+   "zh": "德文·布朗",
+   "source": "machine_transliteration"
+  },
+  "Dexter Pittman": {
+   "zh": "德克斯特·皮特曼",
+   "source": "machine_transliteration"
+  },
+  "Dick Barnett": {
+   "zh": "迪克·巴内特",
+   "source": "machine_transliteration"
+  },
+  "Dick Cunningham": {
+   "zh": "迪克·坎宁安",
+   "source": "machine_transliteration"
+  },
+  "Dick Van Arsdale": {
+   "zh": "迪克·范·阿斯代尔",
+   "source": "machine_transliteration"
+  },
+  "Dickey Simpkins": {
+   "zh": "迪基·辛普金斯",
+   "source": "machine_transliteration"
+  },
+  "Dillon Jones": {
+   "zh": "狄龙·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Dion Glover": {
+   "zh": "迪昂·格洛弗",
+   "source": "machine_transliteration"
+  },
+  "Doc Rivers": {
+   "zh": "道格·里弗斯",
+   "source": "machine_transliteration"
+  },
+  "Dolph Schayes": {
+   "zh": "多尔夫·谢耶斯",
+   "source": "machine_transliteration"
+  },
+  "Dominic Pressley": {
+   "zh": "多米尼克·普莱斯利",
+   "source": "machine_transliteration"
+  },
+  "Dominique Jones": {
+   "zh": "多米尼克·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Don Buse": {
+   "zh": "唐·布斯",
+   "source": "machine_transliteration"
+  },
+  "Don Nelson": {
+   "zh": "唐·尼尔森",
+   "source": "machine_transliteration"
+  },
+  "Don Ohl": {
+   "zh": "唐·奥尔",
+   "source": "machine_transliteration"
+  },
+  "Donald Royal": {
+   "zh": "唐纳德·罗亚尔",
+   "source": "machine_transliteration"
+  },
+  "Donald Sloan": {
+   "zh": "唐纳德·斯隆",
+   "source": "machine_transliteration"
+  },
+  "Donell Taylor": {
+   "zh": "多内尔·泰勒",
+   "source": "machine_transliteration"
+  },
+  "Donny Marshall": {
+   "zh": "唐尼·马歇尔",
+   "source": "machine_transliteration"
+  },
+  "Donte Greene": {
+   "zh": "唐特·格林",
+   "source": "machine_transliteration"
+  },
+  "Donyell Marshall": {
+   "zh": "唐耶尔·马歇尔",
+   "source": "machine_transliteration"
+  },
+  "Dorell Wright": {
+   "zh": "多雷尔·赖特",
+   "source": "machine_transliteration"
+  },
+  "Doug Christie": {
+   "zh": "道格·克里斯蒂",
+   "source": "machine_transliteration"
+  },
+  "Doug Collins": {
+   "zh": "道格·科林斯",
+   "source": "machine_transliteration"
+  },
+  "Doug McDermott": {
+   "zh": "道格·麦克德莫特",
+   "source": "machine_transliteration"
+  },
+  "Doug West": {
+   "zh": "道格·韦斯特",
+   "source": "machine_transliteration"
+  },
+  "Drazen Petrovic": {
+   "zh": "德拉赞·彼得罗维奇",
+   "source": "machine_transliteration"
+  },
+  "Drew Eubanks": {
+   "zh": "德鲁·尤班克斯",
+   "source": "machine_transliteration"
+  },
+  "Drew Gooden": {
+   "zh": "德鲁·古登",
+   "source": "machine_transliteration"
+  },
+  "Dwight Powell": {
+   "zh": "德怀特·鲍威尔",
+   "source": "machine_transliteration"
+  },
+  "D’Angelo Russell": {
+   "zh": "德安吉洛·拉塞尔",
+   "source": "machine_transliteration"
+  },
+  "E.J. Liddell": {
+   "zh": "E.J.利德尔",
+   "source": "machine_transliteration"
+  },
+  "Earl Barron": {
+   "zh": "厄尔·巴伦",
+   "source": "machine_transliteration"
+  },
+  "Earl Cureton": {
+   "zh": "厄尔·库里顿",
+   "source": "machine_transliteration"
+  },
+  "Earl Monroe": {
+   "zh": "厄尔·门罗",
+   "source": "machine_transliteration"
+  },
+  "Earnie Killum": {
+   "zh": "厄尼·基勒姆",
+   "source": "machine_transliteration"
+  },
+  "Ed Davis": {
+   "zh": "艾德·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Ed Nealy": {
+   "zh": "艾德·尼利",
+   "source": "machine_transliteration"
+  },
+  "Ed Pinckney": {
+   "zh": "艾德·平克尼",
+   "source": "machine_transliteration"
+  },
+  "Eddie House": {
+   "zh": "埃迪·豪斯",
+   "source": "machine_transliteration"
+  },
+  "Eddie Johnson": {
+   "zh": "埃迪·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Eddie Jones": {
+   "zh": "埃迪·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Eddie Mast": {
+   "zh": "埃迪·马斯特",
+   "source": "machine_transliteration"
+  },
+  "Eddie Miles": {
+   "zh": "埃迪·迈尔斯",
+   "source": "machine_transliteration"
+  },
+  "Eduardo Najera": {
+   "zh": "爱德华多·纳胡拉",
+   "source": "machine_transliteration"
+  },
+  "Elden Campbell": {
+   "zh": "埃尔登·坎贝尔",
+   "source": "machine_transliteration"
+  },
+  "Eli N’Diaye": {
+   "zh": "伊莱·恩迪亚耶",
+   "source": "machine_transliteration"
+  },
+  "Elton Brand": {
+   "zh": "埃尔顿·布兰德",
+   "source": "machine_transliteration"
+  },
+  "Elvin Hayes": {
+   "zh": "埃尔文·海耶斯",
+   "source": "machine_transliteration"
+  },
+  "Emanuel Miller": {
+   "zh": "伊曼纽尔·米勒",
+   "source": "machine_transliteration"
+  },
+  "Enrique Freeman": {
+   "zh": "恩里克·弗里曼",
+   "source": "machine_transliteration"
+  },
+  "Eric Gordon": {
+   "zh": "埃里克·戈登",
+   "source": "machine_transliteration"
+  },
+  "Eric Maynor": {
+   "zh": "埃里克·梅诺",
+   "source": "machine_transliteration"
+  },
+  "Eric Moreland": {
+   "zh": "埃里克·莫兰德",
+   "source": "machine_transliteration"
+  },
+  "Eric Riley": {
+   "zh": "埃里克·莱利",
+   "source": "machine_transliteration"
+  },
+  "Eric Snow": {
+   "zh": "埃里克·斯诺",
+   "source": "machine_transliteration"
+  },
+  "Ervin Johnson": {
+   "zh": "欧文·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Etan Thomas": {
+   "zh": "伊坦·托马斯",
+   "source": "machine_transliteration"
+  },
+  "Ethan Thompson": {
+   "zh": "伊森·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Evan Eschmeyer": {
+   "zh": "埃文·埃施迈尔",
+   "source": "machine_transliteration"
+  },
+  "Evan Turner": {
+   "zh": "埃文·特纳",
+   "source": "machine_transliteration"
+  },
+  "Fennis Dembo": {
+   "zh": "芬尼斯·登博",
+   "source": "machine_transliteration"
+  },
+  "Festus Ezeli": {
+   "zh": "费斯图斯·埃泽利",
+   "source": "machine_transliteration"
+  },
+  "Frank Brickowski": {
+   "zh": "弗兰克·布里科夫斯基",
+   "source": "machine_transliteration"
+  },
+  "Fred Brown": {
+   "zh": "弗雷德·布朗",
+   "source": "machine_transliteration"
+  },
+  "Fred Carter": {
+   "zh": "弗雷德·卡特",
+   "source": "machine_transliteration"
+  },
+  "Fred Hetzel": {
+   "zh": "弗雷德·海策尔",
+   "source": "machine_transliteration"
+  },
+  "Fred Hoiberg": {
+   "zh": "弗莱德·霍伊伯格",
+   "source": "machine_transliteration"
+  },
+  "Freddie Lewis": {
+   "zh": "弗雷迪·刘易斯",
+   "source": "machine_transliteration"
+  },
+  "Gabe McGlothan": {
+   "zh": "加布·麦克格洛森",
+   "source": "machine_transliteration"
+  },
+  "Gabe Pruitt": {
+   "zh": "加布·普鲁特",
+   "source": "machine_transliteration"
+  },
+  "Gail Goodrich": {
+   "zh": "盖尔·古德里奇",
+   "source": "machine_transliteration"
+  },
+  "Garrett Temple": {
+   "zh": "加勒特·坦普尔",
+   "source": "machine_transliteration"
+  },
+  "Garrison Mathews": {
+   "zh": "加里森·马修斯",
+   "source": "machine_transliteration"
+  },
+  "Gary Freeman": {
+   "zh": "加里·弗里曼",
+   "source": "machine_transliteration"
+  },
+  "Gary Grant": {
+   "zh": "加里·格兰特",
+   "source": "machine_transliteration"
+  },
+  "Gary Harris": {
+   "zh": "加里·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Gary Voce": {
+   "zh": "加里·沃斯",
+   "source": "machine_transliteration"
+  },
+  "Geert Hammink": {
+   "zh": "基尔特·哈明克",
+   "source": "machine_transliteration"
+  },
+  "Gene Banks": {
+   "zh": "吉恩·班克斯",
+   "source": "machine_transliteration"
+  },
+  "Gene Wiley": {
+   "zh": "吉恩·威利",
+   "source": "machine_transliteration"
+  },
+  "Geoff Petrie": {
+   "zh": "杰夫·皮特里",
+   "source": "machine_transliteration"
+  },
+  "George Gervin": {
+   "zh": "乔治·格文",
+   "source": "machine_transliteration"
+  },
+  "George Hill": {
+   "zh": "乔治·希尔",
+   "source": "machine_transliteration"
+  },
+  "George Lynch": {
+   "zh": "乔治·林奇",
+   "source": "machine_transliteration"
+  },
+  "George McGinnis": {
+   "zh": "乔治·麦金尼斯",
+   "source": "machine_transliteration"
+  },
+  "George Mikan": {
+   "zh": "乔治·麦肯",
+   "source": "machine_transliteration"
+  },
+  "Gerald Fitch": {
+   "zh": "杰拉德·菲奇",
+   "source": "machine_transliteration"
+  },
+  "Gerald Green": {
+   "zh": "杰拉德·格林",
+   "source": "machine_transliteration"
+  },
+  "Gerald Wallace": {
+   "zh": "杰拉德·华莱士",
+   "source": "machine_transliteration"
+  },
+  "Gheorghe Muresan": {
+   "zh": "格奥尔基·穆雷桑",
+   "source": "machine_transliteration"
+  },
+  "Gilbert Arenas": {
+   "zh": "吉尔伯特·阿里纳斯",
+   "source": "machine_transliteration"
+  },
+  "Glen Davis": {
+   "zh": "格伦·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Glen Rice": {
+   "zh": "格伦·赖斯",
+   "source": "machine_transliteration"
+  },
+  "Glenn Robinson": {
+   "zh": "格伦·罗宾逊",
+   "source": "machine_transliteration"
+  },
+  "Gordon Hayward": {
+   "zh": "戈登·海沃德",
+   "source": "machine_transliteration"
+  },
+  "Greg Anthony": {
+   "zh": "格雷格·安东尼",
+   "source": "machine_transliteration"
+  },
+  "Greg Fillmore": {
+   "zh": "格雷格·菲尔莫尔",
+   "source": "machine_transliteration"
+  },
+  "Greg Foster": {
+   "zh": "格雷格·福斯特",
+   "source": "machine_transliteration"
+  },
+  "Greg Kite": {
+   "zh": "格雷格·凯特",
+   "source": "machine_transliteration"
+  },
+  "Greg Monroe": {
+   "zh": "格雷格·门罗",
+   "source": "machine_transliteration"
+  },
+  "Greg Oden": {
+   "zh": "格雷格·奥登",
+   "source": "machine_transliteration"
+  },
+  "Greg Ostertag": {
+   "zh": "格雷格·奥斯特塔格",
+   "source": "machine_transliteration"
+  },
+  "Greg Smith": {
+   "zh": "格雷格·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Guerschon Yabusele": {
+   "zh": "盖尔雄·亚布塞莱",
+   "source": "machine_transliteration"
+  },
+  "Gus Williams": {
+   "zh": "格斯·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Hakim Warrick": {
+   "zh": "哈基姆·沃里克",
+   "source": "machine_transliteration"
+  },
+  "Hal Greer": {
+   "zh": "哈尔·格里尔",
+   "source": "machine_transliteration"
+  },
+  "Hamed Haddadi": {
+   "zh": "哈米德·哈达迪",
+   "source": "machine_transliteration"
+  },
+  "Happy Hairston": {
+   "zh": "哈皮·海尔斯顿",
+   "source": "machine_transliteration"
+  },
+  "Harvey Catchings": {
+   "zh": "哈维·卡钦斯",
+   "source": "machine_transliteration"
+  },
+  "Hassan Whiteside": {
+   "zh": "哈桑·怀特塞德",
+   "source": "machine_transliteration"
+  },
+  "Hayden Gray": {
+   "zh": "海登·格雷",
+   "source": "machine_transliteration"
+  },
+  "Haywood Highsmith": {
+   "zh": "海伍德·海史密斯",
+   "source": "machine_transliteration"
+  },
+  "Haywoode Workman": {
+   "zh": "海伍德·沃克曼",
+   "source": "machine_transliteration"
+  },
+  "Hedo Turkoglu": {
+   "zh": "赫多·特科格鲁",
+   "source": "machine_transliteration"
+  },
+  "Henry Bibby": {
+   "zh": "亨利·毕比",
+   "source": "machine_transliteration"
+  },
+  "Henry Walker": {
+   "zh": "亨利·沃克",
+   "source": "machine_transliteration"
+  },
+  "Herb Williams": {
+   "zh": "赫伯·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Hersey Hawkins": {
+   "zh": "赫西·霍金斯",
+   "source": "machine_transliteration"
+  },
+  "Horace Grant": {
+   "zh": "霍勒斯·格兰特",
+   "source": "machine_transliteration"
+  },
+  "Howard Eisley": {
+   "zh": "霍华德·艾斯利",
+   "source": "machine_transliteration"
+  },
+  "Hubert Davis": {
+   "zh": "休伯特·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Hunter Dickinson": {
+   "zh": "亨特·迪金森",
+   "source": "machine_transliteration"
+  },
+  "Hunter Sallis": {
+   "zh": "亨特·萨利斯",
+   "source": "machine_transliteration"
+  },
+  "Hunter Tyson": {
+   "zh": "亨特·泰森",
+   "source": "machine_transliteration"
+  },
+  "Ian Clark": {
+   "zh": "伊恩·克拉克",
+   "source": "machine_transliteration"
+  },
+  "Ian Mahinmi": {
+   "zh": "伊恩·马辛米",
+   "source": "machine_transliteration"
+  },
+  "Ike Diogu": {
+   "zh": "艾克·迪奥古",
+   "source": "machine_transliteration"
+  },
+  "Iman Shumpert": {
+   "zh": "伊曼·香珀特",
+   "source": "machine_transliteration"
+  },
+  "Ime Udoka": {
+   "zh": "伊梅·乌多卡",
+   "source": "machine_transliteration"
+  },
+  "Ira Newble": {
+   "zh": "艾拉·纽布尔",
+   "source": "machine_transliteration"
+  },
+  "Irving Thomas": {
+   "zh": "欧文·托马斯",
+   "source": "machine_transliteration"
+  },
+  "Isaac Austin": {
+   "zh": "艾萨克·奥斯汀",
+   "source": "machine_transliteration"
+  },
+  "Isaiah Livers": {
+   "zh": "以赛亚·利弗斯",
+   "source": "machine_transliteration"
+  },
+  "Isaiah Rider": {
+   "zh": "以赛亚·莱德",
+   "source": "machine_transliteration"
+  },
+  "Isaiah Stevens": {
+   "zh": "以赛亚·史蒂文斯",
+   "source": "machine_transliteration"
+  },
+  "J.J. Barea": {
+   "zh": "J.J.巴里亚",
+   "source": "machine_transliteration"
+  },
+  "J.R. Reid": {
+   "zh": "J·R·里德",
+   "source": "machine_transliteration"
+  },
+  "J.R. Smith": {
+   "zh": "J·R·史密斯",
+   "source": "machine_transliteration"
+  },
+  "JD Davison": {
+   "zh": "JD戴维森",
+   "source": "machine_transliteration"
+  },
+  "JJ Redick": {
+   "zh": "JJ雷迪克",
+   "source": "machine_transliteration"
+  },
+  "JaVale McGee": {
+   "zh": "贾维尔·麦基",
+   "source": "machine_transliteration"
+  },
+  "Jack Haley": {
+   "zh": "杰克·哈利",
+   "source": "machine_transliteration"
+  },
+  "Jack Marin": {
+   "zh": "杰克·马林",
+   "source": "machine_transliteration"
+  },
+  "Jack Sikma": {
+   "zh": "杰克·西克马",
+   "source": "machine_transliteration"
+  },
+  "Jackson Rowe": {
+   "zh": "杰克逊·罗",
+   "source": "machine_transliteration"
+  },
+  "Jackson Vroman": {
+   "zh": "杰克逊·弗罗曼",
+   "source": "machine_transliteration"
+  },
+  "Jacob Toppin": {
+   "zh": "雅各布·托平",
+   "source": "machine_transliteration"
+  },
+  "Jacque Vaughn": {
+   "zh": "雅克·沃恩",
+   "source": "machine_transliteration"
+  },
+  "Jaden Ivey": {
+   "zh": "贾登·艾维",
+   "source": "machine_transliteration"
+  },
+  "Jahmir Young": {
+   "zh": "贾米尔·杨",
+   "source": "machine_transliteration"
+  },
+  "Jahmyl Telfort": {
+   "zh": "贾米尔·特尔福特",
+   "source": "machine_transliteration"
+  },
+  "Jake Tsakalidis": {
+   "zh": "杰克·察卡利迪斯",
+   "source": "machine_transliteration"
+  },
+  "Jake Voskuhl": {
+   "zh": "杰克·沃斯库尔",
+   "source": "machine_transliteration"
+  },
+  "Jalen Rose": {
+   "zh": "杰伦·罗斯",
+   "source": "machine_transliteration"
+  },
+  "Jamaal Wilkes": {
+   "zh": "贾马尔·威尔克斯",
+   "source": "machine_transliteration"
+  },
+  "Jamal Crawford": {
+   "zh": "贾马尔·克劳福德",
+   "source": "machine_transliteration"
+  },
+  "Jamal Mashburn": {
+   "zh": "贾马尔·马什本",
+   "source": "machine_transliteration"
+  },
+  "Jamal Sampson": {
+   "zh": "贾马尔·桑普森",
+   "source": "machine_transliteration"
+  },
+  "Jamarion Sharp": {
+   "zh": "贾马里昂·夏普",
+   "source": "machine_transliteration"
+  },
+  "Jameer Nelson": {
+   "zh": "贾米尔·尼尔森",
+   "source": "machine_transliteration"
+  },
+  "James Donaldson": {
+   "zh": "詹姆斯·唐纳森",
+   "source": "machine_transliteration"
+  },
+  "James Edwards": {
+   "zh": "詹姆斯·爱德华兹",
+   "source": "machine_transliteration"
+  },
+  "James Johnson": {
+   "zh": "詹姆斯·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "James Jones": {
+   "zh": "詹姆斯·琼斯",
+   "source": "machine_transliteration"
+  },
+  "James Lang": {
+   "zh": "詹姆斯·朗",
+   "source": "machine_transliteration"
+  },
+  "James Michael McAdoo": {
+   "zh": "詹姆斯·迈克尔·麦卡杜",
+   "source": "machine_transliteration"
+  },
+  "James Posey": {
+   "zh": "詹姆斯·波西",
+   "source": "machine_transliteration"
+  },
+  "James Scott": {
+   "zh": "詹姆斯·斯科特",
+   "source": "machine_transliteration"
+  },
+  "James Silas": {
+   "zh": "詹姆斯·塞拉斯",
+   "source": "machine_transliteration"
+  },
+  "James Worthy": {
+   "zh": "詹姆斯·沃西",
+   "source": "machine_transliteration"
+  },
+  "Jamie Feick": {
+   "zh": "杰米·费克",
+   "source": "machine_transliteration"
+  },
+  "Jannero Pargo": {
+   "zh": "詹内罗·帕戈",
+   "source": "machine_transliteration"
+  },
+  "Jared Cunningham": {
+   "zh": "贾里德·坎宁安",
+   "source": "machine_transliteration"
+  },
+  "Jared Dudley": {
+   "zh": "贾里德·达德利",
+   "source": "machine_transliteration"
+  },
+  "Jared Jeffries": {
+   "zh": "贾里德·杰弗里斯",
+   "source": "machine_transliteration"
+  },
+  "Jarvis Hayes": {
+   "zh": "贾维斯·海耶斯",
+   "source": "machine_transliteration"
+  },
+  "Jarvis Varnado": {
+   "zh": "贾维斯·瓦纳多",
+   "source": "machine_transliteration"
+  },
+  "Jason Caffey": {
+   "zh": "贾森·卡菲",
+   "source": "machine_transliteration"
+  },
+  "Jason Collins": {
+   "zh": "贾森·科林斯",
+   "source": "machine_transliteration"
+  },
+  "Jason Kapono": {
+   "zh": "贾森·卡波诺",
+   "source": "machine_transliteration"
+  },
+  "Jason Richardson": {
+   "zh": "杰森·理查德森",
+   "source": "machine_transliteration"
+  },
+  "Jason Terry": {
+   "zh": "杰森·特里",
+   "source": "machine_transliteration"
+  },
+  "Jason Thompson": {
+   "zh": "贾森·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Jason Williams": {
+   "zh": "杰森·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Javonte Cooke": {
+   "zh": "贾文特·库克",
+   "source": "machine_transliteration"
+  },
+  "Jawann Oldham": {
+   "zh": "贾万·奥尔德姆",
+   "source": "machine_transliteration"
+  },
+  "Jeff Ayres": {
+   "zh": "杰夫·艾尔斯",
+   "source": "machine_transliteration"
+  },
+  "Jeff Green": {
+   "zh": "杰夫·格林",
+   "source": "machine_transliteration"
+  },
+  "Jeff Hornacek": {
+   "zh": "杰夫·霍纳塞克",
+   "source": "machine_transliteration"
+  },
+  "Jeff Malone": {
+   "zh": "杰夫·马龙",
+   "source": "machine_transliteration"
+  },
+  "Jeff Pendegraph": {
+   "zh": "杰夫·彭德格拉夫",
+   "source": "machine_transliteration"
+  },
+  "Jeff Pendergraph (Ayres)": {
+   "zh": "杰夫·彭德格拉夫（艾尔斯）",
+   "source": "machine_transliteration"
+  },
+  "Jeff Ruland": {
+   "zh": "杰夫·鲁兰德",
+   "source": "machine_transliteration"
+  },
+  "Jeff Turner": {
+   "zh": "杰夫·特纳",
+   "source": "machine_transliteration"
+  },
+  "Jeff Webb": {
+   "zh": "杰夫·韦伯",
+   "source": "machine_transliteration"
+  },
+  "Jelani McCoy": {
+   "zh": "杰拉尼·麦考伊",
+   "source": "machine_transliteration"
+  },
+  "Jeremiah Robinson-Earl": {
+   "zh": "杰里迈亚·罗宾逊-厄尔",
+   "source": "machine_transliteration"
+  },
+  "Jeremy Lin": {
+   "zh": "林书豪",
+   "source": "machine_transliteration"
+  },
+  "Jeremy Sochan": {
+   "zh": "杰里米·索尚",
+   "source": "machine_transliteration"
+  },
+  "Jermaine O’Neal": {
+   "zh": "杰梅因·奥尼尔",
+   "source": "machine_transliteration"
+  },
+  "Jerome Jordan": {
+   "zh": "杰罗姆·乔丹",
+   "source": "machine_transliteration"
+  },
+  "Jerome Kersey": {
+   "zh": "杰罗姆·克西",
+   "source": "machine_transliteration"
+  },
+  "Jerry Grote": {
+   "zh": "杰里·格罗特",
+   "source": "machine_transliteration"
+  },
+  "Jerry Lucas": {
+   "zh": "杰里·卢卡斯",
+   "source": "machine_transliteration"
+  },
+  "Jerry Sichting": {
+   "zh": "杰里·西希廷",
+   "source": "machine_transliteration"
+  },
+  "Jerry Sloan": {
+   "zh": "杰里·斯隆",
+   "source": "machine_transliteration"
+  },
+  "Jerry Stackhouse": {
+   "zh": "杰里·斯塔克豪斯",
+   "source": "machine_transliteration"
+  },
+  "Jerryd Bayless": {
+   "zh": "杰里德·贝勒斯",
+   "source": "machine_transliteration"
+  },
+  "Jim Barnett": {
+   "zh": "吉姆·巴内特",
+   "source": "machine_transliteration"
+  },
+  "Jim Chones": {
+   "zh": "吉姆·乔内斯",
+   "source": "machine_transliteration"
+  },
+  "Jim Farmer": {
+   "zh": "吉姆·法默",
+   "source": "machine_transliteration"
+  },
+  "Jim Jackson": {
+   "zh": "吉姆·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Jim King": {
+   "zh": "吉姆·金",
+   "source": "machine_transliteration"
+  },
+  "Jim McMillian": {
+   "zh": "吉姆·麦克米利安",
+   "source": "machine_transliteration"
+  },
+  "Jim Paxson": {
+   "zh": "吉姆·帕克森",
+   "source": "machine_transliteration"
+  },
+  "Jim Petersen": {
+   "zh": "吉姆·彼得森",
+   "source": "machine_transliteration"
+  },
+  "Jim Rowinski": {
+   "zh": "吉姆·罗温斯基",
+   "source": "machine_transliteration"
+  },
+  "Jo Jo English": {
+   "zh": "乔·乔·英格利希",
+   "source": "machine_transliteration"
+  },
+  "Jo Jo White": {
+   "zh": "乔·乔·怀特",
+   "source": "machine_transliteration"
+  },
+  "Joakim Noah": {
+   "zh": "乔金·诺阿",
+   "source": "machine_transliteration"
+  },
+  "Jodie Meeks": {
+   "zh": "朱迪·米克斯",
+   "source": "machine_transliteration"
+  },
+  "Joe Bryant": {
+   "zh": "乔·布莱恩特",
+   "source": "machine_transliteration"
+  },
+  "Joe Caldwell": {
+   "zh": "乔·考德威尔",
+   "source": "machine_transliteration"
+  },
+  "Joe Courtney": {
+   "zh": "乔·考特尼",
+   "source": "machine_transliteration"
+  },
+  "Joe Dumars": {
+   "zh": "乔·杜马斯",
+   "source": "machine_transliteration"
+  },
+  "Joe Harris": {
+   "zh": "乔·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Joe Ingles": {
+   "zh": "乔·英格尔斯",
+   "source": "machine_transliteration"
+  },
+  "Joe Johnson": {
+   "zh": "乔·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Joe Kleine": {
+   "zh": "乔·克莱恩",
+   "source": "machine_transliteration"
+  },
+  "Joel Anthony": {
+   "zh": "乔尔·安东尼",
+   "source": "machine_transliteration"
+  },
+  "Joel Przybilla": {
+   "zh": "乔尔·普尔兹比拉",
+   "source": "machine_transliteration"
+  },
+  "John Battle": {
+   "zh": "约翰·巴特尔",
+   "source": "machine_transliteration"
+  },
+  "John Crotty": {
+   "zh": "约翰·克罗蒂",
+   "source": "machine_transliteration"
+  },
+  "John Konchar": {
+   "zh": "约翰·康查尔",
+   "source": "machine_transliteration"
+  },
+  "John Long": {
+   "zh": "约翰·朗",
+   "source": "machine_transliteration"
+  },
+  "John Lucas III": {
+   "zh": "约翰·卢卡斯三世",
+   "source": "machine_transliteration"
+  },
+  "John Morton": {
+   "zh": "约翰·莫顿",
+   "source": "machine_transliteration"
+  },
+  "John Paxson": {
+   "zh": "约翰·帕克森",
+   "source": "machine_transliteration"
+  },
+  "John Poulakidas": {
+   "zh": "约翰·波拉基达斯",
+   "source": "machine_transliteration"
+  },
+  "John Salley": {
+   "zh": "约翰·萨利",
+   "source": "machine_transliteration"
+  },
+  "John Starks": {
+   "zh": "约翰·斯塔克斯",
+   "source": "machine_transliteration"
+  },
+  "John Thomas": {
+   "zh": "约翰·托马斯",
+   "source": "machine_transliteration"
+  },
+  "John Tresvant": {
+   "zh": "约翰·特雷斯万特",
+   "source": "machine_transliteration"
+  },
+  "John Wall": {
+   "zh": "约翰·沃尔",
+   "source": "machine_transliteration"
+  },
+  "Johnny Davis": {
+   "zh": "约翰尼·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Johnny Juzang": {
+   "zh": "约翰尼·朱赞",
+   "source": "machine_transliteration"
+  },
+  "Johnny Moore": {
+   "zh": "约翰尼·摩尔",
+   "source": "machine_transliteration"
+  },
+  "Johnny Newman": {
+   "zh": "约翰尼·纽曼",
+   "source": "machine_transliteration"
+  },
+  "Jon Barry": {
+   "zh": "乔恩·巴里",
+   "source": "machine_transliteration"
+  },
+  "Jon Koncak": {
+   "zh": "乔恩·康卡克",
+   "source": "machine_transliteration"
+  },
+  "Jon Leuer": {
+   "zh": "乔恩·洛伊尔",
+   "source": "machine_transliteration"
+  },
+  "Jon McGlocklin": {
+   "zh": "乔恩·麦克洛克林",
+   "source": "machine_transliteration"
+  },
+  "Jonas Valanciunas": {
+   "zh": "乔纳斯·瓦兰丘纳斯",
+   "source": "machine_transliteration"
+  },
+  "Jordan Loyd": {
+   "zh": "乔丹·劳埃德",
+   "source": "machine_transliteration"
+  },
+  "Jordan McRae": {
+   "zh": "乔丹·麦克雷",
+   "source": "machine_transliteration"
+  },
+  "Josh Harrellson": {
+   "zh": "乔什·哈里森",
+   "source": "machine_transliteration"
+  },
+  "Josh Howard": {
+   "zh": "乔什·霍华德",
+   "source": "machine_transliteration"
+  },
+  "Josh Oduro": {
+   "zh": "乔什·奥杜罗",
+   "source": "machine_transliteration"
+  },
+  "Josh Powell": {
+   "zh": "乔什·鲍威尔",
+   "source": "machine_transliteration"
+  },
+  "Josh Selby": {
+   "zh": "乔什·塞尔比",
+   "source": "machine_transliteration"
+  },
+  "Josh Smith": {
+   "zh": "约什·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Jud Buechler": {
+   "zh": "贾德·比奇勒",
+   "source": "machine_transliteration"
+  },
+  "Jules Bernard": {
+   "zh": "朱尔斯·伯纳德",
+   "source": "machine_transliteration"
+  },
+  "Julius Erving": {
+   "zh": "朱利叶斯·欧文",
+   "source": "machine_transliteration"
+  },
+  "Jumaine Jones": {
+   "zh": "朱梅因·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Justin Williams": {
+   "zh": "贾斯汀·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Juwan Howard": {
+   "zh": "朱万·霍华德",
+   "source": "machine_transliteration"
+  },
+  "K.J. Simpson": {
+   "zh": "K.J.辛普森",
+   "source": "machine_transliteration"
+  },
+  "Kadary Richmond": {
+   "zh": "卡达里·里士满",
+   "source": "machine_transliteration"
+  },
+  "Kareem Rush": {
+   "zh": "卡里姆·拉什",
+   "source": "machine_transliteration"
+  },
+  "Keaton Wallace": {
+   "zh": "基顿·华莱士",
+   "source": "machine_transliteration"
+  },
+  "Keith Askins": {
+   "zh": "基思·阿斯金斯",
+   "source": "machine_transliteration"
+  },
+  "Keith Bogans": {
+   "zh": "基思·博甘斯",
+   "source": "machine_transliteration"
+  },
+  "Keith Booth": {
+   "zh": "基思·布斯",
+   "source": "machine_transliteration"
+  },
+  "Keith Erickson": {
+   "zh": "基思·埃里克森",
+   "source": "machine_transliteration"
+  },
+  "Keith McLeod": {
+   "zh": "基思·麦克劳德",
+   "source": "machine_transliteration"
+  },
+  "Keith Tower": {
+   "zh": "基思·塔尔",
+   "source": "machine_transliteration"
+  },
+  "Keith Van Horn": {
+   "zh": "基思·范霍恩",
+   "source": "machine_transliteration"
+  },
+  "Kelenna Azubuike": {
+   "zh": "凯伦娜·阿祖布克",
+   "source": "machine_transliteration"
+  },
+  "Kelly Olynyk": {
+   "zh": "凯利·奥利尼克",
+   "source": "machine_transliteration"
+  },
+  "Kelly Tripucka": {
+   "zh": "凯利·特里普卡",
+   "source": "machine_transliteration"
+  },
+  "Kendall Gill": {
+   "zh": "肯德尔·吉尔",
+   "source": "machine_transliteration"
+  },
+  "Kendrick Perkins": {
+   "zh": "肯德里克·帕金斯",
+   "source": "machine_transliteration"
+  },
+  "Kennedy Chandler": {
+   "zh": "肯尼迪·钱德勒",
+   "source": "machine_transliteration"
+  },
+  "Kenny Anderson": {
+   "zh": "肯尼·安德森",
+   "source": "machine_transliteration"
+  },
+  "Kenny Fields": {
+   "zh": "肯尼·菲尔兹",
+   "source": "machine_transliteration"
+  },
+  "Kenny Gattison": {
+   "zh": "肯尼·加蒂森",
+   "source": "machine_transliteration"
+  },
+  "Kenny Smith": {
+   "zh": "肯尼·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Kenyon Martin": {
+   "zh": "肯扬·马丁",
+   "source": "machine_transliteration"
+  },
+  "Kerry Kittles": {
+   "zh": "凯里·基特尔斯",
+   "source": "machine_transliteration"
+  },
+  "Keshon Gilbert": {
+   "zh": "凯尚·吉尔伯特",
+   "source": "machine_transliteration"
+  },
+  "Kevin Brooks": {
+   "zh": "凯文·布鲁克斯",
+   "source": "machine_transliteration"
+  },
+  "Kevin Duckworth": {
+   "zh": "凯文·达克沃斯",
+   "source": "machine_transliteration"
+  },
+  "Kevin Grevey": {
+   "zh": "凯文·格雷维",
+   "source": "machine_transliteration"
+  },
+  "Kevin Johnson": {
+   "zh": "凯文·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Kevin Love": {
+   "zh": "凯文·乐福",
+   "source": "machine_transliteration"
+  },
+  "Kevin Lynch": {
+   "zh": "凯文·林奇",
+   "source": "machine_transliteration"
+  },
+  "Kevin Martin": {
+   "zh": "凯文·马丁",
+   "source": "machine_transliteration"
+  },
+  "Kevin McHale": {
+   "zh": "凯文·麦克海尔",
+   "source": "machine_transliteration"
+  },
+  "Kevin Ollie": {
+   "zh": "凯文·奥利",
+   "source": "machine_transliteration"
+  },
+  "Kevin Pritchard": {
+   "zh": "凯文·普理查德",
+   "source": "machine_transliteration"
+  },
+  "Kevin Willis": {
+   "zh": "凯文·威利斯",
+   "source": "machine_transliteration"
+  },
+  "Kevon Harris": {
+   "zh": "凯文·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Keyon Dooling": {
+   "zh": "凯扬·杜林",
+   "source": "machine_transliteration"
+  },
+  "Kiki Vandeweghe": {
+   "zh": "琪琪·范德维奇",
+   "source": "machine_transliteration"
+  },
+  "Killian Hayes": {
+   "zh": "基利安·海耶斯",
+   "source": "machine_transliteration"
+  },
+  "Kirk Snyder": {
+   "zh": "柯克·施奈德",
+   "source": "machine_transliteration"
+  },
+  "Koby Brea": {
+   "zh": "科比·布雷亚",
+   "source": "machine_transliteration"
+  },
+  "Kurt Rambis": {
+   "zh": "库尔特·兰比斯",
+   "source": "machine_transliteration"
+  },
+  "Kurt Thomas": {
+   "zh": "库尔特·托马斯",
+   "source": "machine_transliteration"
+  },
+  "Kyle Korver": {
+   "zh": "凯尔·科沃尔",
+   "source": "machine_transliteration"
+  },
+  "Kyle Macy": {
+   "zh": "凯尔·梅西",
+   "source": "machine_transliteration"
+  },
+  "Kyle Mangas": {
+   "zh": "凯尔·曼加斯",
+   "source": "machine_transliteration"
+  },
+  "LaMarcus Aldridge": {
+   "zh": "拉马库斯·阿尔德里奇",
+   "source": "machine_transliteration"
+  },
+  "LaPhonso Ellis": {
+   "zh": "拉方索·埃利斯",
+   "source": "machine_transliteration"
+  },
+  "Lachlan Olbrich": {
+   "zh": "拉克兰·奥尔布里奇",
+   "source": "machine_transliteration"
+  },
+  "Lamar Odom": {
+   "zh": "拉马尔·奥多姆",
+   "source": "machine_transliteration"
+  },
+  "Lance Stephenson": {
+   "zh": "兰斯·史蒂芬森",
+   "source": "machine_transliteration"
+  },
+  "Landry Fields": {
+   "zh": "兰德里·菲尔兹",
+   "source": "machine_transliteration"
+  },
+  "Larry Costello": {
+   "zh": "拉里·科斯特洛",
+   "source": "machine_transliteration"
+  },
+  "Larry Drew": {
+   "zh": "拉里·德鲁",
+   "source": "machine_transliteration"
+  },
+  "Larry Hughes": {
+   "zh": "拉里·休斯",
+   "source": "machine_transliteration"
+  },
+  "Larry Johnson": {
+   "zh": "拉里·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Larry Kenon": {
+   "zh": "拉里·凯农",
+   "source": "machine_transliteration"
+  },
+  "Larry Micheaux": {
+   "zh": "拉里·米肖",
+   "source": "machine_transliteration"
+  },
+  "Larry Robinson": {
+   "zh": "拉里·罗宾逊",
+   "source": "machine_transliteration"
+  },
+  "Latrell Sprewell": {
+   "zh": "拉特里尔·斯普雷维尔",
+   "source": "machine_transliteration"
+  },
+  "Lavoy Allen": {
+   "zh": "拉沃伊·艾伦",
+   "source": "machine_transliteration"
+  },
+  "Lawrence Funderburke": {
+   "zh": "劳伦斯·芬德伯克",
+   "source": "machine_transliteration"
+  },
+  "Lawrence Roberts": {
+   "zh": "劳伦斯·罗伯茨",
+   "source": "machine_transliteration"
+  },
+  "Lazar Hayward": {
+   "zh": "拉扎尔·海沃德",
+   "source": "machine_transliteration"
+  },
+  "Leandro Barbosa": {
+   "zh": "莱安德罗·巴博萨",
+   "source": "machine_transliteration"
+  },
+  "Lenny Wilkens": {
+   "zh": "莱尼·威尔肯斯",
+   "source": "machine_transliteration"
+  },
+  "Leon Powe": {
+   "zh": "莱昂·鲍威",
+   "source": "machine_transliteration"
+  },
+  "Leroy Ellis": {
+   "zh": "勒罗伊·埃利斯",
+   "source": "machine_transliteration"
+  },
+  "Les Jepsen": {
+   "zh": "莱斯·杰普森",
+   "source": "machine_transliteration"
+  },
+  "Linas Kleiza": {
+   "zh": "利纳斯·克莱扎",
+   "source": "machine_transliteration"
+  },
+  "Lindsey Hunter": {
+   "zh": "林赛·亨特",
+   "source": "machine_transliteration"
+  },
+  "Lindy Waters III": {
+   "zh": "林迪·沃特斯三世",
+   "source": "machine_transliteration"
+  },
+  "Linton Johnson": {
+   "zh": "林顿·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Lonnie Walker IV": {
+   "zh": "朗尼·沃克四世",
+   "source": "machine_transliteration"
+  },
+  "Lonzo Ball": {
+   "zh": "朗佐·鲍尔",
+   "source": "machine_transliteration"
+  },
+  "Loren Woods": {
+   "zh": "洛伦·伍兹",
+   "source": "machine_transliteration"
+  },
+  "Lorenzen Wright": {
+   "zh": "洛伦岑·赖特",
+   "source": "machine_transliteration"
+  },
+  "Lorenzo Brown": {
+   "zh": "洛伦佐·布朗",
+   "source": "machine_transliteration"
+  },
+  "Lorenzo Charles": {
+   "zh": "洛伦佐·查尔斯",
+   "source": "machine_transliteration"
+  },
+  "Lorenzo Romar": {
+   "zh": "洛伦佐·罗马尔",
+   "source": "machine_transliteration"
+  },
+  "Lorenzo Williams": {
+   "zh": "洛伦佐·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Lou Hudson": {
+   "zh": "卢·哈德森",
+   "source": "machine_transliteration"
+  },
+  "Louie Dampier": {
+   "zh": "路易·丹皮尔",
+   "source": "machine_transliteration"
+  },
+  "Luc Longley": {
+   "zh": "卢克·朗利",
+   "source": "machine_transliteration"
+  },
+  "Lucas Williamson": {
+   "zh": "卢卡斯·威廉姆森",
+   "source": "machine_transliteration"
+  },
+  "Lucious Harris": {
+   "zh": "卢修斯·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Lucius Allen": {
+   "zh": "卢修斯·艾伦",
+   "source": "machine_transliteration"
+  },
+  "Luis Scola": {
+   "zh": "路易斯·斯科拉",
+   "source": "machine_transliteration"
+  },
+  "Luke Travers": {
+   "zh": "卢克·特拉弗斯",
+   "source": "machine_transliteration"
+  },
+  "Luke Walton": {
+   "zh": "卢克·沃顿",
+   "source": "machine_transliteration"
+  },
+  "Luol Deng": {
+   "zh": "罗尔·邓",
+   "source": "machine_transliteration"
+  },
+  "Luther Head": {
+   "zh": "路德·海德",
+   "source": "machine_transliteration"
+  },
+  "Luther Rackley": {
+   "zh": "路德·拉克利",
+   "source": "machine_transliteration"
+  },
+  "Maalik Wayns": {
+   "zh": "马利克·韦恩斯",
+   "source": "machine_transliteration"
+  },
+  "Mac McClung": {
+   "zh": "麦克·麦克隆",
+   "source": "machine_transliteration"
+  },
+  "Maciej Lampe": {
+   "zh": "马切伊·兰佩",
+   "source": "machine_transliteration"
+  },
+  "Mahmoud Abdul-Rauf": {
+   "zh": "马哈茂德·阿卜杜勒-拉乌夫",
+   "source": "machine_transliteration"
+  },
+  "Malachi Richardson": {
+   "zh": "玛拉基·理查森",
+   "source": "machine_transliteration"
+  },
+  "Malaki Branham": {
+   "zh": "马拉基·伯兰罕",
+   "source": "machine_transliteration"
+  },
+  "Malcolm Miller": {
+   "zh": "马尔科姆·米勒",
+   "source": "machine_transliteration"
+  },
+  "Malcolm Thomas": {
+   "zh": "马尔科姆·托马斯",
+   "source": "machine_transliteration"
+  },
+  "Malik Rose": {
+   "zh": "马利克·罗斯",
+   "source": "machine_transliteration"
+  },
+  "Malik Williams": {
+   "zh": "马利克·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "MarJon Beauchamp": {
+   "zh": "马乔恩·博尚",
+   "source": "machine_transliteration"
+  },
+  "Marco Belinelli": {
+   "zh": "马科·贝里内利",
+   "source": "machine_transliteration"
+  },
+  "Marcus Camby": {
+   "zh": "马库斯·坎比",
+   "source": "machine_transliteration"
+  },
+  "Marcus Liberty": {
+   "zh": "马库斯·利伯蒂",
+   "source": "machine_transliteration"
+  },
+  "Mario Bennett": {
+   "zh": "马里奥·贝内特",
+   "source": "machine_transliteration"
+  },
+  "Mario Chalmers": {
+   "zh": "马里奥·查尔默斯",
+   "source": "machine_transliteration"
+  },
+  "Mario Elie": {
+   "zh": "马里奥·埃利",
+   "source": "machine_transliteration"
+  },
+  "Mark Aguirre": {
+   "zh": "马克·阿吉雷",
+   "source": "machine_transliteration"
+  },
+  "Mark Bryant": {
+   "zh": "马克·布莱恩特",
+   "source": "machine_transliteration"
+  },
+  "Mark Eaton": {
+   "zh": "马克·伊顿",
+   "source": "machine_transliteration"
+  },
+  "Mark Macon": {
+   "zh": "马克·梅肯",
+   "source": "machine_transliteration"
+  },
+  "Mark Madsen": {
+   "zh": "马克·马德森",
+   "source": "machine_transliteration"
+  },
+  "Mark Price": {
+   "zh": "马克·普莱斯",
+   "source": "machine_transliteration"
+  },
+  "Mark Randall": {
+   "zh": "马克·兰德尔",
+   "source": "machine_transliteration"
+  },
+  "Mark Sears": {
+   "zh": "马克·西尔斯",
+   "source": "machine_transliteration"
+  },
+  "Mark Strickland": {
+   "zh": "马克·斯特里克兰",
+   "source": "machine_transliteration"
+  },
+  "Mark West": {
+   "zh": "马克·韦斯特",
+   "source": "machine_transliteration"
+  },
+  "Markelle Fultz": {
+   "zh": "马克尔·富尔茨",
+   "source": "machine_transliteration"
+  },
+  "Marques Johnson": {
+   "zh": "马克斯·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Marreese Speights": {
+   "zh": "玛里斯·斯贝茨",
+   "source": "machine_transliteration"
+  },
+  "Martell Webster": {
+   "zh": "马泰尔·韦伯斯特",
+   "source": "machine_transliteration"
+  },
+  "Martin Muursepp": {
+   "zh": "马丁·穆尔塞普",
+   "source": "machine_transliteration"
+  },
+  "Marv Winkler": {
+   "zh": "马夫·温克勒",
+   "source": "machine_transliteration"
+  },
+  "Mason Plumlee": {
+   "zh": "梅森·普拉姆利",
+   "source": "machine_transliteration"
+  },
+  "Mateen Cleaves": {
+   "zh": "马丁·克利夫斯",
+   "source": "machine_transliteration"
+  },
+  "Matt Barnes": {
+   "zh": "马特·巴恩斯",
+   "source": "machine_transliteration"
+  },
+  "Matt Bonner": {
+   "zh": "马特·邦纳",
+   "source": "machine_transliteration"
+  },
+  "Matt Bullard": {
+   "zh": "马特·布拉德",
+   "source": "machine_transliteration"
+  },
+  "Matt Fish": {
+   "zh": "马特·菲什",
+   "source": "machine_transliteration"
+  },
+  "Matt Geiger": {
+   "zh": "马特·盖格",
+   "source": "machine_transliteration"
+  },
+  "Matt Walsh": {
+   "zh": "马特·沃尔什",
+   "source": "machine_transliteration"
+  },
+  "Matthew Dellavedova": {
+   "zh": "马修·德拉维多瓦",
+   "source": "machine_transliteration"
+  },
+  "Maurice Carter": {
+   "zh": "莫里斯·卡特",
+   "source": "machine_transliteration"
+  },
+  "Maurice Cheeks": {
+   "zh": "莫里斯·奇克斯",
+   "source": "machine_transliteration"
+  },
+  "Maurice Lucas": {
+   "zh": "莫里斯·卢卡斯",
+   "source": "machine_transliteration"
+  },
+  "Max Shulga": {
+   "zh": "马克斯·舒尔加",
+   "source": "machine_transliteration"
+  },
+  "Maxi Kleber": {
+   "zh": "马克西·克勒贝尔",
+   "source": "machine_transliteration"
+  },
+  "McCoy McLemore": {
+   "zh": "麦科伊·麦克勒摩",
+   "source": "machine_transliteration"
+  },
+  "Mehmet Okur": {
+   "zh": "穆罕默德·奥库",
+   "source": "machine_transliteration"
+  },
+  "Mel Daniels": {
+   "zh": "梅尔·丹尼尔斯",
+   "source": "machine_transliteration"
+  },
+  "Michael Cooper": {
+   "zh": "迈克尔·库珀",
+   "source": "machine_transliteration"
+  },
+  "Michael Doleac": {
+   "zh": "迈克尔·多利亚克",
+   "source": "machine_transliteration"
+  },
+  "Michael Finley": {
+   "zh": "迈克尔·芬利",
+   "source": "machine_transliteration"
+  },
+  "Michael Olowokandi": {
+   "zh": "迈克尔·奥洛沃坎迪",
+   "source": "machine_transliteration"
+  },
+  "Michael Redd": {
+   "zh": "迈克尔·里德",
+   "source": "machine_transliteration"
+  },
+  "Michael Ruffin": {
+   "zh": "迈克尔·鲁芬",
+   "source": "machine_transliteration"
+  },
+  "Michael Stewart": {
+   "zh": "迈克尔·斯图尔特",
+   "source": "machine_transliteration"
+  },
+  "Micheal Williams": {
+   "zh": "迈克尔·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Mickael Pietrus": {
+   "zh": "迈克尔·皮特鲁斯",
+   "source": "machine_transliteration"
+  },
+  "Mike Bibby": {
+   "zh": "迈克·毕比",
+   "source": "machine_transliteration"
+  },
+  "Mike Dunleavy": {
+   "zh": "迈克·邓利维",
+   "source": "machine_transliteration"
+  },
+  "Mike Dunleavy Jr.": {
+   "zh": "小迈克·邓利维",
+   "source": "machine_transliteration"
+  },
+  "Mike Gminski": {
+   "zh": "迈克·格明斯基",
+   "source": "machine_transliteration"
+  },
+  "Mike Hall": {
+   "zh": "迈克·霍尔",
+   "source": "machine_transliteration"
+  },
+  "Mike Harris": {
+   "zh": "迈克·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Mike Holton": {
+   "zh": "迈克·霍尔顿",
+   "source": "machine_transliteration"
+  },
+  "Mike James": {
+   "zh": "迈克·詹姆斯",
+   "source": "machine_transliteration"
+  },
+  "Mike Miller": {
+   "zh": "迈克·米勒",
+   "source": "machine_transliteration"
+  },
+  "Mike Mitchell": {
+   "zh": "迈克·米切尔",
+   "source": "machine_transliteration"
+  },
+  "Mike Penberthy": {
+   "zh": "迈克·彭伯西",
+   "source": "machine_transliteration"
+  },
+  "Mike Price": {
+   "zh": "迈克·普莱斯",
+   "source": "machine_transliteration"
+  },
+  "Mike Riordan": {
+   "zh": "迈克·赖尔丹",
+   "source": "machine_transliteration"
+  },
+  "Mike Smrek": {
+   "zh": "迈克·斯姆雷克",
+   "source": "machine_transliteration"
+  },
+  "Mike Wilks": {
+   "zh": "迈克·威尔克斯",
+   "source": "machine_transliteration"
+  },
+  "Miles Kelly": {
+   "zh": "迈尔斯·凯利",
+   "source": "machine_transliteration"
+  },
+  "Mitch Richmond": {
+   "zh": "米奇·里士满",
+   "source": "machine_transliteration"
+  },
+  "Mo Williams": {
+   "zh": "莫·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Monta Ellis": {
+   "zh": "蒙塔·埃利斯",
+   "source": "machine_transliteration"
+  },
+  "Monte Morris": {
+   "zh": "蒙特·莫里斯",
+   "source": "machine_transliteration"
+  },
+  "Monty Williams": {
+   "zh": "蒙蒂·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Mookie Blaylock": {
+   "zh": "穆基·布莱洛克",
+   "source": "machine_transliteration"
+  },
+  "Morris Peterson": {
+   "zh": "莫里斯·彼得森",
+   "source": "machine_transliteration"
+  },
+  "Moses Malone": {
+   "zh": "摩西·马龙",
+   "source": "machine_transliteration"
+  },
+  "Mouhamadou Gueye": {
+   "zh": "穆哈马杜·盖伊",
+   "source": "machine_transliteration"
+  },
+  "Muggsy Bogues": {
+   "zh": "穆格西·博格斯",
+   "source": "machine_transliteration"
+  },
+  "Mychal Thompson": {
+   "zh": "迈克尔·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Nando De Colo": {
+   "zh": "南多·德科洛",
+   "source": "machine_transliteration"
+  },
+  "Nate Archibald": {
+   "zh": "内特·阿奇博尔德",
+   "source": "machine_transliteration"
+  },
+  "Nate McMillan": {
+   "zh": "内特·麦克米兰",
+   "source": "machine_transliteration"
+  },
+  "Nate Thurmond": {
+   "zh": "内特·瑟蒙德",
+   "source": "machine_transliteration"
+  },
+  "Nate Williams": {
+   "zh": "内特·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Nazr Mohammed": {
+   "zh": "纳兹尔·穆罕默德",
+   "source": "machine_transliteration"
+  },
+  "Ndudi Ebi": {
+   "zh": "恩杜迪·埃比",
+   "source": "machine_transliteration"
+  },
+  "Nene": {
+   "zh": "内内",
+   "source": "machine_transliteration"
+  },
+  "Nick Anderson": {
+   "zh": "尼克·安德森",
+   "source": "machine_transliteration"
+  },
+  "Nick Collison": {
+   "zh": "尼克·科里森",
+   "source": "machine_transliteration"
+  },
+  "Nick Smith Jr.": {
+   "zh": "小尼克·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Nick Van Exel": {
+   "zh": "尼克·范·埃克塞尔",
+   "source": "machine_transliteration"
+  },
+  "Nicolas Batum": {
+   "zh": "尼古拉斯·巴图姆",
+   "source": "machine_transliteration"
+  },
+  "Nigel Hayes-Davis": {
+   "zh": "奈杰尔·海斯-戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Nikola Djurisic": {
+   "zh": "尼古拉·朱里西奇",
+   "source": "machine_transliteration"
+  },
+  "Norm Nixon": {
+   "zh": "诺姆·尼克松",
+   "source": "machine_transliteration"
+  },
+  "Norm Van Lier": {
+   "zh": "诺姆·范·利尔",
+   "source": "machine_transliteration"
+  },
+  "Norris Cole": {
+   "zh": "诺里斯·科尔",
+   "source": "machine_transliteration"
+  },
+  "N’Faly Dante": {
+   "zh": "恩法利·丹特",
+   "source": "machine_transliteration"
+  },
+  "Ochai Agbaji": {
+   "zh": "奥猜·阿格巴吉",
+   "source": "machine_transliteration"
+  },
+  "Oliver Miller": {
+   "zh": "奥利弗·米勒",
+   "source": "machine_transliteration"
+  },
+  "Olivier Sarr": {
+   "zh": "奥利维尔·萨尔",
+   "source": "machine_transliteration"
+  },
+  "Omer Asik": {
+   "zh": "奥马尔·阿西克",
+   "source": "machine_transliteration"
+  },
+  "Omer Yurtseven": {
+   "zh": "奥马尔·尤特塞文",
+   "source": "machine_transliteration"
+  },
+  "Orlando Johnson": {
+   "zh": "奥兰多·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Orlando Woolridge": {
+   "zh": "奥兰多·伍尔里奇",
+   "source": "machine_transliteration"
+  },
+  "Otega Oweh": {
+   "zh": "奥特加·奥维",
+   "source": "machine_transliteration"
+  },
+  "Othyus Jeffers": {
+   "zh": "奥瑟斯·杰弗斯",
+   "source": "machine_transliteration"
+  },
+  "Otis Birdsong": {
+   "zh": "奥蒂斯·伯德松",
+   "source": "machine_transliteration"
+  },
+  "Otis Thorpe": {
+   "zh": "奥蒂斯·索普",
+   "source": "machine_transliteration"
+  },
+  "P.J. Brown": {
+   "zh": "P.J. 布朗",
+   "source": "machine_transliteration"
+  },
+  "Pace Mannion": {
+   "zh": "佩斯·曼尼恩",
+   "source": "machine_transliteration"
+  },
+  "Pat Connaughton": {
+   "zh": "帕特·康诺顿",
+   "source": "machine_transliteration"
+  },
+  "Pat Riley": {
+   "zh": "帕特·莱利",
+   "source": "machine_transliteration"
+  },
+  "Patrick Baldwin Jr.": {
+   "zh": "小帕特里克·鲍德温",
+   "source": "machine_transliteration"
+  },
+  "Patrick McCaw": {
+   "zh": "帕特里克·麦考",
+   "source": "machine_transliteration"
+  },
+  "Patrick O’Bryant": {
+   "zh": "帕特里克·奥布莱恩特",
+   "source": "machine_transliteration"
+  },
+  "Patty Mills": {
+   "zh": "帕蒂·米尔斯",
+   "source": "machine_transliteration"
+  },
+  "Paul Arizin": {
+   "zh": "保罗·阿里津",
+   "source": "machine_transliteration"
+  },
+  "Paul Millsap": {
+   "zh": "保罗·米尔萨普",
+   "source": "machine_transliteration"
+  },
+  "Paul Mokeski": {
+   "zh": "保罗·莫克斯基",
+   "source": "machine_transliteration"
+  },
+  "Paul Pressey": {
+   "zh": "保罗·普雷西",
+   "source": "machine_transliteration"
+  },
+  "Paul Shirley": {
+   "zh": "保罗·雪利",
+   "source": "machine_transliteration"
+  },
+  "Paul Thompson": {
+   "zh": "保罗·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Paul Westphal": {
+   "zh": "保罗·韦斯特法尔",
+   "source": "machine_transliteration"
+  },
+  "Payton Sandfort": {
+   "zh": "佩顿·桑福特",
+   "source": "machine_transliteration"
+  },
+  "Peja Stojakovic": {
+   "zh": "佩贾·斯托贾科维奇",
+   "source": "machine_transliteration"
+  },
+  "Pepe Sanchez": {
+   "zh": "佩佩·桑切斯",
+   "source": "machine_transliteration"
+  },
+  "Phil Chenier": {
+   "zh": "菲尔·切尼尔",
+   "source": "machine_transliteration"
+  },
+  "Phil Jackson": {
+   "zh": "菲尔·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Purvis Short": {
+   "zh": "珀维斯·肖特",
+   "source": "machine_transliteration"
+  },
+  "Quentin Richardson": {
+   "zh": "昆汀·理查森",
+   "source": "machine_transliteration"
+  },
+  "Quincy Lewis": {
+   "zh": "昆西·刘易斯",
+   "source": "machine_transliteration"
+  },
+  "Quincy Pondexter": {
+   "zh": "昆西·庞德塞特",
+   "source": "machine_transliteration"
+  },
+  "Quintin Dailey": {
+   "zh": "昆廷·戴利",
+   "source": "machine_transliteration"
+  },
+  "Raef LaFrentz": {
+   "zh": "拉夫·拉弗伦茨",
+   "source": "machine_transliteration"
+  },
+  "Rafer Alston": {
+   "zh": "拉夫·阿尔斯通",
+   "source": "machine_transliteration"
+  },
+  "Raja Bell": {
+   "zh": "拉贾·贝尔",
+   "source": "machine_transliteration"
+  },
+  "Ralph Sampson": {
+   "zh": "拉尔夫·桑普森",
+   "source": "machine_transliteration"
+  },
+  "Ralph Simpson": {
+   "zh": "拉尔夫·辛普森",
+   "source": "machine_transliteration"
+  },
+  "Randolph Keys": {
+   "zh": "兰道夫·凯斯",
+   "source": "machine_transliteration"
+  },
+  "Randy Breuer": {
+   "zh": "兰迪·布鲁尔",
+   "source": "machine_transliteration"
+  },
+  "Randy Brown": {
+   "zh": "兰迪·布朗",
+   "source": "machine_transliteration"
+  },
+  "Randy Smith": {
+   "zh": "兰迪·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Randy Wittman": {
+   "zh": "兰迪·惠特曼",
+   "source": "machine_transliteration"
+  },
+  "Rashard Lewis": {
+   "zh": "拉沙德·刘易斯",
+   "source": "machine_transliteration"
+  },
+  "Rasho Nesterovic": {
+   "zh": "拉肖·内斯特罗维奇",
+   "source": "machine_transliteration"
+  },
+  "Rasual Butler": {
+   "zh": "拉苏尔·巴特勒",
+   "source": "machine_transliteration"
+  },
+  "Ray Williams": {
+   "zh": "雷·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Reece Beekman": {
+   "zh": "里斯·比克曼",
+   "source": "machine_transliteration"
+  },
+  "Reggie Bullock": {
+   "zh": "雷吉·布洛克",
+   "source": "machine_transliteration"
+  },
+  "Reggie Geary": {
+   "zh": "雷吉·吉尔里",
+   "source": "machine_transliteration"
+  },
+  "Reggie Jackson": {
+   "zh": "雷吉·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Reggie Slater": {
+   "zh": "雷吉·斯莱特",
+   "source": "machine_transliteration"
+  },
+  "Reggie Theus": {
+   "zh": "雷吉·特乌斯",
+   "source": "machine_transliteration"
+  },
+  "Reggie Williams": {
+   "zh": "雷吉·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Renaldo Balkman": {
+   "zh": "雷纳尔多·巴尔克曼",
+   "source": "machine_transliteration"
+  },
+  "Richard Jefferson": {
+   "zh": "理查德·杰弗森",
+   "source": "machine_transliteration"
+  },
+  "Richard Petruska": {
+   "zh": "理查德·佩特鲁斯卡",
+   "source": "machine_transliteration"
+  },
+  "Richie Guerin": {
+   "zh": "里奇·格林",
+   "source": "machine_transliteration"
+  },
+  "Rick Barry": {
+   "zh": "里克·巴里",
+   "source": "machine_transliteration"
+  },
+  "Rick Brunson": {
+   "zh": "里克·布伦森",
+   "source": "machine_transliteration"
+  },
+  "Rick Carlisle": {
+   "zh": "里克·卡莱尔",
+   "source": "machine_transliteration"
+  },
+  "Rick Fox": {
+   "zh": "里克·福克斯",
+   "source": "machine_transliteration"
+  },
+  "Rick Mahorn": {
+   "zh": "里克·马洪",
+   "source": "machine_transliteration"
+  },
+  "Rick Roberson": {
+   "zh": "里克·罗伯森",
+   "source": "machine_transliteration"
+  },
+  "Ricky Blanton": {
+   "zh": "瑞奇·布兰顿",
+   "source": "machine_transliteration"
+  },
+  "Ricky Pierce": {
+   "zh": "里基·皮尔斯",
+   "source": "machine_transliteration"
+  },
+  "Rik Smits": {
+   "zh": "里克·史密茨",
+   "source": "machine_transliteration"
+  },
+  "Riley Minix": {
+   "zh": "莱利·米尼克斯",
+   "source": "machine_transliteration"
+  },
+  "Robert Dillingham": {
+   "zh": "罗伯特·迪林厄姆",
+   "source": "machine_transliteration"
+  },
+  "Robert Horry": {
+   "zh": "罗伯特·霍里",
+   "source": "machine_transliteration"
+  },
+  "Robert Pack": {
+   "zh": "罗伯特·帕克",
+   "source": "machine_transliteration"
+  },
+  "Rod Higgins": {
+   "zh": "罗德·希金斯",
+   "source": "machine_transliteration"
+  },
+  "Rodney Buford": {
+   "zh": "罗德尼·布福德",
+   "source": "machine_transliteration"
+  },
+  "Rodney McCray": {
+   "zh": "罗德尼·麦克雷",
+   "source": "machine_transliteration"
+  },
+  "Rodney Rogers": {
+   "zh": "罗德尼·罗杰斯",
+   "source": "machine_transliteration"
+  },
+  "Rodrigue Beaubois": {
+   "zh": "罗德里格·博布瓦",
+   "source": "machine_transliteration"
+  },
+  "Roger Mason": {
+   "zh": "罗杰·梅森",
+   "source": "machine_transliteration"
+  },
+  "Rolando Blackman": {
+   "zh": "罗兰多·布莱克曼",
+   "source": "machine_transliteration"
+  },
+  "Ron Artest": {
+   "zh": "罗恩·阿泰斯特",
+   "source": "machine_transliteration"
+  },
+  "Ron Brewer": {
+   "zh": "罗恩·布鲁尔",
+   "source": "machine_transliteration"
+  },
+  "Ron Grandison": {
+   "zh": "罗恩·格兰迪森",
+   "source": "machine_transliteration"
+  },
+  "Ronnie Brewer": {
+   "zh": "罗尼·布鲁尔",
+   "source": "machine_transliteration"
+  },
+  "Rony Seikaly": {
+   "zh": "罗尼·塞卡利",
+   "source": "machine_transliteration"
+  },
+  "Roshown McLeod": {
+   "zh": "罗肖恩·麦克劳德",
+   "source": "machine_transliteration"
+  },
+  "Roy Hibbert": {
+   "zh": "罗伊·希伯特",
+   "source": "machine_transliteration"
+  },
+  "Roy Marble": {
+   "zh": "罗伊·马布尔",
+   "source": "machine_transliteration"
+  },
+  "Royal Ivey": {
+   "zh": "罗亚尔·艾维",
+   "source": "machine_transliteration"
+  },
+  "Rudy Fernandez": {
+   "zh": "鲁迪·费尔南德斯",
+   "source": "machine_transliteration"
+  },
+  "Rudy Gay": {
+   "zh": "鲁迪·盖伊",
+   "source": "machine_transliteration"
+  },
+  "Rudy LaRusso": {
+   "zh": "鲁迪·拉鲁索",
+   "source": "machine_transliteration"
+  },
+  "Rudy Tomjanovich": {
+   "zh": "鲁迪·汤姆贾诺维奇",
+   "source": "machine_transliteration"
+  },
+  "Rusty LaRue": {
+   "zh": "鲁斯蒂·拉鲁",
+   "source": "machine_transliteration"
+  },
+  "Ryan Anderson": {
+   "zh": "瑞恩·安德森",
+   "source": "machine_transliteration"
+  },
+  "Ryan Hollins": {
+   "zh": "瑞恩·霍林斯",
+   "source": "machine_transliteration"
+  },
+  "Ryan Reid": {
+   "zh": "瑞安·里德",
+   "source": "machine_transliteration"
+  },
+  "Sam Cassell": {
+   "zh": "萨姆·卡塞尔",
+   "source": "machine_transliteration"
+  },
+  "Sam Jones": {
+   "zh": "萨姆·琼斯",
+   "source": "machine_transliteration"
+  },
+  "Sam Lacey": {
+   "zh": "萨姆·莱西",
+   "source": "machine_transliteration"
+  },
+  "Sam Perkins": {
+   "zh": "萨姆·帕金斯",
+   "source": "machine_transliteration"
+  },
+  "Sam Vincent": {
+   "zh": "萨姆·文森特",
+   "source": "machine_transliteration"
+  },
+  "Sarunas Marciulionis": {
+   "zh": "萨鲁纳斯·马丘利奥尼斯",
+   "source": "machine_transliteration"
+  },
+  "Sasha Danilovic": {
+   "zh": "萨沙·丹尼洛维奇",
+   "source": "machine_transliteration"
+  },
+  "Sasha Kaun": {
+   "zh": "萨沙·考恩",
+   "source": "machine_transliteration"
+  },
+  "Sasha Pavlovic": {
+   "zh": "萨沙·帕夫洛维奇",
+   "source": "machine_transliteration"
+  },
+  "Sasha Vujacic": {
+   "zh": "萨沙·武贾西奇",
+   "source": "machine_transliteration"
+  },
+  "Scot Pollard": {
+   "zh": "斯科特·波拉德",
+   "source": "machine_transliteration"
+  },
+  "Scott Brooks": {
+   "zh": "斯科特·布鲁克斯",
+   "source": "machine_transliteration"
+  },
+  "Scott Burrell": {
+   "zh": "斯科特·伯勒尔",
+   "source": "machine_transliteration"
+  },
+  "Scott Hastings": {
+   "zh": "斯科特·黑斯廷斯",
+   "source": "machine_transliteration"
+  },
+  "Scott Skiles": {
+   "zh": "斯科特·斯凯尔斯",
+   "source": "machine_transliteration"
+  },
+  "Scott Wedman": {
+   "zh": "斯科特·韦德曼",
+   "source": "machine_transliteration"
+  },
+  "Scott Williams": {
+   "zh": "斯科特·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Sean Elliott": {
+   "zh": "肖恩·埃利奥特",
+   "source": "machine_transliteration"
+  },
+  "Sean Marks": {
+   "zh": "肖恩·马克斯",
+   "source": "machine_transliteration"
+  },
+  "Sean Rooks": {
+   "zh": "肖恩·鲁克斯",
+   "source": "machine_transliteration"
+  },
+  "Sedric Toney": {
+   "zh": "塞德里克·托尼",
+   "source": "machine_transliteration"
+  },
+  "Serge Ibaka": {
+   "zh": "塞尔吉·伊巴卡",
+   "source": "machine_transliteration"
+  },
+  "Seth Curry": {
+   "zh": "塞斯·库里",
+   "source": "machine_transliteration"
+  },
+  "Shandon Anderson": {
+   "zh": "珊顿·安德森",
+   "source": "machine_transliteration"
+  },
+  "Shane Battier": {
+   "zh": "肖恩·巴蒂尔",
+   "source": "machine_transliteration"
+  },
+  "Shannon Brown": {
+   "zh": "香农·布朗",
+   "source": "machine_transliteration"
+  },
+  "Shareef Abdur-Rahim": {
+   "zh": "谢里夫·阿卜杜勒·拉希姆",
+   "source": "machine_transliteration"
+  },
+  "Sharife Cooper": {
+   "zh": "沙里夫·库珀",
+   "source": "machine_transliteration"
+  },
+  "Shaun Livingston": {
+   "zh": "肖恩·利文斯顿",
+   "source": "machine_transliteration"
+  },
+  "Shavlik Randolph": {
+   "zh": "沙夫利克·兰多夫",
+   "source": "machine_transliteration"
+  },
+  "Shawn Bradley": {
+   "zh": "肖恩·布拉德利",
+   "source": "machine_transliteration"
+  },
+  "Shawn Marion": {
+   "zh": "肖恩·马里昂",
+   "source": "machine_transliteration"
+  },
+  "Shea Seals": {
+   "zh": "谢伊·海尔斯",
+   "source": "machine_transliteration"
+  },
+  "Sherell Ford": {
+   "zh": "谢雷尔·福特",
+   "source": "machine_transliteration"
+  },
+  "Sidney Green": {
+   "zh": "西德尼·格林",
+   "source": "machine_transliteration"
+  },
+  "Sidney Moncrief": {
+   "zh": "西德尼·蒙克利夫",
+   "source": "machine_transliteration"
+  },
+  "Sidney Wicks": {
+   "zh": "西德尼·威克斯",
+   "source": "machine_transliteration"
+  },
+  "Skal Labissiere": {
+   "zh": "斯卡尔·拉比西埃",
+   "source": "machine_transliteration"
+  },
+  "Sly Williams": {
+   "zh": "斯莱·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Smush Parker": {
+   "zh": "斯马什·帕克",
+   "source": "machine_transliteration"
+  },
+  "Solomon Hill": {
+   "zh": "所罗门·希尔",
+   "source": "machine_transliteration"
+  },
+  "Speedy Claxton": {
+   "zh": "斯皮迪·克拉克斯顿",
+   "source": "machine_transliteration"
+  },
+  "Spencer Haywood": {
+   "zh": "斯宾塞·海伍德",
+   "source": "machine_transliteration"
+  },
+  "Spud Webb": {
+   "zh": "斯普德·韦伯",
+   "source": "machine_transliteration"
+  },
+  "Stacey Augmon": {
+   "zh": "史黛西·奥格蒙",
+   "source": "machine_transliteration"
+  },
+  "Stacey King": {
+   "zh": "史黛西·金",
+   "source": "machine_transliteration"
+  },
+  "Stanislav Medvedenko": {
+   "zh": "斯坦尼斯拉夫·梅德韦登科",
+   "source": "machine_transliteration"
+  },
+  "Stanley Umude": {
+   "zh": "斯坦利·乌穆德",
+   "source": "machine_transliteration"
+  },
+  "Stephen Jackson": {
+   "zh": "史蒂芬·杰克逊",
+   "source": "machine_transliteration"
+  },
+  "Stephon Marbury": {
+   "zh": "史蒂芬·马布里",
+   "source": "machine_transliteration"
+  },
+  "Steve Blake": {
+   "zh": "史蒂夫·布莱克",
+   "source": "machine_transliteration"
+  },
+  "Steve Francis": {
+   "zh": "史蒂夫·弗朗西斯",
+   "source": "machine_transliteration"
+  },
+  "Steve Goodrich": {
+   "zh": "史蒂夫·古德里奇",
+   "source": "machine_transliteration"
+  },
+  "Steve Harris": {
+   "zh": "史蒂夫·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Steve Johnson": {
+   "zh": "史蒂夫·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Steve Kerr": {
+   "zh": "史蒂夫·科尔",
+   "source": "machine_transliteration"
+  },
+  "Steve Mix": {
+   "zh": "史蒂夫·米克斯",
+   "source": "machine_transliteration"
+  },
+  "Steve Novak": {
+   "zh": "史蒂夫·诺瓦克",
+   "source": "machine_transliteration"
+  },
+  "Steve Scheffler": {
+   "zh": "史蒂夫·谢夫勒",
+   "source": "machine_transliteration"
+  },
+  "Steve Smith": {
+   "zh": "史蒂夫·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Steven Hunter": {
+   "zh": "史蒂文·亨特",
+   "source": "machine_transliteration"
+  },
+  "Swen Nater": {
+   "zh": "斯文·纳特",
+   "source": "machine_transliteration"
+  },
+  "Taelon Peter": {
+   "zh": "泰隆·彼得",
+   "source": "machine_transliteration"
+  },
+  "Taj Gibson": {
+   "zh": "泰姬·吉布森",
+   "source": "machine_transliteration"
+  },
+  "Tamar Bates": {
+   "zh": "塔玛尔·贝茨",
+   "source": "machine_transliteration"
+  },
+  "Tariq Abdul-Wahad": {
+   "zh": "塔里克·阿卜杜勒-瓦哈德",
+   "source": "machine_transliteration"
+  },
+  "Taurean Green": {
+   "zh": "托里恩·格林",
+   "source": "machine_transliteration"
+  },
+  "Terrel Harris": {
+   "zh": "特雷尔·哈里斯",
+   "source": "machine_transliteration"
+  },
+  "Terrell Brandon": {
+   "zh": "特雷尔·布兰登",
+   "source": "machine_transliteration"
+  },
+  "Terry Cummings": {
+   "zh": "特里·卡明斯",
+   "source": "machine_transliteration"
+  },
+  "Terry Furlow": {
+   "zh": "特里·弗洛",
+   "source": "machine_transliteration"
+  },
+  "Terry Porter": {
+   "zh": "特里·波特",
+   "source": "machine_transliteration"
+  },
+  "Terry Teagle": {
+   "zh": "特里·蒂格尔",
+   "source": "machine_transliteration"
+  },
+  "Thabo Sefolosha": {
+   "zh": "塔博·塞弗洛沙",
+   "source": "machine_transliteration"
+  },
+  "Thanasis Antetokounmpo": {
+   "zh": "萨纳西斯·阿德托昆博",
+   "source": "machine_transliteration"
+  },
+  "Theo Ratliff": {
+   "zh": "西奥·拉特利夫",
+   "source": "machine_transliteration"
+  },
+  "Thurl Bailey": {
+   "zh": "瑟尔·贝利",
+   "source": "machine_transliteration"
+  },
+  "Tiago Splitter": {
+   "zh": "蒂亚戈·斯普利特",
+   "source": "machine_transliteration"
+  },
+  "Timofey Mozgov": {
+   "zh": "蒂莫菲·莫兹戈夫",
+   "source": "machine_transliteration"
+  },
+  "Toby Okani": {
+   "zh": "托比·奥卡尼",
+   "source": "machine_transliteration"
+  },
+  "Todd MacCulloch": {
+   "zh": "托德·麦克卡洛克",
+   "source": "machine_transliteration"
+  },
+  "Tom Chambers": {
+   "zh": "汤姆·钱伯斯",
+   "source": "machine_transliteration"
+  },
+  "Tom Gugliotta": {
+   "zh": "汤姆·古格利奥塔",
+   "source": "machine_transliteration"
+  },
+  "Tom Hammonds": {
+   "zh": "汤姆·哈蒙兹",
+   "source": "machine_transliteration"
+  },
+  "Tom Heinsohn": {
+   "zh": "汤姆·海因索恩",
+   "source": "machine_transliteration"
+  },
+  "Tom Tolbert": {
+   "zh": "汤姆·托尔伯特",
+   "source": "machine_transliteration"
+  },
+  "Toney Douglas": {
+   "zh": "托尼·道格拉斯",
+   "source": "machine_transliteration"
+  },
+  "Toni Kukoc": {
+   "zh": "托尼·库科奇",
+   "source": "machine_transliteration"
+  },
+  "Tony Allen": {
+   "zh": "托尼·艾伦",
+   "source": "machine_transliteration"
+  },
+  "Tony Bennett": {
+   "zh": "托尼·贝内特",
+   "source": "machine_transliteration"
+  },
+  "Tony Bradley": {
+   "zh": "托尼·布拉德利",
+   "source": "machine_transliteration"
+  },
+  "Tony Brown": {
+   "zh": "托尼·布朗",
+   "source": "machine_transliteration"
+  },
+  "Tony Massenburg": {
+   "zh": "托尼·马森伯格",
+   "source": "machine_transliteration"
+  },
+  "Tony Smith": {
+   "zh": "托尼·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Tony Wroten": {
+   "zh": "托尼·罗滕",
+   "source": "machine_transliteration"
+  },
+  "Tosan Evbuomwan": {
+   "zh": "托桑·埃夫博姆万",
+   "source": "machine_transliteration"
+  },
+  "Travis Diener": {
+   "zh": "特拉维斯·迪纳",
+   "source": "machine_transliteration"
+  },
+  "Travis Outlaw": {
+   "zh": "特拉维斯·奥特洛",
+   "source": "machine_transliteration"
+  },
+  "Tree Rollins": {
+   "zh": "特里·罗林斯",
+   "source": "machine_transliteration"
+  },
+  "Tremaine Fowlkes": {
+   "zh": "特里梅因·福克斯",
+   "source": "machine_transliteration"
+  },
+  "Trent Tucker": {
+   "zh": "特伦特·塔克",
+   "source": "machine_transliteration"
+  },
+  "Trenton Hassell": {
+   "zh": "特伦顿·哈塞尔",
+   "source": "machine_transliteration"
+  },
+  "Trentyn Flowers": {
+   "zh": "特伦廷·弗劳尔斯",
+   "source": "machine_transliteration"
+  },
+  "Trevon Scott": {
+   "zh": "特雷冯·斯科特",
+   "source": "machine_transliteration"
+  },
+  "Trevor Keels": {
+   "zh": "特雷弗·基尔斯",
+   "source": "machine_transliteration"
+  },
+  "Trey Alexander": {
+   "zh": "特雷·亚历山大",
+   "source": "machine_transliteration"
+  },
+  "Trey Jemison III": {
+   "zh": "特雷·杰米森三世",
+   "source": "machine_transliteration"
+  },
+  "Tristan Enaruna": {
+   "zh": "特里斯坦·埃纳鲁纳",
+   "source": "machine_transliteration"
+  },
+  "Tristan Thompson": {
+   "zh": "特里斯坦·汤普森",
+   "source": "machine_transliteration"
+  },
+  "Tristen Newton": {
+   "zh": "特里斯坦·牛顿",
+   "source": "machine_transliteration"
+  },
+  "Troy Hudson": {
+   "zh": "特洛伊·哈德森",
+   "source": "machine_transliteration"
+  },
+  "Troy Murphy": {
+   "zh": "特洛伊·墨菲",
+   "source": "machine_transliteration"
+  },
+  "Truck Robinson": {
+   "zh": "卡车·罗宾逊",
+   "source": "machine_transliteration"
+  },
+  "TyTy Washington Jr.": {
+   "zh": "小泰泰·华盛顿",
+   "source": "machine_transliteration"
+  },
+  "Tyler Burton": {
+   "zh": "泰勒·伯顿",
+   "source": "machine_transliteration"
+  },
+  "Tyler Smith": {
+   "zh": "泰勒·史密斯",
+   "source": "machine_transliteration"
+  },
+  "Tyrese Martin": {
+   "zh": "泰瑞斯·马丁",
+   "source": "machine_transliteration"
+  },
+  "Tyrone Hill": {
+   "zh": "泰隆·希尔",
+   "source": "machine_transliteration"
+  },
+  "Tyronn Lue": {
+   "zh": "泰伦·卢",
+   "source": "machine_transliteration"
+  },
+  "Tyson Chandler": {
+   "zh": "泰森·钱德勒",
+   "source": "machine_transliteration"
+  },
+  "Tyson Etienne": {
+   "zh": "泰森·艾蒂安",
+   "source": "machine_transliteration"
+  },
+  "Udonis Haslem": {
+   "zh": "乌杜尼斯·哈斯勒姆",
+   "source": "machine_transliteration"
+  },
+  "Vernon Maxwell": {
+   "zh": "弗农·麦克斯韦",
+   "source": "machine_transliteration"
+  },
+  "Vin Baker": {
+   "zh": "文·贝克",
+   "source": "machine_transliteration"
+  },
+  "Vince Williams Jr.": {
+   "zh": "小文斯·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Vincent Askew": {
+   "zh": "文森特·阿斯丘",
+   "source": "machine_transliteration"
+  },
+  "Vinnie Johnson": {
+   "zh": "维尼·约翰逊",
+   "source": "machine_transliteration"
+  },
+  "Vinny Del Negro": {
+   "zh": "文尼·德尔·内格罗",
+   "source": "machine_transliteration"
+  },
+  "Vlade Divac": {
+   "zh": "弗拉德·迪瓦茨",
+   "source": "machine_transliteration"
+  },
+  "Von Wafer": {
+   "zh": "冯·瓦弗",
+   "source": "machine_transliteration"
+  },
+  "Voshon Lenard": {
+   "zh": "沃尚·莱纳德",
+   "source": "machine_transliteration"
+  },
+  "Wally Szczerbiak": {
+   "zh": "沃利·斯泽比亚克",
+   "source": "machine_transliteration"
+  },
+  "Walt Bellamy": {
+   "zh": "沃尔特·贝拉米",
+   "source": "machine_transliteration"
+  },
+  "Walt Frazier": {
+   "zh": "沃尔特·弗雷泽",
+   "source": "machine_transliteration"
+  },
+  "Walt Hazzard": {
+   "zh": "沃尔特·哈扎德",
+   "source": "machine_transliteration"
+  },
+  "Walt Williams": {
+   "zh": "沃尔特·威廉姆斯",
+   "source": "machine_transliteration"
+  },
+  "Walter Davis": {
+   "zh": "沃尔特·戴维斯",
+   "source": "machine_transliteration"
+  },
+  "Walter McCarty": {
+   "zh": "沃尔特·麦卡蒂",
+   "source": "machine_transliteration"
+  },
+  "Wayne Cooper": {
+   "zh": "韦恩·库珀",
+   "source": "machine_transliteration"
+  },
+  "Wayne Ellington": {
+   "zh": "韦恩·艾灵顿",
+   "source": "machine_transliteration"
+  },
+  "Wayne Embry": {
+   "zh": "韦恩·安布里",
+   "source": "machine_transliteration"
+  },
+  "Wayne Simien": {
+   "zh": "韦恩·西米恩",
+   "source": "machine_transliteration"
+  },
+  "Wendell Moore Jr.": {
+   "zh": "小温德尔·摩尔",
+   "source": "machine_transliteration"
+  },
+  "Wes Matthews": {
+   "zh": "韦斯·马修斯",
+   "source": "machine_transliteration"
+  },
+  "Wes Unseld": {
+   "zh": "韦斯·昂塞尔德",
+   "source": "machine_transliteration"
+  },
+  "Will Perdue": {
+   "zh": "威尔·珀杜",
+   "source": "machine_transliteration"
+  },
+  "William Bedford": {
+   "zh": "威廉·贝德福德",
+   "source": "machine_transliteration"
+  },
+  "Willie Anderson": {
+   "zh": "威利·安德森",
+   "source": "machine_transliteration"
+  },
+  "Willie Burton": {
+   "zh": "威利·伯顿",
+   "source": "machine_transliteration"
+  },
+  "Willie Green": {
+   "zh": "威利·格林",
+   "source": "machine_transliteration"
+  },
+  "Willie McCarter": {
+   "zh": "威利·麦卡特",
+   "source": "machine_transliteration"
+  },
+  "Willie Reed": {
+   "zh": "威利·里德",
+   "source": "machine_transliteration"
+  },
+  "Willis Reed": {
+   "zh": "威利斯·里德",
+   "source": "machine_transliteration"
+  },
+  "Winston Bennett": {
+   "zh": "温斯顿·贝内特",
+   "source": "machine_transliteration"
+  },
+  "Xavier Tillman Sr.": {
+   "zh": "老泽维尔·蒂尔曼",
+   "source": "machine_transliteration"
+  },
+  "Yakhouba Diawara": {
+   "zh": "雅库巴·迪亚瓦拉",
+   "source": "machine_transliteration"
+  },
+  "Zach Randolph": {
+   "zh": "扎克·兰多夫",
+   "source": "machine_transliteration"
+  },
+  "Zarko Cabarkapa": {
+   "zh": "扎科·卡巴卡帕",
+   "source": "machine_transliteration"
+  },
+  "Zaza Pachulia": {
+   "zh": "扎扎·帕楚利亚",
+   "source": "machine_transliteration"
+  },
+  "Zeljko Rebraca": {
+   "zh": "泽利科·雷布拉卡",
+   "source": "machine_transliteration"
+  },
+  "Zydrunas Ilgauskas": {
+   "zh": "齐德鲁纳斯·伊尔戈斯卡斯",
+   "source": "machine_transliteration"
+  }
+ }
+}

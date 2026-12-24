@@ -1,0 +1,89 @@
+{
+  "assertions": 20,
+  "passed": 20,
+  "firstLoadMs": 1575,
+  "secondLoadMs": 1356,
+  "checks": [
+    {
+      "label": "首屏出现独立加载界面 #boot-splash",
+      "pass": true
+    },
+    {
+      "label": "加载中显示阶段与百分比：下载球员数据 20%",
+      "pass": true
+    },
+    {
+      "label": "加载未完成时不显示首页列表",
+      "pass": true
+    },
+    {
+      "label": "加载中显示当前进度详情",
+      "pass": true
+    },
+    {
+      "label": "进度条宽度随进度更新",
+      "pass": true
+    },
+    {
+      "label": "加载界面有实际展示时间（首次 1575ms）",
+      "pass": true
+    },
+    {
+      "label": "全部资源与数据就绪后显示首页 528 位现役球员",
+      "pass": true
+    },
+    {
+      "label": "首页挂载后加载界面移除",
+      "pass": true
+    },
+    {
+      "label": "IndexedDB 缓存完整球员数组（2,294 个版本）",
+      "pass": true
+    },
+    {
+      "label": "IndexedDB 同时缓存筛选/徽章等元数据与快照版本",
+      "pass": true
+    },
+    {
+      "label": "缓存写入时间 savedAt 已记录",
+      "pass": true
+    },
+    {
+      "label": "页头显示「纯前端 · 本地缓存」",
+      "pass": true
+    },
+    {
+      "label": "再次进入加载界面显示本地缓存阶段：整理球探数据 88%",
+      "pass": true
+    },
+    {
+      "label": "缓存路径不等待网络下载",
+      "pass": true
+    },
+    {
+      "label": "关闭浏览器重开后离线仍有完整 528 位现役球员",
+      "pass": true
+    },
+    {
+      "label": "缓存数据可正常渲染首页（中文名 + 数据完整）",
+      "pass": true
+    },
+    {
+      "label": "本地缓存路径比首次下载更快（1356ms < 1575ms）",
+      "pass": true
+    },
+    {
+      "label": "再次进入直接复用同一份 IndexedDB 缓存，无需重新下载",
+      "pass": true
+    },
+    {
+      "label": "缓存页面无脚本错误：[]",
+      "pass": true
+    },
+    {
+      "label": "首次加载无控制台/脚本错误：[]",
+      "pass": true
+    }
+  ],
+  "errors": []
+}

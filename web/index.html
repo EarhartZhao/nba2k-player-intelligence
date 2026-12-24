@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3f6fb" />
+    <meta name="description" content="NBA 2K27 球探工作台：筛选、排序、对比并查看 2,294 个球员版本的 35 项属性、徽章与热区。" />
+    <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+    <title>Scout 27 · NBA 2K27 球探工作台</title>
+    <script>
+      try {
+        var saved = localStorage.getItem('scout27.theme.v1');
+        document.documentElement.dataset.theme = saved === 'dark' ? 'dark' : 'light';
+        if (saved === 'dark') document.querySelector('meta[name="theme-color"]').setAttribute('content', '#080d17');
+      } catch (e) { document.documentElement.dataset.theme = 'light'; }
+    </script>
+    <style>
+      /* Critical inline boot screen: painted before the JS/CSS bundle arrives. */
+      html, body { margin: 0; min-height: 100%; }
+      body { background: #f3f6fb; }
+      html[data-theme="dark"] body { background: #070c15; }
+      #boot-splash {
+        --b-bg1: #f8fafd; --b-bg2: #edf3fa; --b-glow: rgba(240, 90, 40, 0.14); --b-glow2: rgba(56, 189, 248, 0.10);
+        --b-text: #0f172a; --b-text2: #334155; --b-muted: #64748b; --b-faint: #94a3b8;
+        --b-panel: rgba(255, 255, 255, 0.86); --b-panel-line: rgba(15, 23, 42, 0.09); --b-panel-shadow: 0 24px 70px rgba(15, 23, 42, 0.10);
+        --b-track: #e2e8f0; --b-accent: #f05a28; --b-accent2: #ff9a63; --b-chip: #ffffff; --b-chip-line: #dbe3ee;
+        position: fixed; inset: 0; z-index: 9999; display: grid; place-items: center; overflow: hidden;
+        padding: 24px 18px calc(24px + env(safe-area-inset-bottom));
+        font-family: "Inter", "SF Pro Text", "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif;
+        color: var(--b-text); background:
+          radial-gradient(900px 520px at 50% 18%, var(--b-glow), transparent 65%),
+          radial-gradient(700px 480px at 88% 96%, var(--b-glow2), transparent 60%),
+          linear-gradient(180deg, var(--b-bg1) 0%, var(--b-bg2) 100%);
+        -webkit-font-smoothing: antialiased;
+      }
+      html[data-theme="dark"] #boot-splash {
+        --b-bg1: #0a1424; --b-bg2: #070c15; --b-glow: rgba(255, 122, 69, 0.12); --b-glow2: rgba(56, 189, 248, 0.07);
+        --b-text: #e9eff8; --b-text2: #c3cfdf; --b-muted: #7f90a8; --b-faint: #55657c;
+        --b-panel: rgba(15, 27, 46, 0.82); --b-panel-line: rgba(148, 163, 184, 0.16); --b-panel-shadow: 0 26px 80px rgba(0, 0, 0, 0.45);
+        --b-track: rgba(148, 163, 184, 0.16); --b-accent: #ff7a45; --b-accent2: #ffc08a; --b-chip: rgba(148, 163, 184, 0.06); --b-chip-line: rgba(148, 163, 184, 0.14);
+      }
+      #boot-splash::before {
+        content: ""; position: absolute; inset: 0; pointer-events: none; opacity: 0.5;
+        background-image: radial-gradient(circle at 1px 1px, var(--b-panel-line) 1px, transparent 1.4px);
+        background-size: 28px 28px;
+        -webkit-mask-image: radial-gradient(ellipse 78% 68% at 50% 45%, #000 0%, transparent 78%);
+        mask-image: radial-gradient(ellipse 78% 68% at 50% 45%, #000 0%, transparent 78%);
+      }
+      .boot-orbit {
+        position: absolute; width: min(760px, 150vw); aspect-ratio: 1; border-radius: 50%;
+        border: 1px solid var(--b-panel-line); pointer-events: none;
+        box-shadow: inset 0 0 0 62px transparent, inset 0 0 0 63px var(--b-panel-line);
+        opacity: 0.38; animation: bootOrbit 26s linear infinite;
+      }
+      .boot-orbit::before {
+        content: ""; position: absolute; left: 50%; top: -4px; width: 7px; height: 7px; margin-left: -3.5px; border-radius: 50%;
+        background: var(--b-accent); box-shadow: 0 0 16px 3px var(--b-glow);
+      }
+      .boot-main { position: relative; width: min(430px, 100%); display: flex; flex-direction: column; align-items: center; text-align: center; }
+      .boot-hero { display: flex; flex-direction: column; align-items: center; margin-bottom: 22px; }
+      .boot-mark {
+        position: relative; width: 76px; height: 76px; border-radius: 23px; display: grid; place-items: center; color: #1a0c07;
+        background: linear-gradient(140deg, #ff9a63, #ff5d4f);
+        box-shadow: 0 18px 44px rgba(240, 90, 40, 0.32), inset 0 1px 0 rgba(255, 255, 255, 0.35);
+        animation: bootFloat 2.8s ease-in-out infinite;
+      }
+      .boot-mark::after {
+        content: ""; position: absolute; inset: -10px; border-radius: 30px; border: 1px solid rgba(240, 90, 40, 0.26);
+        animation: bootHalo 2.8s ease-in-out infinite;
+      }
+      .boot-mark svg { width: 40px; height: 40px; }
+      .boot-eyebrow { margin-top: 18px; font-size: 9px; font-weight: 750; letter-spacing: 0.26em; color: var(--b-accent); }
+      .boot-name { margin-top: 7px; font-size: 30px; line-height: 1; font-weight: 850; letter-spacing: 0.04em; color: var(--b-text); }
+      .boot-name span { color: var(--b-accent); margin-left: 2px; }
+      .boot-tagline { margin-top: 10px; font-size: 13px; font-weight: 650; letter-spacing: 0.08em; color: var(--b-text2); }
+      .boot-panel {
+        width: 100%; padding: 18px 20px 17px; border-radius: 20px;
+        background: var(--b-panel); border: 1px solid var(--b-panel-line); box-shadow: var(--b-panel-shadow);
+        -webkit-backdrop-filter: blur(18px); backdrop-filter: blur(18px);
+      }
+      .boot-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+      .boot-stage { display: inline-flex; align-items: center; gap: 8px; min-width: 0; font-size: 13.5px; font-weight: 750; color: var(--b-text); white-space: nowrap; }
+      .boot-stage > span { overflow: hidden; text-overflow: ellipsis; }
+      .boot-pulse { width: 8px; height: 8px; border-radius: 50%; background: var(--b-accent); box-shadow: 0 0 0 0 rgba(240, 90, 40, 0.45); animation: bootPulse 1.6s ease-out infinite; flex: 0 0 auto; }
+      .boot-percent { font-size: 20px; font-weight: 850; letter-spacing: -0.02em; color: var(--b-accent); font-variant-numeric: tabular-nums; flex: 0 0 auto; }
+      .boot-track { position: relative; height: 8px; margin-top: 13px; border-radius: 99px; background: var(--b-track); overflow: hidden; }
+      .boot-fill {
+        position: relative; display: block; height: 100%; width: 0%; min-width: 8px; border-radius: inherit;
+        background: linear-gradient(90deg, #f05a28 0%, #ff854f 55%, #ffc08a 100%);
+        box-shadow: 0 0 14px rgba(240, 90, 40, 0.28); transition: width 0.38s cubic-bezier(0.2, 0.8, 0.2, 1);
+        overflow: hidden;
+      }
+      .boot-fill::after {
+        content: ""; position: absolute; inset: 0; width: 44%; transform: translateX(-140%);
+        background: linear-gradient(90deg, transparent, rgba(255, 255, 255, 0.55), transparent);
+        animation: bootShimmer 1.5s ease-in-out infinite;
+      }
+      .boot-detail { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-top: 10px; min-height: 17px; font-size: 10.5px; color: var(--b-muted); line-height: 1.45; text-align: left; }
+      .boot-detail span:last-child { flex: 0 0 auto; color: var(--b-faint); font-variant-numeric: tabular-nums; }
+      .boot-error { display: none; margin-top: 10px; font-size: 11px; color: #dc2626; line-height: 1.55; text-align: left; word-break: break-word; }
+      .boot-retry { display: none; margin-top: 12px; width: 100%; height: 38px; border-radius: 11px; border: none; background: linear-gradient(135deg, #ff8a52, #f05a28); color: #fff; font: inherit; font-size: 12.5px; font-weight: 750; cursor: pointer; }
+      #boot-splash.is-error .boot-error, #boot-splash.is-error .boot-retry { display: block; }
+      #boot-splash.is-error .boot-fill { background: #dc2626; }
+      #boot-splash.is-error .boot-percent { color: #dc2626; }
+      #boot-splash.is-error .boot-pulse { background: #dc2626; animation: none; }
+      #boot-splash.is-error .boot-fill::after { display: none; }
+      #boot-splash.is-error .boot-detail { display: none; }
+      .boot-chips { display: flex; align-items: center; justify-content: center; flex-wrap: wrap; gap: 7px; margin-top: 16px; }
+      .boot-chip { display: inline-flex; align-items: center; gap: 5px; padding: 5px 10px; border-radius: 999px; background: var(--b-chip); border: 1px solid var(--b-chip-line); font-size: 10px; font-weight: 650; color: var(--b-text2); white-space: nowrap; }
+      .boot-chip b { color: var(--b-accent); font-weight: 800; }
+      .boot-cache-note { display: inline-flex; align-items: center; gap: 6px; margin-top: 14px; font-size: 10px; color: var(--b-faint); letter-spacing: 0.01em; }
+      .boot-cache-note svg { width: 12px; height: 12px; flex: 0 0 auto; }
+      @keyframes bootFloat { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-7px) rotate(2deg); } }
+      @keyframes bootHalo { 0%, 100% { opacity: 0.45; transform: scale(0.98); } 50% { opacity: 0.9; transform: scale(1.03); } }
+      @keyframes bootPulse { 0% { box-shadow: 0 0 0 0 rgba(240, 90, 40, 0.42); } 75%, 100% { box-shadow: 0 0 0 7px rgba(240, 90, 40, 0); } }
+      @keyframes bootShimmer { 0% { transform: translateX(-140%); } 70%, 100% { transform: translateX(360%); } }
+      @keyframes bootOrbit { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @media (max-width: 420px) {
+        .boot-mark { width: 66px; height: 66px; border-radius: 20px; }
+        .boot-mark svg { width: 34px; height: 34px; }
+        .boot-name { font-size: 27px; }
+        .boot-tagline { font-size: 12px; }
+        .boot-panel { padding: 16px 17px 15px; border-radius: 18px; }
+        .boot-stage { font-size: 12.5px; }
+        .boot-percent { font-size: 18px; }
+        .boot-detail { font-size: 10px; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        #boot-splash *, #boot-splash *::before, #boot-splash *::after { animation: none !important; transition: none !important; }
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root">
+      <div id="boot-splash" role="status" aria-live="polite" aria-label="正在加载球探工作台">
+        <div class="boot-orbit" aria-hidden="true"></div>
+        <main class="boot-main">
+          <div class="boot-hero">
+            <div class="boot-mark" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <circle cx="12" cy="12" r="9.2" />
+                <path d="M2.8 12h18.4M12 2.8v18.4M5.6 5.6c4.2 2.9 4.2 9.9 0 12.8M18.4 5.6c-4.2 2.9-4.2 9.9 0 12.8" />
+              </svg>
+            </div>
+            <div class="boot-eyebrow">SCOUT REPORT · 2026–27</div>
+            <div class="boot-name">SCOUT<span>27</span></div>
+            <div class="boot-tagline">NBA 2K27 球探工作台</div>
+          </div>
+          <section class="boot-panel">
+            <div class="boot-row">
+              <span class="boot-stage"><i class="boot-pulse" aria-hidden="true"></i><span id="boot-label">启动球探引擎</span></span>
+              <b class="boot-percent" id="boot-percent">0%</b>
+            </div>
+            <div class="boot-track" role="progressbar" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0" id="boot-track">
+              <i class="boot-fill" id="boot-fill"></i>
+            </div>
+            <div class="boot-detail"><span id="boot-detail">正在准备界面与本地缓存…</span><span id="boot-timing">LOADING</span></div>
+            <div class="boot-error" id="boot-error"></div>
+            <button class="boot-retry" type="button" onclick="location.reload()">重新加载</button>
+          </section>
+          <div class="boot-chips" aria-hidden="true">
+            <span class="boot-chip"><b>2,294</b> 球员版本</span>
+            <span class="boot-chip"><b>35</b> 项属性</span>
+            <span class="boot-chip"><b>53</b> 枚徽章</span>
+          </div>
+          <div class="boot-cache-note">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="10" width="14" height="10" rx="2.5"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/></svg>
+            首次加载后自动缓存到本地 · 再次访问离线可用
+          </div>
+        </main>
+      </div>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

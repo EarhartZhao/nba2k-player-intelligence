@@ -1,0 +1,316 @@
+{
+  "checks": {
+    "queue_count": 2294,
+    "parsed_count": 2294,
+    "unique_parsed_keys": 2294,
+    "missing_from_parse": 0,
+    "extra_in_parse": 0,
+    "crawl_ok": 2294,
+    "crawl_failed": 0,
+    "crawl_failed_sample": [],
+    "raw_missing": 0,
+    "sitemap_seed_count": 2272,
+    "sitemap_missing_from_parsed": 0,
+    "title_without_nba_2k27": 0,
+    "league_counts": {
+      "NBA": 2294
+    },
+    "page_type_counts": {
+      "classic": 1067,
+      "current": 528,
+      "free_agent": 154,
+      "all_decade": 88,
+      "all_time": 457
+    },
+    "unclassified_page_type": 0,
+    "other_version_labels": [],
+    "rating_unavailable_count": 232,
+    "rating_unavailable_by_type": {
+      "classic": 227,
+      "all_time": 5
+    },
+    "rating_unavailable_sample": [
+      "adam-harrington-2002-03-dallas-mavericks",
+      "adonis-jordan-1993-94-denver-nuggets",
+      "adrian-branch-1986-87-los-angeles-lakers",
+      "adrian-dantley-1988-89-detroit-pistons",
+      "aleksandar-radojevic-1999-00-toronto-raptors",
+      "alexis-ajinca-2010-11-dallas-mavericks",
+      "alton-ford-2002-03-phoenix-suns",
+      "andrew-bynum-2013-14-indiana-pacers"
+    ],
+    "available_attr_key_count_distribution": {
+      "35": 2062
+    },
+    "available_attr_nonnull_histogram": {
+      "35": 2059,
+      "34": 3
+    },
+    "unavailable_pages_with_partial_values": 4,
+    "unavailable_pages_with_partial_values_sample": [
+      "ian-clark-2016-17-golden-state-warriors",
+      "lorenzo-brown-2018-19-toronto-raptors",
+      "patrick-mccaw-2016-17-golden-state-warriors",
+      "toney-douglas-2011-12-new-york-knicks"
+    ],
+    "attr_values_outside_0_99": 0,
+    "attribute_keys_with_inconsistent_labels": 0,
+    "canonical_attr_keys_never_seen": [],
+    "unexpected_attr_keys": [],
+    "attr_delta_histogram": {
+      "null": 77760,
+      "neg": 1317,
+      "pos": 1213
+    },
+    "available_category_count_distribution": {
+      "9": 2055,
+      "8": 7
+    },
+    "potential_grade_values": {
+      "B": 539,
+      "B+": 355,
+      "A-": 435,
+      "B-": 233,
+      "A": 226,
+      "A+": 250,
+      "C+": 17
+    },
+    "overall_delta_distribution": {
+      "null": 1764,
+      "-1": 53,
+      "1": 78,
+      "2": 15,
+      "0": 368,
+      "-2": 11,
+      "3": 2,
+      "-3": 2,
+      "5": 1
+    },
+    "category_numeric_out_of_expected_range": 0,
+    "badge_rows": 21878,
+    "players_with_badges": 1757,
+    "badge_tier_distribution": {
+      "gold": 9745,
+      "silver": 5277,
+      "bronze": 5472,
+      "hall_of_fame": 1260,
+      "legendary": 124
+    },
+    "badge_total_mismatches": 0,
+    "badge_tier_mismatches": 0,
+    "badge_total_mismatch_sample": [],
+    "badge_tier_mismatch_sample": [],
+    "unknown_badge_tiers": [],
+    "duplicate_badge_name_kept_pairs": 7,
+    "hotzone_pages": 682,
+    "hotzone_pages_by_type": {
+      "current": 528,
+      "free_agent": 154
+    },
+    "hotzone_bad_length": 0,
+    "hotzone_bad_status": 0,
+    "hotzone_status_totals": {
+      "hot": 1159,
+      "neutral": 7926,
+      "cold": 463
+    },
+    "no_hotzone_pages_by_type": {
+      "classic": 1067,
+      "all_decade": 88,
+      "all_time": 457
+    },
+    "excluded_fields_present": 0,
+    "site_player_id_null": 242,
+    "duplicate_site_player_ids": 0,
+    "duplicate_site_player_ids_sample": [],
+    "missing_fields_by_type": {
+      "all_decade": {
+        "n": 88,
+        "archetype_null": 88,
+        "birthdate_null": 87,
+        "hometown_null": 88,
+        "years_in_league_null": 76,
+        "rating_unavailable": 0,
+        "with_hotzones": 0,
+        "with_badges": 88
+      },
+      "all_time": {
+        "n": 457,
+        "archetype_null": 457,
+        "birthdate_null": 435,
+        "hometown_null": 451,
+        "years_in_league_null": 352,
+        "rating_unavailable": 5,
+        "with_hotzones": 0,
+        "with_badges": 450
+      },
+      "classic": {
+        "n": 1067,
+        "archetype_null": 1067,
+        "birthdate_null": 1057,
+        "hometown_null": 1067,
+        "years_in_league_null": 957,
+        "rating_unavailable": 227,
+        "with_hotzones": 0,
+        "with_badges": 627
+      },
+      "current": {
+        "n": 528,
+        "archetype_null": 0,
+        "birthdate_null": 1,
+        "hometown_null": 8,
+        "years_in_league_null": 0,
+        "rating_unavailable": 0,
+        "with_hotzones": 528,
+        "with_badges": 490
+      },
+      "free_agent": {
+        "n": 154,
+        "archetype_null": 0,
+        "birthdate_null": 0,
+        "hometown_null": 5,
+        "years_in_league_null": 1,
+        "rating_unavailable": 0,
+        "with_hotzones": 154,
+        "with_badges": 102
+      }
+    },
+    "positions_distribution": {
+      "PG": 599,
+      "PF": 868,
+      "C": 719,
+      "SG": 908,
+      "SF": 831,
+      "N": 108
+    },
+    "birthdate_iso_unparsed_but_raw_present": 0,
+    "teams_count": 166,
+    "team_types": {
+      "classic": 66,
+      "all_decade": 6,
+      "all_time": 30,
+      "current": 30,
+      "g_league": 30,
+      "all_star": 2,
+      "free_agency": 1,
+      "fiba": 1
+    },
+    "team_roster_rows": 2164,
+    "team_rosters_unique_players": 2039,
+    "team_rosters_missing_player_pages": 0,
+    "team_rosters_duplicate_pk": 0,
+    "empty_roster_teams": 0,
+    "team_roster_vs_player_page": {
+      "overall": {
+        "match": 2164,
+        "mismatch": 0,
+        "mismatch_sample": []
+      },
+      "three_point": {
+        "match": 2164,
+        "mismatch": 0,
+        "mismatch_sample": []
+      },
+      "driving_dunk": {
+        "match": 2164,
+        "mismatch": 0,
+        "mismatch_sample": []
+      },
+      "attributes": {
+        "match": 75737,
+        "mismatch": 0,
+        "mismatch_sample": []
+      },
+      "potential": {
+        "match": 2157,
+        "mismatch": 0,
+        "mismatch_sample": []
+      },
+      "intangibles": {
+        "match": 2164,
+        "mismatch": 0,
+        "mismatch_sample": []
+      }
+    },
+    "team_types_match_expected": true,
+    "teams_unique_keys": 166,
+    "parse_report_errors": 0
+  },
+  "errors": [],
+  "warnings": [],
+  "sqlite": {
+    "integrity_check": "ok",
+    "foreign_key_violations": 0,
+    "count_players": 2294,
+    "count_teams": 166,
+    "count_team_rosters": 2164,
+    "count_player_attributes": 80290,
+    "count_player_category_ratings": 20407,
+    "count_player_badges": 21878,
+    "count_player_hot_zones": 9548,
+    "expected_counts": {
+      "players": 2294,
+      "teams": 166,
+      "team_rosters": 2164,
+      "player_attributes": 80290,
+      "player_category_ratings": 20407,
+      "player_badges": 21878,
+      "player_hot_zones": 9548
+    },
+    "sample_player": [
+      "Jayson Tatum",
+      95,
+      "Boston Celtics",
+      37
+    ],
+    "sample_top10": [
+      [
+        "Victor Wembanyama",
+        98
+      ],
+      [
+        "Giannis Antetokounmpo",
+        97
+      ],
+      [
+        "Luka Doncic",
+        97
+      ],
+      [
+        "Shai Gilgeous-Alexander",
+        96
+      ],
+      [
+        "Stephen Curry",
+        96
+      ],
+      [
+        "Anthony Edwards",
+        95
+      ],
+      [
+        "Cade Cunningham",
+        95
+      ],
+      [
+        "Jayson Tatum",
+        95
+      ],
+      [
+        "Nikola Jokic",
+        95
+      ],
+      [
+        "Jalen Brunson",
+        93
+      ]
+    ]
+  },
+  "summary": {
+    "players": 2294,
+    "teams": 166,
+    "roster_rows": 2164,
+    "errors": 0,
+    "warnings": 0
+  }
+}

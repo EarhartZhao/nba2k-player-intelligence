@@ -1,0 +1,11 @@
+{
+  "version": "1.0.1",
+  "frontendVersion": "1.0.1",
+  "dataVersion": "1.0.1",
+  "frontendHash": "f8020467613f547c",
+  "dataHash": "425833a6d60d1399",
+  "buildId": "1.0.1-f8020467-425833a6",
+  "updatedAt": "2026-12-24",
+  "notes": "球员库、阵容、收藏夹、白天/夜间主题、移动端优化、本地缓存与列排序",
+  "builtAt": "2026-12-24T07:47:41.915Z"
+}

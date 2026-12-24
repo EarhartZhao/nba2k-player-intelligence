@@ -1,0 +1,30 @@
+# OS / editor
+.DS_Store
+*.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Crawler internal state and logs
+.state/
+*.log
+
+# Dependencies / build caches
+web/node_modules/
+web/.vite/
+node_modules/
+
+# Large raw crawl archives (kept locally; re-creatable with crawl scripts)
+# Lightweight reference translations in raw/reference ARE tracked.
+raw/html/
+raw/discovery_html/
+raw/discovery/
+raw/sitemaps/
+
+# Temporary files
+*.tmp
+*.temp
